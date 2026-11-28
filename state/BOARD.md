@@ -1,5 +1,5 @@
 # Summer 2027 board
-_rebuilt 2026-11-28 12:39 UTC · tick the top box when you apply · tick 📌 to keep something past the 10-day expiry_
+_rebuilt 2026-11-28 19:52 UTC · tick the top box when you apply · tick 📌 to keep something past the 10-day expiry_
 
 **52 open · 5 apply-now · 0 saved · 3 applied all-time**
 
@@ -7,10 +7,10 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 
 ## ⭐ Apply now (5)
 
-- [ ] **Anduril** — 2027 Business Systems Engineer Intern · posted Nov 18 (9d ago) · Costa Mesa, California, United States · S27 confirmed · [apply](https://boards.greenhouse.io/andurilindustries/jobs/5300647007?gh_jid=5300647007) <!--a:15ade6b55b71be3b-->
+- [ ] **Anduril** — 2027 Business Systems Engineer Intern · posted Nov 18 (10d ago) · Costa Mesa, California, United States · S27 confirmed · [apply](https://boards.greenhouse.io/andurilindustries/jobs/5300647007?gh_jid=5300647007) <!--a:15ade6b55b71be3b-->
   - [ ] 📌 keep on the board <!--s:15ade6b55b71be3b-->
 
-- [ ] **Shield AI** — 2027 Summer Intern - Mechanical Engineering - 6436 · posted Nov 24 (3d ago) · Dallas, TX, US · S27 confirmed · [apply](https://zapply.jobs/l/d/ashby-shield-d5931c9e-b020-46f1-9344-9ea17768fad8?s=gh-internships-2027) <!--a:94e3e4504bfda365-->
+- [ ] **Shield AI** — 2027 Summer Intern - Mechanical Engineering - 6436 · posted Nov 24 (4d ago) · Dallas, TX, US · S27 confirmed · [apply](https://zapply.jobs/l/d/ashby-shield-d5931c9e-b020-46f1-9344-9ea17768fad8?s=gh-internships-2027) <!--a:94e3e4504bfda365-->
   - [ ] 📌 keep on the board <!--s:94e3e4504bfda365-->
 
 - [ ] **Anduril Industries** — 2027 Business Systems Engineer Intern · posted Nov 18 (10d ago) · Costa Mesa, CA, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6afdd79e8cffea7c97c8d6a6?utm_campaign=1048&utm_source=git) <!--a:c3eaa93839366047-->
@@ -56,7 +56,7 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **General Atomics** — Intern - Mechanical Test Engineer · posted Nov 24 (4d ago) · Huntsville, Alabama · season unstated · [apply](https://zapply.jobs/l/d/brassring-general-atomics-5238050?s=gh-internships-2027) <!--a:dbcf52696c49f4bf-->
   - [ ] 📌 keep on the board <!--s:dbcf52696c49f4bf-->
 
-- [ ] **Lockheed Martin** — PCB Layout Design Engineer Intern · posted Nov 19 (8d ago) · Orlando, FL · season unstated · [apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477518443?s=gh-internships-2027) <!--a:9a910f65a49ce840-->
+- [ ] **Lockheed Martin** — PCB Layout Design Engineer Intern · posted Nov 19 (9d ago) · Orlando, FL · season unstated · [apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477518443?s=gh-internships-2027) <!--a:9a910f65a49ce840-->
   - [ ] 📌 keep on the board <!--s:9a910f65a49ce840-->
 - [ ] **Lockheed Martin** — FPGA Engineer Intern, Security Focus · posted Nov 25 (3d ago) · Owego, NY · S27 confirmed · [apply](https://go.vansh.nyc/1Ke?s=y) <!--a:0fd87d0952c48cfe-->
   - [ ] 📌 keep on the board <!--s:0fd87d0952c48cfe-->
@@ -128,7 +128,7 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **KLA** — Internship: Flow, Thermal and Structural Modeling · posted Nov 25 (3d ago) · Ann Arbor, MI · season unstated · [apply](https://zapply.jobs/l/d/workday-kla-search-2642808?s=gh-internships-2027) <!--a:e80d91eb2b385939-->
   - [ ] 📌 keep on the board <!--s:e80d91eb2b385939-->
 
-- [ ] **Lockheed Martin** — ASIC & FPGA Design Engineer - Intern · posted Nov 19 (8d ago) · Liverpool, NY · season unstated · [apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477613394?s=gh-internships-2027) <!--a:17714c8fe241dff7-->
+- [ ] **Lockheed Martin** — ASIC & FPGA Design Engineer - Intern · posted Nov 19 (9d ago) · Liverpool, NY · season unstated · [apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477613394?s=gh-internships-2027) <!--a:17714c8fe241dff7-->
   - [ ] 📌 keep on the board <!--s:17714c8fe241dff7-->
 
 - [ ] **MIT Lincoln Laboratory** — Structural & Thermal-Fluids Engineering Co-Op (Spring/Summer 2027) - Group 07-74 · posted Nov 18 (10d ago) · Lexington, MA, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6afe122a0cde47528ec11804?utm_campaign=1048&utm_source=git) <!--a:4b5ef7142be535b0-->
@@ -145,8 +145,8 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **Tesla** — Internship, Robotics Electronic Design Engineer, Optimus (Summer 2027) · posted Nov 25 (3d ago) · Palo Alto, CA, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b0781e4953742e82620316b?utm_campaign=1048&utm_source=git) <!--a:4d3da5b4345e2ab9-->
   - [ ] 📌 keep on the board <!--s:4d3da5b4345e2ab9-->
 
-- [ ] **Westinghouse Electric Company** — Summer Intern - Energy Systems Delivery Stream · posted Nov 27 (36h ago) · Cranberry Township, PA, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6ac4f0920e027c0f3b3abfb4?utm_campaign=1048&utm_source=git) <!--a:a343da422451fab0-->
+- [ ] **Westinghouse Electric Company** — Summer Intern - Energy Systems Delivery Stream · posted Nov 27 (43h ago) · Cranberry Township, PA, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6ac4f0920e027c0f3b3abfb4?utm_campaign=1048&utm_source=git) <!--a:a343da422451fab0-->
   - [ ] 📌 keep on the board <!--s:a343da422451fab0-->
 
-### · Wide net (59)
+### · Wide net (60)
 Unlisted companies that still match. Parked on [wide net](https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/3) so they cannot bury the bands above. Ticking 📌 there moves one here.

@@ -1,5 +1,5 @@
 # Wide net
-_59 open · rebuilt 2026-11-28 12:39 UTC · tick 📌 to move one onto the main board_
+_60 open · rebuilt 2026-11-28 19:52 UTC · tick 📌 to move one onto the main board_
 
 Main board: https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/4
 
@@ -26,7 +26,7 @@ Main board: https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/4
 
 - [ ] **Pacific Fusion** — Summer 2027 Nuclear Diagnostics Mechanical Engineering Internship · posted Nov 16 (11d ago) · San Leandro, CA · S27 confirmed · [apply](https://zapply.jobs/l/d/greenhouse-pacificfusion-4505884009?s=gh-internships-2027) <!--a:7ea4e52be60af758-->
   - [ ] 📌 keep on the board <!--s:7ea4e52be60af758-->
-- [ ] **Pacific Fusion** — Summer 2027 Mechanical Engineering - Precision Positioning and Alignment Internship · posted Nov 20 (7d ago) · San Leandro, CA · S27 confirmed · [apply](https://zapply.jobs/l/d/greenhouse-pacificfusion-4515017009?s=gh-internships-2027) <!--a:d398dd7490c1250b-->
+- [ ] **Pacific Fusion** — Summer 2027 Mechanical Engineering - Precision Positioning and Alignment Internship · posted Nov 20 (8d ago) · San Leandro, CA · S27 confirmed · [apply](https://zapply.jobs/l/d/greenhouse-pacificfusion-4515017009?s=gh-internships-2027) <!--a:d398dd7490c1250b-->
   - [ ] 📌 keep on the board <!--s:d398dd7490c1250b-->
 
 - [ ] **AAM - American Axle & Manufacturing** — Mechanical Engineering Intern · posted Nov 21 (7d ago) · Ridgway, PA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6aac09cb3dbb1f8967ce868b?utm_campaign=1048&utm_source=git) <!--a:02496bb27dd15371-->
@@ -40,8 +40,8 @@ Main board: https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/4
 - [ ] **Amentum** — Intern - Propulsion Dynamics Graduate Intern · posted Nov 19 (9d ago) · AL-Huntsville · season unstated · [apply](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0175816?s=gh-internships-2027) <!--a:448c52f8dc39cec7-->
   - [ ] 📌 keep on the board <!--s:448c52f8dc39cec7-->
 
-- [ ] **Ascendria Consulting** — Mechanical Engineer Intern (ASC0063) · posted Nov 28 (12h ago) · El Segundo, CA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b0a8cb0aaf0c31c7c971d5d?utm_campaign=1048&utm_source=git) <!--a:f9c2acdbcec68796-->
-  - [ ] 📌 keep on the board <!--s:f9c2acdbcec68796-->
+- [ ] **Austin Brockenbrough & Associates, LLC** — Mechanical Engineering Intern (PVEDI) · posted Nov 28 (19h ago) · New York, NY, United States · season unstated · [apply](https://jobright.ai/jobs/info/6aef54f90fe787d00ed1a777?utm_campaign=1048&utm_source=git) <!--a:a50927dcd723f824-->
+  - [ ] 📌 keep on the board <!--s:a50927dcd723f824-->
 
 - [ ] **Barr Engineering Co.** — Internship – Mechanical Engineer (Hybrid) · posted Nov 26 (2d ago) · Minneapolis, MN, United States · season unstated · [apply](https://jobright.ai/jobs/info/6a959be14c22023a07934a5e?utm_campaign=1048&utm_source=git) <!--a:7098327dc2d8ae87-->
   - [ ] 📌 keep on the board <!--s:7098327dc2d8ae87-->
@@ -52,12 +52,15 @@ Main board: https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/4
 - [ ] **Black & Veatch** — Mechanical Engineer Intern - Conventional Power Systems (Jacksonville) · posted Nov 20 (8d ago) · Jacksonville, FL, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b007d94dfa58e4c244dba98?utm_campaign=1048&utm_source=git) <!--a:9dd5210a32b82348-->
   - [ ] 📌 keep on the board <!--s:9dd5210a32b82348-->
 
+- [ ] **Bowman Consulting** — Mechanical (HVAC) Design Intern · posted Nov 28 (19h ago) · Rogers, AR, United States · season unstated · [apply](https://jobright.ai/jobs/info/6ad5bf83361c015bf0cfa1d0?utm_campaign=1048&utm_source=git) <!--a:3bcf375ce6aacddc-->
+  - [ ] 📌 keep on the board <!--s:3bcf375ce6aacddc-->
+
 - [ ] **Brewer Science** — Electro-Mechanical Systems Intern · posted Nov 23 (5d ago) · Springfield, MO, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b04a71a13646880439e41de?utm_campaign=1048&utm_source=git) <!--a:c716cb417db5702a-->
   - [ ] 📌 keep on the board <!--s:c716cb417db5702a-->
 
-- [ ] **CN** — Intern-Stage Mechanical Locomotive · posted Nov 27 (36h ago) · Homewood, IL, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b0a253762c6023db3023a47?utm_campaign=1048&utm_source=git) <!--a:5e668eda3d78bc7e-->
+- [ ] **CN** — Intern-Stage Mechanical Locomotive · posted Nov 27 (43h ago) · Homewood, IL, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b0a253762c6023db3023a47?utm_campaign=1048&utm_source=git) <!--a:5e668eda3d78bc7e-->
   - [ ] 📌 keep on the board <!--s:5e668eda3d78bc7e-->
-- [ ] **CN** — Intern-Stage Mechanical Field · posted Nov 27 (36h ago) · Memphis, TN, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b0a253cb80cc2b409d86c36?utm_campaign=1048&utm_source=git) <!--a:eabe7d659662439c-->
+- [ ] **CN** — Intern-Stage Mechanical Field · posted Nov 27 (43h ago) · Memphis, TN, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b0a253cb80cc2b409d86c36?utm_campaign=1048&utm_source=git) <!--a:eabe7d659662439c-->
   - [ ] 📌 keep on the board <!--s:eabe7d659662439c-->
 
 - [ ] **Collins Aerospace** — Systems Engineering Intern, BMC2 (Onsite) · posted Nov 24 (4d ago) · St. Petersburg, FL, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b056f7b707ad7f350538710?utm_campaign=1048&utm_source=git) <!--a:94539cc5cf5e5c55-->
@@ -66,7 +69,7 @@ Main board: https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/4
 - [ ] **Concurrent Technologies Corporation** — Mechanical Engineering Intern · posted Nov 26 (2d ago) · Johnstown, Pennsylvania, United States · season unstated · [apply](https://jobright.ai/jobs/info/6af5f407f10ae27369e15194?utm_campaign=1048&utm_source=git) <!--a:8215ba1de0cd0452-->
   - [ ] 📌 keep on the board <!--s:8215ba1de0cd0452-->
 
-- [ ] **Enervexa PowerLabs** — Mechanical Engineering Intern (S5335) · posted Nov 27 (36h ago) · Aurora, CO, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b09dede0dcf7f64923b58ed?utm_campaign=1048&utm_source=git) <!--a:6d8db4ede6c56399-->
+- [ ] **Enervexa PowerLabs** — Mechanical Engineering Intern (S5335) · posted Nov 27 (43h ago) · Aurora, CO, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b09dede0dcf7f64923b58ed?utm_campaign=1048&utm_source=git) <!--a:6d8db4ede6c56399-->
   - [ ] 📌 keep on the board <!--s:6d8db4ede6c56399-->
 
 - [ ] **Ferrovias** — Thermal Engineer Intern · posted Nov 19 (9d ago) · El Segundo, CA, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6aff3f91c1c02a9acd80a2f2?utm_campaign=1048&utm_source=git) <!--a:ca60a7a7d2d1f66d-->
@@ -101,10 +104,10 @@ Main board: https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/4
 
 - [ ] **Lockheed Martin** — Systems Engineering Internship · posted Nov 18 (10d ago) · Colorado Springs, CO, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6afe56158cffea7c97c9215a?utm_campaign=1048&utm_source=git) <!--a:188e39c138573a0e-->
   - [ ] 📌 keep on the board <!--s:188e39c138573a0e-->
-- [ ] **Lockheed Martin** — AI Research Engineer Intern · posted Nov 12 (15d ago) · Virtual Two, CO · season unstated · [apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477477430?s=gh-internships-2027) <!--a:7a5d482876a97ffa-->
+- [ ] **Lockheed Martin** — AI Research Engineer Intern · posted Nov 12 (16d ago) · Virtual Two, CO · season unstated · [apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477477430?s=gh-internships-2027) <!--a:7a5d482876a97ffa-->
   - [ ] 📌 keep on the board <!--s:7a5d482876a97ffa-->
 
-- [ ] **Lucid Motors** — Salesforce Engineer Intern · posted Nov 26 (45h ago) · Amsterdam, NH · season unstated · [apply](https://lucidmotors.com/careers/search/5306844007?gh_jid=5306844007) <!--a:f2e95e27b5e49d11-->
+- [ ] **Lucid Motors** — Salesforce Engineer Intern · posted Nov 26 (2d ago) · Amsterdam, NH · season unstated · [apply](https://lucidmotors.com/careers/search/5306844007?gh_jid=5306844007) <!--a:f2e95e27b5e49d11-->
   - [ ] 📌 keep on the board <!--s:f2e95e27b5e49d11-->
 
 - [ ] **Massman Automation** — Mechanical Engineer Intern · posted Nov 18 (10d ago) · Alexandria, MN, United States · season unstated · [apply](https://jobright.ai/jobs/info/6afe2d568cffea7c97c910d7?utm_campaign=1048&utm_source=git) <!--a:cb061b380a002662-->
@@ -160,17 +163,17 @@ Main board: https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/4
 - [ ] **Volvo Construction Equipment** — Intern: Mechanical Engineering - Hydraulics (Summer 2027) · posted Nov 19 (9d ago) · Shippensburg, PA, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6aff3c30aea17e3f50eaec2f?utm_campaign=1048&utm_source=git) <!--a:5aafffd846ded5b3-->
   - [ ] 📌 keep on the board <!--s:5aafffd846ded5b3-->
 
-- [ ] **Eaton** — Manufacturing Engineering Intern · posted Nov 25 (2d ago) · Rumford, Rhode Island, USA, 02916 · season unstated · [apply](https://zapply.jobs/l/d/eightfold-eaton-687240418992?s=gh-internships-2027) <!--a:9b5a0f42bf3f210f-->
+- [ ] **Eaton** — Manufacturing Engineering Intern · posted Nov 25 (3d ago) · Rumford, Rhode Island, USA, 02916 · season unstated · [apply](https://zapply.jobs/l/d/eightfold-eaton-687240418992?s=gh-internships-2027) <!--a:9b5a0f42bf3f210f-->
   - [ ] 📌 keep on the board <!--s:9b5a0f42bf3f210f-->
 
-- [ ] **Intel** — SATAS Graduate Research Intern – Modeling and Simulation · posted Nov 23 (4d ago) · US, Arizona, Phoenix · season unstated · [apply](https://zapply.jobs/l/d/workday-intel-external-JR0287092?s=gh-internships-2027) <!--a:13b4296aab62ce4a-->
+- [ ] **Intel** — SATAS Graduate Research Intern – Modeling and Simulation · posted Nov 23 (5d ago) · US, Arizona, Phoenix · season unstated · [apply](https://zapply.jobs/l/d/workday-intel-external-JR0287092?s=gh-internships-2027) <!--a:13b4296aab62ce4a-->
   - [ ] 📌 keep on the board <!--s:13b4296aab62ce4a-->
 
 - [ ] **Intellian Technologies** — Electrical / CAD Engineering Intern · posted Nov 23 (5d ago) · Rockville, MD, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b0490057fd2e33bde095074?utm_campaign=1048&utm_source=git) <!--a:1986376861ec352f-->
   - [ ] 📌 keep on the board <!--s:1986376861ec352f-->
 
-- [ ] **Micron Technology** — Process Engineer Intern - VMEC · posted Nov 23 (4d ago) · Manassas, VA - Fab 6 · season unstated · [apply](https://zapply.jobs/l/d/workday-micron-external-JR116718?s=gh-internships-2027) <!--a:a21a0413d73595da-->
+- [ ] **Micron Technology** — Process Engineer Intern - VMEC · posted Nov 23 (5d ago) · Manassas, VA - Fab 6 · season unstated · [apply](https://zapply.jobs/l/d/workday-micron-external-JR116718?s=gh-internships-2027) <!--a:a21a0413d73595da-->
   - [ ] 📌 keep on the board <!--s:a21a0413d73595da-->
 
-- [ ] **Moog** — Intern, Manufacturing Engineering · posted Nov 18 (9d ago) · Salt Lake City, UT · season unstated · [apply](https://zapply.jobs/l/d/workday-moog-moog-external-career-site-R-26-19675?s=gh-internships-2027) <!--a:b7d6f7f58bc8ed1c-->
+- [ ] **Moog** — Intern, Manufacturing Engineering · posted Nov 18 (10d ago) · Salt Lake City, UT · season unstated · [apply](https://zapply.jobs/l/d/workday-moog-moog-external-career-site-R-26-19675?s=gh-internships-2027) <!--a:b7d6f7f58bc8ed1c-->
   - [ ] 📌 keep on the board <!--s:b7d6f7f58bc8ed1c-->
