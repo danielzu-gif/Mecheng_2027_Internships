@@ -1,7 +1,7 @@
 # Summer 2027 board
-_rebuilt 2026-11-29 06:54 UTC · tick the top box when you apply · tick 📌 to keep something past the 10-day expiry_
+_rebuilt 2026-11-29 12:54 UTC · tick the top box when you apply · tick 📌 to keep something past the 10-day expiry_
 
-**42 open · 3 apply-now · 0 saved · 3 applied all-time**
+**39 open · 3 apply-now · 0 saved · 3 applied all-time**
 
 Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif/Mecheng_2027_Internships/blob/main/state/APPLIED.md)
 
@@ -16,7 +16,7 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **CAS** — Infrastructure Engineer Intern, Technology · posted Nov 20 (9d ago) · Columbus, OH · S27 confirmed · [apply](https://go.vansh.nyc/1Ej?s=y) <!--a:688109b749e2fc40-->
   - [ ] 📌 keep on the board <!--s:688109b749e2fc40-->
 
-## 🔷 Strong (24)
+## 🔷 Strong (22)
 
 - [ ] **Lucid Motors** — Power Electronics Control Engineer Intern, Summer 2027 · posted Nov 20 (8d ago) · Newark, CA · S27 confirmed · [apply](https://lucidmotors.com/careers/search/5290949007?gh_jid=5290949007) <!--a:057f55c52d12207d-->
   - [ ] 📌 keep on the board <!--s:057f55c52d12207d-->
@@ -29,8 +29,6 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 
 - [ ] **Northrop Grumman** — 2027 Electromechanical Engineer Intern - Manhattan Beach CA · posted Nov 25 (4d ago) · United... · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262100?s=gh-internships-2027) <!--a:6e8e79d0aad27822-->
   - [ ] 📌 keep on the board <!--s:6e8e79d0aad27822-->
-- [ ] **Northrop Grumman** — 2027 Manufacturing Engineer Intern - Baltimore MD · posted Nov 18 (11d ago) · Baltimore, MD, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6afc60757df9c4ceafeb9a0b?utm_campaign=1048&utm_source=git) <!--a:1ef0238fba9bf7c7-->
-  - [ ] 📌 keep on the board <!--s:1ef0238fba9bf7c7-->
 - [ ] **Northrop Grumman** — AI/ML Engineering Intern · posted Nov 19 (10d ago) · Morrisville, NC · S27 confirmed · [apply](https://go.vansh.nyc/1GD?s=y) <!--a:1f3b9376cc44a899-->
   - [ ] 📌 keep on the board <!--s:1f3b9376cc44a899-->
 - [ ] **Northrop Grumman** — 2027 AI/ML Engineering Intern - Morrisville NC · posted Nov 20 (9d ago) · United States-North... · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10261585?s=gh-internships-2027) <!--a:27ef27e8d8906c7b-->
@@ -60,12 +58,9 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **Shield** — 2027 Summer Intern - Solution Systems Engineer (6537, 6540, 6541) · posted Nov 22 (7d ago) · San Diego, CA, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6afa63d51465de0d45f8618a?utm_campaign=1048&utm_source=git) <!--a:c7271d5cbf0dd714-->
   - [ ] 📌 keep on the board <!--s:c7271d5cbf0dd714-->
 
-- [ ] **Sierra Space** — 2027 Summer Internship - Mechanical Engineering · posted Nov 18 (11d ago) · Centennial, CO, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6afe3fcbf170d82b39672d1e?utm_campaign=1048&utm_source=git) <!--a:f11a48deb3dadaa9-->
-  - [ ] 📌 keep on the board <!--s:f11a48deb3dadaa9-->
-
 - [ ] **Honeywell Aerospace** — Semiconductor Engineer Intern · posted Nov 19 (10d ago) · United States · S27 confirmed · [apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119888?utm_source=Simplify&ref=Simplify) <!--a:9c9a91206a30efe1-->
   - [ ] 📌 keep on the board <!--s:9c9a91206a30efe1-->
-- [ ] **Honeywell Aerospace** — Embedded Engineer Intern · posted Nov 20 (8d ago) · United States · S27 confirmed · [apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120770?utm_source=Simplify&ref=Simplify) <!--a:f7af0f25ce64cd90-->
+- [ ] **Honeywell Aerospace** — Embedded Engineer Intern · posted Nov 20 (9d ago) · United States · S27 confirmed · [apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120770?utm_source=Simplify&ref=Simplify) <!--a:f7af0f25ce64cd90-->
   - [ ] 📌 keep on the board <!--s:f7af0f25ce64cd90-->
 
 - [ ] **Intuitive** — Data Engineering Intern · posted Nov 19 (10d ago) · Sunnyvale, CA · S27 confirmed · [apply](https://go.vansh.nyc/1Fo?s=y) <!--a:52850b213aa5a313-->
@@ -79,12 +74,10 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **Tesla** — Robotics Audio DSP Engineer Intern · posted Nov 26 (3d ago) · Palo Alto, CA · S27 confirmed · [apply](https://www.tesla.com/careers/search/job/291227?utm_source=Simplify&ref=Simplify) <!--a:1fa3506adf30ba91-->
   - [ ] 📌 keep on the board <!--s:1fa3506adf30ba91-->
 
-## ▫️ Worth a look (15)
+## ▫️ Worth a look (14)
 
 - [ ] **Aurora** — Hardware Systems Engineering Intern · posted Nov 20 (9d ago) · Pittsburgh, PA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b011675df73191d2e6b07e5?utm_campaign=1048&utm_source=git) <!--a:661280a254cdcef9-->
   - [ ] 📌 keep on the board <!--s:661280a254cdcef9-->
-- [ ] **Aurora** — Safety & Systems Engineering Intern · posted Nov 18 (11d ago) · Mountain View, CA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6afe6eb2f170d82b39673bad?utm_campaign=1048&utm_source=git) <!--a:bc6c78b68a4d25af-->
-  - [ ] 📌 keep on the board <!--s:bc6c78b68a4d25af-->
 
 - [ ] **Draper** — Simulation Engineer Intern · posted Nov 24 (5d ago) · Cambridge, MA · S27 confirmed · [apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181?utm_source=Simplify&ref=Simplify) <!--a:4bf3d0af263387ca-->
   - [ ] 📌 keep on the board <!--s:4bf3d0af263387ca-->
