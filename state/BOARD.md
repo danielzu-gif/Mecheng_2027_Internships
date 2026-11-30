@@ -1,11 +1,11 @@
 # Summer 2027 board
-_rebuilt 2026-11-30 07:40 UTC · tick the top box when you apply · tick 📌 to keep something past the 10-day expiry_
+_rebuilt 2026-11-30 14:50 UTC · tick the top box when you apply · tick 📌 to keep something past the 10-day expiry_
 
-**32 open · 3 apply-now · 0 saved · 3 applied all-time**
+**29 open · 2 apply-now · 0 saved · 3 applied all-time**
 
 Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif/Mecheng_2027_Internships/blob/main/state/APPLIED.md)
 
-## ⭐ Apply now (3)
+## ⭐ Apply now (2)
 
 - [ ] **Shield AI** — 2027 Summer Intern - Mechanical Engineering - 6436 · posted Nov 24 (5d ago) · Dallas, TX, US · S27 confirmed · [apply](https://zapply.jobs/l/d/ashby-shield-d5931c9e-b020-46f1-9344-9ea17768fad8?s=gh-internships-2027) <!--a:94e3e4504bfda365-->
   - [ ] 📌 keep on the board <!--s:94e3e4504bfda365-->
@@ -13,10 +13,7 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **Shield** — Summer 2027 - Advanced Manufacturing Engineering Intern · posted Nov 20 (10d ago) · Dallas, TX, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6afa63d5f015f35e7418f332?utm_campaign=1048&utm_source=git) <!--a:6325067e9d398e15-->
   - [ ] 📌 keep on the board <!--s:6325067e9d398e15-->
 
-- [ ] **CAS** — Infrastructure Engineer Intern, Technology · posted Nov 20 (10d ago) · Columbus, OH · S27 confirmed · [apply](https://go.vansh.nyc/1Ej?s=y) <!--a:688109b749e2fc40-->
-  - [ ] 📌 keep on the board <!--s:688109b749e2fc40-->
-
-## 🔷 Strong (16)
+## 🔷 Strong (14)
 
 - [ ] **Lucid Motors** — Power Electronics Control Engineer Intern, Summer 2027 · posted Nov 20 (9d ago) · Newark, CA · S27 confirmed · [apply](https://lucidmotors.com/careers/search/5290949007?gh_jid=5290949007) <!--a:057f55c52d12207d-->
   - [ ] 📌 keep on the board <!--s:057f55c52d12207d-->
@@ -31,7 +28,7 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **General Atomics** — Intern - Mechanical Test Engineer · posted Nov 24 (6d ago) · Huntsville, Alabama · season unstated · [apply](https://zapply.jobs/l/d/brassring-general-atomics-5238050?s=gh-internships-2027) <!--a:dbcf52696c49f4bf-->
   - [ ] 📌 keep on the board <!--s:dbcf52696c49f4bf-->
 
-- [ ] **Lockheed Martin** — PCB Layout Design Engineer Intern · posted Nov 19 (10d ago) · Orlando, FL · season unstated · [apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477518443?s=gh-internships-2027) <!--a:9a910f65a49ce840-->
+- [ ] **Lockheed Martin** — PCB Layout Design Engineer Intern · posted Nov 19 (11d ago) · Orlando, FL · season unstated · [apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477518443?s=gh-internships-2027) <!--a:9a910f65a49ce840-->
   - [ ] 📌 keep on the board <!--s:9a910f65a49ce840-->
 - [ ] **Lockheed Martin** — FPGA Engineer Intern, Security Focus · posted Nov 25 (5d ago) · Owego, NY · S27 confirmed · [apply](https://go.vansh.nyc/1Ke?s=y) <!--a:0fd87d0952c48cfe-->
   - [ ] 📌 keep on the board <!--s:0fd87d0952c48cfe-->
@@ -44,11 +41,6 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 
 - [ ] **Shield** — 2027 Summer Intern - Solution Systems Engineer (6537, 6540, 6541) · posted Nov 22 (8d ago) · San Diego, CA, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6afa63d51465de0d45f8618a?utm_campaign=1048&utm_source=git) <!--a:c7271d5cbf0dd714-->
   - [ ] 📌 keep on the board <!--s:c7271d5cbf0dd714-->
-
-- [ ] **Honeywell Aerospace** — Semiconductor Engineer Intern · posted Nov 19 (11d ago) · United States · S27 confirmed · [apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119888?utm_source=Simplify&ref=Simplify) <!--a:9c9a91206a30efe1-->
-  - [ ] 📌 keep on the board <!--s:9c9a91206a30efe1-->
-- [ ] **Honeywell Aerospace** — Embedded Engineer Intern · posted Nov 20 (9d ago) · United States · S27 confirmed · [apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120770?utm_source=Simplify&ref=Simplify) <!--a:f7af0f25ce64cd90-->
-  - [ ] 📌 keep on the board <!--s:f7af0f25ce64cd90-->
 
 - [ ] **Intuitive** — Data Engineering Intern · posted Nov 19 (11d ago) · Sunnyvale, CA · S27 confirmed · [apply](https://go.vansh.nyc/1Fo?s=y) <!--a:52850b213aa5a313-->
   - [ ] 📌 keep on the board <!--s:52850b213aa5a313-->
@@ -88,7 +80,7 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **KLA** — Internship: Flow, Thermal and Structural Modeling · posted Nov 25 (5d ago) · Ann Arbor, MI · season unstated · [apply](https://zapply.jobs/l/d/workday-kla-search-2642808?s=gh-internships-2027) <!--a:e80d91eb2b385939-->
   - [ ] 📌 keep on the board <!--s:e80d91eb2b385939-->
 
-- [ ] **Lockheed Martin** — ASIC & FPGA Design Engineer - Intern · posted Nov 19 (10d ago) · Liverpool, NY · season unstated · [apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477613394?s=gh-internships-2027) <!--a:17714c8fe241dff7-->
+- [ ] **Lockheed Martin** — ASIC & FPGA Design Engineer - Intern · posted Nov 19 (11d ago) · Liverpool, NY · season unstated · [apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477613394?s=gh-internships-2027) <!--a:17714c8fe241dff7-->
   - [ ] 📌 keep on the board <!--s:17714c8fe241dff7-->
 
 - [ ] **Stryker** — Intern, Mechanical Engineering · posted Nov 25 (5d ago) · Portage, Michigan · season unstated · [apply](https://zapply.jobs/l/d/workday-stryker-strykercareers-R572896?s=gh-internships-2027) <!--a:d3628a45d73b4cb0-->
@@ -100,5 +92,5 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **Westinghouse Electric Company** — Summer Intern - Energy Systems Delivery Stream · posted Nov 27 (3d ago) · Cranberry Township, PA, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6ac4f0920e027c0f3b3abfb4?utm_campaign=1048&utm_source=git) <!--a:a343da422451fab0-->
   - [ ] 📌 keep on the board <!--s:a343da422451fab0-->
 
-### · Wide net (51)
+### · Wide net (49)
 Unlisted companies that still match. Parked on [wide net](https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/3) so they cannot bury the bands above. Ticking 📌 there moves one here.
