@@ -1,25 +1,15 @@
-# Brief 2026-12-02 10:38 UTC
+# Brief 2026-12-02 21:10 UTC
 
-21 new since the last brief.
+11 new since the last brief.
 
-- `S` **Shield** — 2027 Summer Intern - Hardware Test, Mechanical Engineering - 6426 · Seattle, Washington, United States · score 11 · [apply](https://jobright.ai/jobs/info/6b0f57ad1878ab7c820350cf?utm_campaign=1048&utm_source=git)
-- `S` **Shield AI** — Summer Intern - Hardware Test - Mechanical Engineering · Seattle, WA · score 11 · [apply](https://jobs.ashbyhq.com/shield/ae99a34d-b5cc-44de-88ce-2aebe6874d0b/application?embed=true&utm_source=Simplify&ref=Simplify)
-- `S` **Anduril** — 2027 Optical Engineer Intern · Boulder, Colorado, United States; Waltham, Massachusetts, United States · score 8 · [apply](https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007)
-- `S` **Anduril Industries** — 2027 Optical Engineer Intern · Boulder, CO, United States · score 8 · [apply](https://jobright.ai/jobs/info/6b0f256eadb1c9c7ace6a04b?utm_campaign=1048&utm_source=git)
-- `A` **Formlabs** — Business Systems Engineer Intern (Summer 2027) · Somerville, MA · score 9 · [apply](https://zapply.jobs/l/d/greenhouse-formlabs-8434896?s=gh-internships-2027)
-- `A` **Lockheed Martin** — Mechanical Engineering Intern · Riviera Beach, FL · score 9 · [apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477724161?s=gh-internships-2027)
-- `A` **Tesla** — Electrical Design Engineer Intern - Battery Electronics · Palo Alto, CA · score 9 · [apply](https://www.tesla.com/careers/search/job/291586?utm_source=Simplify&ref=Simplify)
-- `A` **Tesla** — Hardware Validation Engineer Intern - Optimus · Palo Alto, CA · score 9 · [apply](https://www.tesla.com/careers/search/job/291556?utm_source=Simplify&ref=Simplify)
-- `A` **Tesla** — Test Engineer Intern - Vehicle Engineering · Palo Alto, CA Fremont, CA California · score 9 · [apply](https://www.tesla.com/careers/search/job/291555?utm_source=Simplify&ref=Simplify)
-- `A` **Tesla** — Hardware Validation Engineer Intern · Palo Alto, CA · score 9 · [apply](https://www.tesla.com/careers/search/job/291638?utm_source=Simplify&ref=Simplify)
-- `A` **Rivian** — UIUC Research Park Intern - Thermal Analysis · Champaign, IL, United States · score 7 · [apply](https://jobright.ai/jobs/info/6b0f4694e67c242f779403d3?utm_campaign=1048&utm_source=git)
-- `A` **Northrop Grumman** — 2027 Industrial Safety Engineering Intern (Spring) - Magna UT · United States-Utah-Magna · score 6 · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262501?s=gh-internships-2027)
-- `A` **Intuitive** — AI Solutions Engineering Intern, Global Operations · Sunnyvale, CA · score 6 · [apply](https://go.vansh.nyc/1OD?s=y)
-- `A` **Intuitive** — Data Science & Analytics Engineering Intern · Sunnyvale, CA · score 6 · [apply](https://go.vansh.nyc/1OC?s=y)
-- `A` **Northrop Grumman** — 2027 Engineering Intern - Radford VA · United States-Virginia-Radford · score 6 · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262600?s=gh-internships-2027)
-- `A` **Tesla** — Manufacturing Test Engineering Intern · Houston, TX Fremont, CA Reno, NV · score 6 · [apply](https://www.tesla.com/careers/search/job/291709?utm_source=Simplify&ref=Simplify)
-- `B` **Lockheed Martin** — Systems Engineer (Modeling & Simulation) - Intern · Moorestown, NJ · score 5 · [apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478257710?s=gh-internships-2027)
-- `C` **Larson Design Group** — Summer Intern - Mechanical Engineering · Williamsport, PA, United States · score 6 · [apply](https://jobright.ai/jobs/info/6afcaa6ce0cdcfc91142e83d?utm_campaign=1048&utm_source=git)
-- `C` **Intuitive** — Manufacturing & Label Engineering Intern · Sunnyvale, CA, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b0f7198a4a88ed18814c6bb?utm_campaign=1048&utm_source=git)
-- `C` **Lockheed Martin** — Research Engineer Intern · Palo Alto, CA · score 4 · [apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478246927?s=gh-internships-2027)
-- `C` **Lockheed Martin** — Engineering Intern · Mount Laurel, NJ · score 4 · [apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477287212?s=gh-internships-2027)
+- `A` **Boston Dynamics** — Actuation Mechanical Engineer Intern · Waltham · score 9 · [apply](https://zapply.jobs/l/d/workday-bostondynamics-boston-dynamics-R3446?s=gh-internships-2027)
+- `A` **Boston Dynamics** — Manipulation Mechanical Engineer Co-Op · Waltham · score 7 · [apply](https://zapply.jobs/l/d/workday-bostondynamics-boston-dynamics-R3412?s=gh-internships-2027)
+- `B` **GE Vernova** — GE Vernova Advanced Research Fellow Intern - Power Electronics - Summer 2027 · Niskayuna · score 7 · [apply](https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5059984?s=gh-internships-2027)
+- `B` **Emerson Electric** — Hardware Engineering Intern - Digital · Austin, TX, United States · score 5 · [apply](https://zapply.jobs/l/d/oracle-emerson-electric-26008993?s=gh-internships-2027)
+- `B` **Emerson Electric** — Mechanical Engineering Intern · Pittsburgh, PA, United States · score 5 · [apply](https://zapply.jobs/l/d/oracle-emerson-electric-26014893?s=gh-internships-2027)
+- `C` **AeroVironment** — Mechanical Engineering Intern -Titan · San Diego, CA · score 4 · [apply](https://zapply.jobs/l/d/workday-avav-avav-9201?s=gh-internships-2027)
+- `C` **Globus Medical** — Mechanical Engineering Co-op · Methuen, MA · score 4 · [apply](https://zapply.jobs/l/d/workday-globusmedical-gmed-careers-JR108269?s=gh-internships-2027)
+- `C` **Growvix** — Mechanical Engineering Internship · Chelmsford, Massachusetts, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b1059149889c88010519047?utm_campaign=1048&utm_source=git)
+- `C` **Jensen Infrastructure** — Mechanical Engineering Intern · Sparks, NV, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b105d976aaa284d4e2016b5?utm_campaign=1048&utm_source=git)
+- `C` **RoboNexis** — Mechanical Engineer Intern · Chelmsford, Massachusetts, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b105a0e311724ec505f876e?utm_campaign=1048&utm_source=git)
+- `C` **Emerson** — Hardware Engineering Intern - Digital · Austin, TX, United States · score 3 · [apply](https://jobright.ai/jobs/info/6b104a2e9889c880105183ac?utm_campaign=1048&utm_source=git)
