@@ -1,11 +1,11 @@
 # Summer 2027 board
-_rebuilt 2026-12-04 13:30 UTC · tick the top box when you apply · tick 📌 to keep something past the 10-day expiry_
+_rebuilt 2026-12-04 13:58 UTC · tick the top box when you apply · tick 📌 to keep something past the 10-day expiry_
 
-**64 open · 6 apply-now · 0 saved · 3 applied all-time**
+**65 open · 7 apply-now · 0 saved · 3 applied all-time**
 
 Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif/Mecheng_2027_Internships/blob/main/state/APPLIED.md)
 
-## ⭐ Apply now (6)
+## ⭐ Apply now (7)
 
 - [ ] **Anduril** — 2027 Business Systems Engineer Intern - AES · posted Nov 30 (3d ago) · Costa Mesa, California, United States · S27 confirmed · [apply](https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007) <!--a:06df48af4cb2d4f3-->
   - [ ] 📌 keep on the board <!--s:06df48af4cb2d4f3-->
@@ -16,11 +16,14 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
   - [ ] 📌 keep on the board <!--s:94e3e4504bfda365-->
 - [ ] **Shield AI** — Summer Intern - Hardware Test - Mechanical Engineering · posted Nov 02 (32d ago) · Seattle, WA · S27 confirmed · [apply](https://jobs.ashbyhq.com/shield/ae99a34d-b5cc-44de-88ce-2aebe6874d0b/application?embed=true&utm_source=Simplify&ref=Simplify) <!--a:e63ae16c56312f99-->
   - [ ] 📌 keep on the board <!--s:e63ae16c56312f99-->
-- [ ] **Shield AI** — Electrical Engineering Co-op - Electrical Engineering - Hardware Test · posted Dec 02 (46h ago) · Seattle, WA · S27 confirmed · [apply](https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef/application?embed=true&utm_source=Simplify&ref=Simplify) <!--a:acc50256e099afeb-->
+- [ ] **Shield AI** — Electrical Engineering Co-op - Electrical Engineering - Hardware Test · posted Dec 02 (47h ago) · Seattle, WA · S27 confirmed · [apply](https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef/application?embed=true&utm_source=Simplify&ref=Simplify) <!--a:acc50256e099afeb-->
   - [ ] 📌 keep on the board <!--s:acc50256e099afeb-->
 
 - [ ] **Shield** — 2027 Summer Intern - Hardware Test, Mechanical Engineering - 6426 · posted Dec 01 (3d ago) · Seattle, Washington, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b0f57ad1878ab7c820350cf?utm_campaign=1048&utm_source=git) <!--a:262d0271e1c8b6a1-->
   - [ ] 📌 keep on the board <!--s:262d0271e1c8b6a1-->
+
+- [ ] **ATI** — Design Engineering Intern - Summer 2027 · posted Dec 04 (13h ago) · Cudahy, WI, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6af6065ef10ae27369e15e43?utm_campaign=1048&utm_source=git) <!--a:f64e44e8b75aab50-->
+  - [ ] 📌 keep on the board <!--s:f64e44e8b75aab50-->
 
 ## 🔷 Strong (36)
 
@@ -28,15 +31,15 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
   - [ ] 📌 keep on the board <!--s:6e8e79d0aad27822-->
 - [ ] **Northrop Grumman** — 2027 Manufacturing Engineer Intern- Goleta CA · posted Dec 01 (3d ago) · United States-California-Goleta · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262414?s=gh-internships-2027) <!--a:c2e034dd2df6823d-->
   - [ ] 📌 keep on the board <!--s:c2e034dd2df6823d-->
-- [ ] **Northrop Grumman** — 2027 Test Engineer Intern - Sykesville MD · posted Dec 03 (36h ago) · United States-Maryland-Sykesville · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262868?s=gh-internships-2027) <!--a:b3c5cb85e0d95059-->
+- [ ] **Northrop Grumman** — 2027 Test Engineer Intern - Sykesville MD · posted Dec 03 (37h ago) · United States-Maryland-Sykesville · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262868?s=gh-internships-2027) <!--a:b3c5cb85e0d95059-->
   - [ ] 📌 keep on the board <!--s:b3c5cb85e0d95059-->
 - [ ] **Northrop Grumman** — 2027 Industrial Safety Engineering Intern (Spring) - Magna UT · posted Dec 01 (2d ago) · United States-Utah-Magna · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262501?s=gh-internships-2027) <!--a:28731f8d7d94ae48-->
   - [ ] 📌 keep on the board <!--s:28731f8d7d94ae48-->
 - [ ] **Northrop Grumman** — 2027 Engineering Intern - Radford VA · posted Dec 01 (3d ago) · United States-Virginia-Radford · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262600?s=gh-internships-2027) <!--a:30839da84eeef59f-->
   - [ ] 📌 keep on the board <!--s:30839da84eeef59f-->
-- [ ] **Northrop Grumman** — 2027 Process Engineering Intern - San Diego CA · posted Dec 02 (46h ago) · United States-California-San Diego · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262873?s=gh-internships-2027) <!--a:386542c3ae9f3269-->
+- [ ] **Northrop Grumman** — 2027 Process Engineering Intern - San Diego CA · posted Dec 02 (47h ago) · United States-California-San Diego · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262873?s=gh-internships-2027) <!--a:386542c3ae9f3269-->
   - [ ] 📌 keep on the board <!--s:386542c3ae9f3269-->
-- [ ] **Northrop Grumman** — 2027 Test Engineering Intern - Promontory UT · posted Dec 04 (6h ago) · United States-Utah-Corinne · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263029?s=gh-internships-2027) <!--a:9e1e54ab4915a20c-->
+- [ ] **Northrop Grumman** — 2027 Test Engineering Intern - Promontory UT · posted Dec 04 (7h ago) · United States-Utah-Corinne · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263029?s=gh-internships-2027) <!--a:9e1e54ab4915a20c-->
   - [ ] 📌 keep on the board <!--s:9e1e54ab4915a20c-->
 
 - [ ] **General Atomics** — Intern - Mechanical Test Engineer · posted Nov 24 (10d ago) · Huntsville, Alabama · season unstated · [apply](https://zapply.jobs/l/d/brassring-general-atomics-5238050?s=gh-internships-2027) <!--a:dbcf52696c49f4bf-->
@@ -44,7 +47,7 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 
 - [ ] **Boston Dynamics** — Actuation Mechanical Engineer Intern · posted Dec 02 (40h ago) · Waltham · season unstated · [apply](https://zapply.jobs/l/d/workday-bostondynamics-boston-dynamics-R3446?s=gh-internships-2027) <!--a:9e57864f1b1cad16-->
   - [ ] 📌 keep on the board <!--s:9e57864f1b1cad16-->
-- [ ] **Boston Dynamics** — Actuation Mechanical Engineer Co-Op · posted Dec 04 (12h ago) · Waltham · season unstated · [apply](https://zapply.jobs/l/d/workday-bostondynamics-boston-dynamics-R3452?s=gh-internships-2027) <!--a:2c099f6e93e8aa4d-->
+- [ ] **Boston Dynamics** — Actuation Mechanical Engineer Co-Op · posted Dec 04 (13h ago) · Waltham · season unstated · [apply](https://zapply.jobs/l/d/workday-bostondynamics-boston-dynamics-R3452?s=gh-internships-2027) <!--a:2c099f6e93e8aa4d-->
   - [ ] 📌 keep on the board <!--s:2c099f6e93e8aa4d-->
 - [ ] **Boston Dynamics** — Manipulation Mechanical Engineer Co-Op · posted Dec 02 (40h ago) · Waltham · season unstated · [apply](https://zapply.jobs/l/d/workday-bostondynamics-boston-dynamics-R3412?s=gh-internships-2027) <!--a:30176064716daec3-->
   - [ ] 📌 keep on the board <!--s:30176064716daec3-->
@@ -118,7 +121,7 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **GE Vernova** — GE Vernova Advanced Research Fellow Intern - Power Electronics - Summer 2027 · posted Dec 02 (2d ago) · Niskayuna · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5059984?s=gh-internships-2027) <!--a:30bb2a481b890d84-->
   - [ ] 📌 keep on the board <!--s:30bb2a481b890d84-->
 
-- [ ] **Curtiss-Wright** — Mechanical Engineering Intern · posted Dec 04 (5h ago) · NY-East Farmingdale · season unstated · [apply](https://zapply.jobs/l/d/workday-curtisswright-cw-external-career-site-JR14453?s=gh-internships-2027) <!--a:55fcfde763a89394-->
+- [ ] **Curtiss-Wright** — Mechanical Engineering Intern · posted Dec 04 (6h ago) · NY-East Farmingdale · season unstated · [apply](https://zapply.jobs/l/d/workday-curtisswright-cw-external-career-site-JR14453?s=gh-internships-2027) <!--a:55fcfde763a89394-->
   - [ ] 📌 keep on the board <!--s:55fcfde763a89394-->
 
 - [ ] **Draper** — Simulation Engineer Intern · posted Nov 24 (10d ago) · Cambridge, MA · S27 confirmed · [apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181?utm_source=Simplify&ref=Simplify) <!--a:4bf3d0af263387ca-->
@@ -127,7 +130,7 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
   - [ ] 📌 keep on the board <!--s:6e7d4968954761bd-->
 - [ ] **Draper** — HWIL & Real Time Simulation Intern (Summer 2027) · posted Nov 24 (10d ago) · Cambridge, MA · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-draper-draper-careers-JR003188?s=gh-internships-2027) <!--a:ab69b49cd763ad4e-->
   - [ ] 📌 keep on the board <!--s:ab69b49cd763ad4e-->
-- [ ] **Draper** — Systems Engineer Intern · posted Dec 03 (36h ago) · Cambridge, MA · S27 confirmed · [apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Engineering-Intern--Summer-2027-_JR003202-1?utm_source=Simplify&ref=Simplify) <!--a:da0ff04541ed3c28-->
+- [ ] **Draper** — Systems Engineer Intern · posted Dec 03 (37h ago) · Cambridge, MA · S27 confirmed · [apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Engineering-Intern--Summer-2027-_JR003202-1?utm_source=Simplify&ref=Simplify) <!--a:da0ff04541ed3c28-->
   - [ ] 📌 keep on the board <!--s:da0ff04541ed3c28-->
 
 - [ ] **Emerson** — Mechanical Engineering Intern · posted Dec 02 (2d ago) · Cranberry Township, PA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b107546311724ec505f9a47?utm_campaign=1048&utm_source=git) <!--a:5e38160c40b6f24a-->
@@ -155,7 +158,7 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **Sierra Space** — 2027 Summer Internship - Manufacturing Engineering (Solar, Subsystems, Ops) · posted Dec 02 (2d ago) · Broomfield, CO, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b10b33b277b2b5c22f48dec?utm_campaign=1048&utm_source=git) <!--a:5a66dfadf7bab849-->
   - [ ] 📌 keep on the board <!--s:5a66dfadf7bab849-->
 
-- [ ] **Stryker** — Summer 2027 Internship R&D engineer - Columbia City, IN · posted Dec 04 (12h ago) · Columbia City, Indiana · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-stryker-strykercareers-R572950?s=gh-internships-2027) <!--a:6541206bfec3c8ab-->
+- [ ] **Stryker** — Summer 2027 Internship R&D engineer - Columbia City, IN · posted Dec 04 (13h ago) · Columbia City, Indiana · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-stryker-strykercareers-R572950?s=gh-internships-2027) <!--a:6541206bfec3c8ab-->
   - [ ] 📌 keep on the board <!--s:6541206bfec3c8ab-->
 - [ ] **Stryker** — Intern, Mechanical Engineering · posted Nov 25 (9d ago) · Portage, Michigan · season unstated · [apply](https://zapply.jobs/l/d/workday-stryker-strykercareers-R572896?s=gh-internships-2027) <!--a:d3628a45d73b4cb0-->
   - [ ] 📌 keep on the board <!--s:d3628a45d73b4cb0-->
@@ -170,5 +173,5 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **Westinghouse Electric Company** — Summer Intern - Energy Systems Delivery Stream · posted Nov 27 (7d ago) · Cranberry Township, PA, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6ac4f0920e027c0f3b3abfb4?utm_campaign=1048&utm_source=git) <!--a:a343da422451fab0-->
   - [ ] 📌 keep on the board <!--s:a343da422451fab0-->
 
-### · Wide net (67)
+### · Wide net (68)
 Unlisted companies that still match. Parked on [wide net](https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/3) so they cannot bury the bands above. Ticking 📌 there moves one here.
