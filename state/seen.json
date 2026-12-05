@@ -4,7 +4,7 @@
   "cd97747c42ac0010": "2026-08-07T18:29:28.824045+00:00",
   "d8926edb4eb8cf78": "2026-08-07T18:29:28.824045+00:00"
  },
- "ats_last_warned": "2026-12-04T00:46:39.452742+00:00",
+ "ats_last_warned": "2026-12-05T02:40:56.828389+00:00",
  "board_issue": 4,
  "desc_cache": {
   "005cbb3d15251837": {
@@ -47,13 +47,13 @@
    "checked": "2026-11-03T19:23:31.733009+00:00",
    "snippet": "html { font-family: 'inter', 'inter Fallback', -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, Helvetica, sans-serif; } Radio Frequency (RF) Engineering Intern @ Lockheed Martin | Jobright.ai {\"@context\":\"https://schema.org/\",\"@type\":\"JobPosting\",\"title\":\"Radio Frequency (RF) Engineering Intern\",\"description\":\" Lockheed Martin is hiring an RF Engineering Intern for its Chelmsford campus. The intern will perform technical engineering assignments and gain exposure to RF and microwave design, electronics laboratory testing, and product development. Responsibilities Performs assignments in technical/engineering organizations (e.g., Electronics Engineering) during vacations and short-term breaks from college attendance while enrolled in an accredited degree program Skills Pursuing Bachelor's degree in electrical engineering or a closely related technical field Academic experience or knowledge of using RF/ microwave test equipment is required. This may include: RF Power measurements, DC Power Supplies, Pulse Generators, Digital Multimeters, Power Meters/Sensors, Signal Generators, Network Analyzers, Spectrum Analyzers, Oscilloscopes, etc The candidate must be eligible to obtain a DoD clearance and must be a US citizen Related RF undergrad internship experience is desired Academic experience with RF / microwave project design (active or passive circuit design) is desired. Passive components may include: resistors, capacitors, inductors, etc. Active components may include: FPGAs, Op Amps, Memories, Processors, System on Modules, System on Chip, etc Familiarity with RF/ microwave circuit simulation or 3D electromagnetic simulation tools (i.e. HFSS, CST) is desired Familiarity with troubleshooting designs and resolving integration issues is desired Familiarity with reviewing and interpreting technical documentation such as specifications, schematic diagrams, and test data is desired Demonstrated academic achievement Benefits Medical Dental Vision Flexible work arrangeme"
   },
-  "041aa96160f4bf65": {
-   "checked": "2026-10-20T23:23:50.219411+00:00",
-   "snippet": "{ \"jobLocation\" : { \"@type\" : \"Place\", \"address\" : { \"@type\" : \"PostalAddress\", \"addressCountry\" : \"United States of America\", \"addressLocality\" : \"US-CA-EL SEGUNDO-E04 ~ 2006 E El Segundo Blvd ~ BLDG E04\" } }, \"hiringOrganization\" : { \"name\" : \"\", \"@type\" : \"Organization\", \"sameAs\" : \"\" }, \"identifier\" : { \"name\" : \"Electrical Engineering Intern (Summer 2027)\", \"@type\" : \"PropertyValue\", \"value\" : \"01883021\" }, \"datePosted\" : \"2026-10-20\", \"validThrough\" : \"2026-10-23\", \"employmentType\" : \"FULL_TIME\", \"title\" : \"Electrical Engineering Intern (Summer 2027)\", \"description\" : \"Date Posted: 2026-10-20 Country: United States of America Location: US-CA-EL SEGUNDO-E04 ~ 2006 E El Segundo Blvd ~ BLDG E04 Position Role Type: Onsite U.S. Citizen, U.S. Person, or Immigration Status Requirements: The ability to obtain and maintain a U.S. government issued security clearance is required. U.S. citizenship is required, as only U.S. citizens are eligible for a security clearance Security Clearance Type: DoD Clearance: Secret Security Clearance Status: Active and existing security clearance required after day 1 Are you ready to explore the world of aerospace and defense? Do you want to learn from and collaborate with some of the greatest minds in the industry? At RTX, our internships, co-ops and full-time careers provide an exceptional foundation to work on complex problems, advance your skills and create a safer, more connected world. Discover opportunities to make a difference at RTX. At RTX, the world's largest aerospace and defense company, 185,000 great minds are united by purpose and inspired to make a difference solving the world\u00e2\u0080\u0099s most complex problems. With our three market leading businesses, world-class operations and investments in research and development, we offer capabilities and opportunity no one else can. Together, we push the boundaries of known science and find new ways to connect and protect our world. Collins Aerospace is a leader in technologically advanced"
-  },
   "04681172345fd6c5": {
    "checked": "2026-10-28T22:42:51.791757+00:00",
    "snippet": "{ \"jobLocation\" : { \"@type\" : \"Place\", \"address\" : { \"@type\" : \"PostalAddress\", \"addressCountry\" : \"United States of America\", \"addressLocality\" : \"AZGI01\" } }, \"hiringOrganization\" : { \"name\" : \"0909 SP - Orbital Space Systems\", \"@type\" : \"Organization\", \"sameAs\" : \"\" }, \"identifier\" : { \"name\" : \"2027 Electrical Engineer Intern- Gilbert AZ\", \"@type\" : \"PropertyValue\", \"value\" : \"R10258107\" }, \"datePosted\" : \"2026-10-28\", \"validThrough\" : \"2026-11-02\", \"employmentType\" : \"FULL_TIME\", \"title\" : \"2027 Electrical Engineer Intern- Gilbert AZ\", \"description\" : \"RELOCATION ASSISTANCE: No relocation assistance available CLEARANCE REQUIRED FOR START: No CLEARANCE TYPE: None TRAVEL: No Description At Northrop Grumman, our employees have incredible opportunities to work on revolutionary systems that impact people's lives around the world today, and for generations to come. Our pioneering and inventive spirit has enabled us to be at the forefront of many technological advancements in our nation's history - from the first flight across the Atlantic Ocean, to stealth bombers, to landing on the moon. We look for people who have bold new ideas, courage and a pioneering spirit to join forces to invent the future, and have fun along the way. Our culture thrives on intellectual curiosity, cognitive diversity and bringing your whole self to work \u00e2\u0080\u0094 and we have an insatiable drive to do what others think is impossible. Our employees are not only part of history, they're making history. Northrop Grumman is a space pioneer, supporting government, civil and commercial customers in solving their biggest challenges. Our forward-leaning, innovative spirit is backed by a legacy of expertise that began at the dawn of the space age. Our mission experience in space runs deep, we know our customers well, and our capabilities are unmatched. This is what allows us to provide reliable, agile and affordable space solutions to best serve our customers. From defending freedom to advancing human disco"
+  },
+  "0521184ab3393913": {
+   "checked": "2026-12-05T02:40:56.828389+00:00",
+   "snippet": ""
   },
   "058547aa2846706e": {
    "checked": "2026-11-10T19:35:43.520345+00:00",
@@ -110,6 +110,10 @@
   "0a6f72318433c7ff": {
    "checked": "2026-12-04T20:39:04.788901+00:00",
    "snippet": ""
+  },
+  "0ac0a1b69159e8ba": {
+   "checked": "2026-12-05T02:40:56.828389+00:00",
+   "snippet": "Security check | Jobright (function () { \"use strict\"; var widgetId = null; var widgetReady = false; var submitting = false; var pendingToken = null; var slowTimer = null; var stalledTimer = null; function element(id) { return document.getElementById(id); } function setStatus(message, state) { var status = element(\"challenge-status\"); if (!status) { return; } status.textContent = message; status.setAttribute(\"data-state\", state || \"loading\"); } function showRetry(visible) { var retry = element(\"challenge-retry\"); if (retry) { retry.hidden = !visible; } } function requiresManualContinue() { var form = element(\"challenge-form\"); return form && form.getAttribute(\"data-manual-continue\") === \"true\"; } function setContinueReady(ready) { var continueButton = element(\"challenge-continue\"); if (!continueButton) { return; } continueButton.hidden = !requiresManualContinue(); continueButton.disabled = !ready; } function loadingStatus() { return requiresManualContinue() ? \"Loading secure verification\u2026 Continue is unavailable until verification is complete.\" : \"Loading secure verification\u2026 You\u2019ll continue automatically.\"; } function clearLoadingTimers() { if (slowTimer) { window.clearTimeout(slowTimer); slowTimer = null; } if (stalledTimer) { window.clearTimeout(stalledTimer); stalledTimer = null; } } function startLoadingTimers() { clearLoadingTimers(); slowTimer = window.setTimeout(function () { if (!widgetReady && !submitting) { setStatus( requiresManualContinue() ? \"Still loading \u2014 Continue will become available when verification is complete.\" : \"Still loading \u2014 you\u2019ll continue automatically when the check is ready.\", \"loading\" ); } }, 8000); stalledTimer = window.setTimeout(function () { if (!widgetReady && !submitting) { setStatus(\"The security check is taking longer than expected.\", \"error\"); showRetry(true); } }, 15000); } function markWidgetReady() { if (widgetReady) { return; } widgetReady = true; clearLoadingTimers(); var shell = element(\"challenge-widget-shell\"); if ("
   },
   "0aedea533b62b63a": {
    "checked": "2026-10-22T23:36:45.579881+00:00",
@@ -230,10 +234,6 @@
   "15399560bfbc0398": {
    "checked": "2026-10-24T21:28:13.415059+00:00",
    "snippet": "Security check | Jobright (function () { \"use strict\"; var widgetId = null; var widgetReady = false; var submitting = false; var pendingToken = null; var slowTimer = null; var stalledTimer = null; function element(id) { return document.getElementById(id); } function setStatus(message, state) { var status = element(\"challenge-status\"); if (!status) { return; } status.textContent = message; status.setAttribute(\"data-state\", state || \"loading\"); } function showRetry(visible) { var retry = element(\"challenge-retry\"); if (retry) { retry.hidden = !visible; } } function requiresManualContinue() { var form = element(\"challenge-form\"); return form && form.getAttribute(\"data-manual-continue\") === \"true\"; } function setContinueReady(ready) { var continueButton = element(\"challenge-continue\"); if (!continueButton) { return; } continueButton.hidden = !requiresManualContinue(); continueButton.disabled = !ready; } function loadingStatus() { return requiresManualContinue() ? \"Loading secure verification\u2026 Continue is unavailable until verification is complete.\" : \"Loading secure verification\u2026 You\u2019ll continue automatically.\"; } function clearLoadingTimers() { if (slowTimer) { window.clearTimeout(slowTimer); slowTimer = null; } if (stalledTimer) { window.clearTimeout(stalledTimer); stalledTimer = null; } } function startLoadingTimers() { clearLoadingTimers(); slowTimer = window.setTimeout(function () { if (!widgetReady && !submitting) { setStatus( requiresManualContinue() ? \"Still loading \u2014 Continue will become available when verification is complete.\" : \"Still loading \u2014 you\u2019ll continue automatically when the check is ready.\", \"loading\" ); } }, 8000); stalledTimer = window.setTimeout(function () { if (!widgetReady && !submitting) { setStatus(\"The security check is taking longer than expected.\", \"error\"); showRetry(true); } }, 15000); } function markWidgetReady() { if (widgetReady) { return; } widgetReady = true; clearLoadingTimers(); var shell = element(\"challenge-widget-shell\"); if ("
-  },
-  "1590cafde9e0da96": {
-   "checked": "2026-10-20T23:23:50.219411+00:00",
-   "snippet": "{ \"jobLocation\" : { \"@type\" : \"Place\", \"address\" : { \"@type\" : \"PostalAddress\", \"addressCountry\" : \"United States of America\", \"addressLocality\" : \"FLTA01\" } }, \"hiringOrganization\" : { \"name\" : \"0090 CORP-Corporate Office\", \"@type\" : \"Organization\", \"sameAs\" : \"\" }, \"identifier\" : { \"name\" : \"2027 Cyber Systems Engineer Intern-Tampa FL\", \"@type\" : \"PropertyValue\", \"value\" : \"R10249196\" }, \"datePosted\" : \"2026-10-20\", \"validThrough\" : \"2026-10-23\", \"employmentType\" : \"FULL_TIME\", \"title\" : \"2027 Cyber Systems Engineer Intern-Tampa FL\", \"description\" : \"RELOCATION ASSISTANCE: No relocation assistance available CLEARANCE REQUIRED FOR START: Yes CLEARANCE TYPE: Top Secret TRAVEL: No Description At Northrop Grumman, our employees have incredible opportunities to work on revolutionary systems that impact people's lives around the world today, and for generations to come. Our pioneering and inventive spirit has enabled us to be at the forefront of many technological advancements in our nation's history - from the first flight across the Atlantic Ocean, to stealth bombers, to landing on the moon. We look for people who have bold new ideas, courage and a pioneering spirit to join forces to invent the future, and have fun along the way. Our culture thrives on intellectual curiosity, cognitive diversity and bringing your whole self to work \u00e2\u0080\u0094 and we have an insatiable drive to do what others think is impossible. Our employees are not only part of history, they're making history. Northrop Grumman Mission Systems is a trusted provider of mission-enabling solutions for global security. We have a wide portfolio of secure, affordable, integrated, and multi-domain systems and technologies. Our differentiated battle management and cyber solutions deliver timely, mission-enabling information and provide superior situational awareness and understanding to protect the U.S. and its global allies. An internship at Northrop Grumman is unique. Sure, you\u00e2\u0080\u0099ll learn new skills, explore our "
   },
   "1598e7e4d8197eda": {
    "checked": "2026-10-27T04:37:49.145011+00:00",
@@ -631,6 +631,10 @@
    "checked": "2026-11-11T11:39:10.238849+00:00",
    "snippet": "html { font-family: 'inter', 'inter Fallback', -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, Helvetica, sans-serif; } 2027 Systems Engineering Co-op \u2013 Special Operations Aviation Mainline (Onsite) @ RTX | Jobright.ai {\"@context\":\"https://schema.org/\",\"@type\":\"JobPosting\",\"title\":\"2027 Systems Engineering Co-op \u2013 Special Operations Aviation Mainline (Onsite)\",\"description\":\" RTX is an aerospace and defense company developing technologies for a safer, more connected world. The Systems Engineering Co-op will support the development and integration of avionics capabilities for MH-47 and MH-60 helicopters, including requirements development, verification, and systems integration laboratory testing. Responsibilities Work alongside systems engineers developing and integrating avionics capabilities for MH-47 and MH-60 helicopters Learn how customer and system-level requirements are captured, decomposed, allocated, reviewed, and ultimately verified Help develop engineering requirements and test procedures for new capabilities Perform hands-on testing in Systems Integration Laboratories (SILs) that replicate aircraft avionics and cockpit environments See how engineering decisions made in Cedar Rapids ultimately support aircraft and crews operating in demanding environments Skills U.S. citizenship is required, as only U.S. citizens are authorized to access information under this program/contract High School Diploma or equivalent Must be pursuing Bachelor's or Advanced degree in Mechanical or Aerospace Engineering or Science, Technology, Engineering, Mathematics major and actively enrolled through the completion of the internship/co-op session An interest in aviation, avionics, software, systems engineering, integration, or test Coursework or experience involving requirements, software, electronics, embedded systems, testing, or systems design Familiarity with Agile development or tools such as DOORS, JAMA, JIRA, or ALM Experience working on technical projects where you"
   },
+  "404bbf5589221e44": {
+   "checked": "2026-12-05T02:40:56.828389+00:00",
+   "snippet": "Security check | Jobright (function () { \"use strict\"; var widgetId = null; var widgetReady = false; var submitting = false; var pendingToken = null; var slowTimer = null; var stalledTimer = null; function element(id) { return document.getElementById(id); } function setStatus(message, state) { var status = element(\"challenge-status\"); if (!status) { return; } status.textContent = message; status.setAttribute(\"data-state\", state || \"loading\"); } function showRetry(visible) { var retry = element(\"challenge-retry\"); if (retry) { retry.hidden = !visible; } } function requiresManualContinue() { var form = element(\"challenge-form\"); return form && form.getAttribute(\"data-manual-continue\") === \"true\"; } function setContinueReady(ready) { var continueButton = element(\"challenge-continue\"); if (!continueButton) { return; } continueButton.hidden = !requiresManualContinue(); continueButton.disabled = !ready; } function loadingStatus() { return requiresManualContinue() ? \"Loading secure verification\u2026 Continue is unavailable until verification is complete.\" : \"Loading secure verification\u2026 You\u2019ll continue automatically.\"; } function clearLoadingTimers() { if (slowTimer) { window.clearTimeout(slowTimer); slowTimer = null; } if (stalledTimer) { window.clearTimeout(stalledTimer); stalledTimer = null; } } function startLoadingTimers() { clearLoadingTimers(); slowTimer = window.setTimeout(function () { if (!widgetReady && !submitting) { setStatus( requiresManualContinue() ? \"Still loading \u2014 Continue will become available when verification is complete.\" : \"Still loading \u2014 you\u2019ll continue automatically when the check is ready.\", \"loading\" ); } }, 8000); stalledTimer = window.setTimeout(function () { if (!widgetReady && !submitting) { setStatus(\"The security check is taking longer than expected.\", \"error\"); showRetry(true); } }, 15000); } function markWidgetReady() { if (widgetReady) { return; } widgetReady = true; clearLoadingTimers(); var shell = element(\"challenge-widget-shell\"); if ("
+  },
   "412b82885fdfbaad": {
    "checked": "2026-10-29T17:17:13.600893+00:00",
    "snippet": "{ \"jobLocation\" : { \"@type\" : \"Place\", \"address\" : { \"@type\" : \"PostalAddress\", \"addressCountry\" : \"United States of America\", \"addressLocality\" : \"UTRO01\" } }, \"hiringOrganization\" : { \"name\" : \"0090 CORP-Corporate Office\", \"@type\" : \"Organization\", \"sameAs\" : \"\" }, \"identifier\" : { \"name\" : \"2027 Parts Materials and Process Engineering Intern- Roy UT\", \"@type\" : \"PropertyValue\", \"value\" : \"R10258248\" }, \"datePosted\" : \"2026-10-29\", \"validThrough\" : \"2026-11-04\", \"employmentType\" : \"FULL_TIME\", \"title\" : \"2027 Parts Materials and Process Engineering Intern- Roy UT\", \"description\" : \"RELOCATION ASSISTANCE: No relocation assistance available CLEARANCE REQUIRED FOR START: No CLEARANCE TYPE: Secret TRAVEL: No Description At Northrop Grumman, our employees have incredible opportunities to work on revolutionary systems that impact people's lives around the world today, and for generations to come. Our pioneering and inventive spirit has enabled us to be at the forefront of many technological advancements in our nation's history - from the first flight across the Atlantic Ocean, to stealth bombers, to landing on the moon. We look for people who have bold new ideas, courage and a pioneering spirit to join forces to invent the future, and have fun along the way. Our culture thrives on intellectual curiosity, cognitive diversity and bringing your whole self to work \u00e2\u0080\u0094 and we have an insatiable drive to do what others think is impossible. Our employees are not only part of history, they're making history. Northrop Grumman Defense Systems is a full-spectrum provider of innovative mission critical solutions in aircraft sustainment and modernization, training and simulation, integrated battle command systems, advanced weapons, and software development and IT modernization and sustainment, focused on dynamic mission-sets with quick-turn requirements for a wide variety of national security, military and civilian customers. Defense Systems aspires to be the fastest growing global "
@@ -654,6 +658,10 @@
   "451ca2cee74054a0": {
    "checked": "2026-12-03T14:55:53.352767+00:00",
    "snippet": "Zoox - Contract Student Worker \u2013 Firmware Engineer (FW Core System Services) .template-btn-submit.hex-color {background: #51EBAF;border-color: #4ddfa6;color: #184735;}.template-btn-submit.hex-color:visited {color: #184735;}.template-btn-submit.hex-color:hover {background: #4ddfa6;color: #184735;}.template-btn-submit.hex-color:active,.template-btn-submit.hex-color:focus {background: #39a57b;color: #184735;} @font-face {font-family: 'Meta';src: url(\"https://cdn.lever.co/fonts/Meta/metaboldlf-webfont-2017.woff\") format('woff');font-weight: 600;font-style: normal;}@font-face {font-family: 'Meta';src: url(\"https://cdn.lever.co/fonts/Meta/metanormal-webfont-2017.woff\") format('woff');font-weight: 400;font-style: normal;}@font-face {font-family: 'Meta';src: url(\"https://cdn.lever.co/fonts/Meta/metanormalitaliclf-webfont-2017.woff\") format('woff');font-weight: 400;font-style: italic;}@font-face {font-family: 'Meta';src: url(\"https://cdn.lever.co/fonts/Meta/metabolditaliclf-webfont-2017.woff\") format('woff');font-weight: 600;font-style: italic;}@font-face {font-family: 'Meta-Caps';src: url(\"https://cdn.lever.co/fonts/Meta/MetaScWeb-Normal.eot\");src: url(\"https://cdn.lever.co/fonts/Meta/MetaScWeb-Normal.woff\") format('woff');font-weight: 400;font-style: normal;}@font-face {font-family: 'Avenir';src: url(\"https://cdn.lever.co/fonts/Avenir/Avenir-Next-Pro-Regular.eot\");src: url(\"https://cdn.lever.co/fonts/Avenir/Avenir-Next-Pro-Regular.woff\") format('woff');src: url(\"https://cdn.lever.co/fonts/Avenir/Avenir-Next-Pro-Regular.ttf\") format('truetype');font-weight: normal;font-style: normal;}.caps-label,.classic-table th,h4,h6,th,.btn,.submit,.btn-large,.submit-large,.btn-large-secondary,.dark-button,.toggle-label,.gated-feature:before,.gated-feature-inline:before,.gated-feature-inline-enterprise:before,.gated-feature-inline-professional:before,.gated-feature-inline-starter:before,.gated-feature-block:before,.gated-feature-block-pro:before,.cc-btn {font: 14px/1.4em 'Meta-Caps', san"
+  },
+  "46982d5e95aab806": {
+   "checked": "2026-12-05T02:40:56.828389+00:00",
+   "snippet": ""
   },
   "4735d8f54954c709": {
    "checked": "2026-11-26T07:52:24.204906+00:00",
@@ -807,10 +815,6 @@
    "checked": "2026-11-23T23:44:09.946946+00:00",
    "snippet": "html { font-family: 'inter', 'inter Fallback', -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, Helvetica, sans-serif; } Electrical / CAD Engineering Intern @ Intellian Technologies | Jobright.ai {\"@context\":\"https://schema.org/\",\"@type\":\"JobPosting\",\"title\":\"Electrical / CAD Engineering Intern\",\"description\":\" Intellian Technologies develops satellite antennas and terminals for global connectivity. The Electrical / CAD Engineering Intern will support the Electrical Engineering group in developing and testing SatCom user terminal subsystems, including PCB layout, circuit design, lab validation, and AI-driven automation of hardware development tasks. Responsibilities Design Support: Assist in creating and reviewing hardware design documents, including block diagrams, schematics, and Bills of Materials (BOM) PCB & CAD Work: Work alongside senior engineers and support PCB layout tasks, including component placement and routing feasibility studies for digital, analog, and RF signals Lab Testing: Participate in board bring-up, debugging, and validation of prototypes using oscilloscopes, function generators, and multimeters Simulation: Assist senior engineers in conducting signal and power integrity (SI/PI) simulations Automation & AI Project: Use your Python skills to investigate and develop Python scripts that automate repetitive CAD tasks or data analysis from lab testing AI Integration: Explore and implement AI-assisted tools to optimize schematic generation, part selection, or design rule checks (DRC) Documentation: Maintain detailed lab notes and assist in producing final documentation for fabrication, such as Gerber and drill files Document design, test, debug, and validation details in technical development cycles Skills Currently enrolled in or a recent graduate of a B.S. or M.S. program in Electrical Engineering, Electrical and Computer Engineering, Computer Science or related major Understanding of circuit theory, microelectronics, and electrical power sys"
   },
-  "5824bf4d41a09f67": {
-   "checked": "2026-10-20T23:23:50.219411+00:00",
-   "snippet": "{ \"jobLocation\" : { \"@type\" : \"Place\", \"address\" : { \"@type\" : \"PostalAddress\", \"addressCountry\" : \"United States of America\", \"addressLocality\" : \"US-FL-LARGO-382SS ~ 7887 Bryan Dairy Rd. ~ BLDG 100\" } }, \"hiringOrganization\" : { \"name\" : \"\", \"@type\" : \"Organization\", \"sameAs\" : \"\" }, \"identifier\" : { \"name\" : \"Electrical Test Engineering Intern (Summer 2027)\", \"@type\" : \"PropertyValue\", \"value\" : \"01881562\" }, \"datePosted\" : \"2026-10-20\", \"validThrough\" : \"2026-10-23\", \"employmentType\" : \"FULL_TIME\", \"title\" : \"Electrical Test Engineering Intern (Summer 2027)\", \"description\" : \"Date Posted: 2026-10-20 Country: United States of America Location: US-FL-LARGO-382SS ~ 7887 Bryan Dairy Rd. ~ BLDG 100 Position Role Type: Onsite U.S. Citizen, U.S. Person, or Immigration Status Requirements: U.S. citizenship is required, as only U.S. citizens are authorized to access information under this program/contract. Security Clearance Type: None/Not Required Security Clearance Status: Not Required Are you ready to explore the world of aerospace and defense? Do you want to learn from and collaborate with some of the greatest minds in the industry? At RTX, our internships, co-ops and full-time careers provide an exceptional foundation to work on complex problems, advance your skills and create a safer, more connected world. Discover opportunities to make a difference at RTX. At RTX, the world's largest aerospace and defense company, 185,000 great minds are united by purpose and inspired to make a difference solving the world\u00e2\u0080\u0099s most complex problems. With our three market leading businesses, world-class operations and investments in research and development, we offer capabilities and opportunity no one else can. Together, we push the boundaries of known science and find new ways to connect and protect our world. Collins Aerospace is a leader in technologically advanced, intelligent solutions that help redefine the aerospace and defense industry. With a comprehensive portfolio and d"
-  },
   "58a83d7153e12ea2": {
    "checked": "2026-11-25T21:31:30.794920+00:00",
    "snippet": "{ \"jobLocation\" : { \"@type\" : \"Place\", \"address\" : { \"@type\" : \"PostalAddress\", \"addressCountry\" : \"United States of America\", \"addressLocality\" : \"MA - Cambridge\" } }, \"applicantLocationRequirements\" : { \"@type\" : \"Country\", \"name\" : \"United States of America\" }, \"jobLocationType\" : \"TELECOMMUTE\", \"hiringOrganization\" : { \"name\" : \"The Charles Stark Draper Laboratory, Inc.\", \"@type\" : \"Organization\", \"sameAs\" : \"\" }, \"identifier\" : { \"name\" : \"HWIL & Real Time Simulation Intern (Summer 2027)\", \"@type\" : \"PropertyValue\", \"value\" : \"JR003188\" }, \"datePosted\" : \"2026-11-24\", \"employmentType\" : \"FULL_TIME\", \"title\" : \"HWIL & Real Time Simulation Intern (Summer 2027)\", \"description\" : \"Overview: Draper is an independent, nonprofit research and development company headquartered in Cambridge, MA. The 2,000+ employees of Draper tackle important national challenges with a promise of delivering successful and usable solutions. From military defense and space exploration to biomedical engineering, lives often depend on the solutions we provide. Our multidisciplinary teams of engineers and scientists work in a collaborative environment that inspires the cross-fertilization of ideas necessary for true innovation. For more information about Draper, visit www.draper.com. Job Description Summary: Gain experience for your career in the Draper Simulation Laboratory! The Draper Hardware in the Loop Simulation Group is responsible for designing and developing dynamic simulations and infrastructure for rapid assessment, integration, and test of complex systems. Some of our projects focus on the development of software based simulations of cutting edge aerospace systems. Other projects focus on building and utilizing high-fidelity real time simulations of new avionics components, flight computers and Inertial Measurement Units. Job Description: Duties/Responsibilities Design, develop, and enhancement engineering solutions for challenging problems. Implement, test, perform analysis, and "
@@ -907,6 +911,10 @@
    "checked": "2026-11-18T02:49:15.489672+00:00",
    "snippet": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-KLFN6B23'); Intern - Mechanical Engineer | General Atomics and Affiliated Companies Fields marked with an asterisk ( ) are required. {{LoginBoxUsername}} This doesn't seem to be a valid email address. Required field Email or Username incorrect. Password Required field Password incorrect. Forgot Username or Password? Forgot password? Sign in Don't have an account yet? An error occurred while trying to login. Please clear browser cache and cookies and try again Click here for steps to clear cache and cookies Sign in Choose your sign in option {{dynamicStrings.Button_LogIn}} You can sign in using social media or with your {{LoginBoxUsername}} and password. -1\" ng-click=\"LoginWithSocialMedia('1')\"> Sign in with LinkedIn -1\" ng-click=\"LoginWithSocialMedia('2')\"> Sign in with Facebook -1\" ng-click=\"LoginWithSocialMedia('3')\"> Sign in with Twitter {{dynamicStrings.SignIn_Or}} {{dynamicStrings.ScreenReaderEnterUserNamePass.replace('[username]',LoginBoxUsername)}} Sign in using username and password {{tgSettings.SiteGeneralSubmissionLinkText}} {{tgSettings.SiteGeneralSubmissionButtonText}} Back Choose your sign in option {{dynamicStrings.Button_LogIn}} You can skip sign in, use social media, or sign in with your {{LoginBoxUsername}} and password. You can sign in using social media or with your {{LoginBoxUsername}} and password. Skip sign in option Skip sign in {{dynamicStrings.SignIn_Or}} You have been signed out due to inactivity. Sign in using social media options. -1\" href=\"#0\" role=\"button\"> Sign in with LinkedIn -1\" href=\"#0\" role=\"button\"> Sign in with Facebook -1\" href=\"#0\" role=\"button\"> Sign in with Twitter {{dynamicStrings.SignIn_Or}} {{dynam"
   },
+  "6291d4532dca30c4": {
+   "checked": "2026-12-05T02:40:56.828389+00:00",
+   "snippet": ""
+  },
   "6293f3d4bbea4fe2": {
    "checked": "2026-11-19T01:55:46.335036+00:00",
    "snippet": "body { visibility: visible !important; } (function() { const theme = localStorage.getItem('theme') || 'light'; if (theme === 'dark') { document.documentElement.classList.add('dark'); } document.documentElement.classList.add('theme-loaded'); })(); (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-5LFC4L6M'); window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-6H6Q1VVY5L'); (function(c,l,a,r,i,t,y){ c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)}; t=l.createElement(r);t.async=1;t.src=\"https://www.clarity.ms/tag/\"+i; y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y); })(window, document, \"clarity\", \"script\", \"vkrgv07ff6\"); Latest Entry-Level & New Grad Jobs \u00e2\u0080\u0094 Apply in Seconds | Zapply { \"@context\": \"https://schema.org\", \"@type\": \"Organization\", \"@id\": \"https://zapply.jobs/#organization\", \"name\": \"Zapply\", \"alternateName\": \"Zapply Jobs\", \"url\": \"https://zapply.jobs/\", \"logo\": \"https://zapply.jobs/zapply-icon.png\", \"description\": \"Zapply is a free Chrome extension and job board that automates job applications for students, new graduates, and early-career professionals.\", \"address\": { \"@type\": \"PostalAddress\", \"streetAddress\": \"ABC\", \"addressLocality\": \"Austin\", \"addressRegion\": \"TX\", \"postalCode\": \"78727\", \"addressCountry\": \"US\" }, \"contactPoint\": { \"@type\": \"ContactPoint\", \"email\": \"support@zapply.jobs\", \"contactType\": \"customer support\" }, \"sameAs\": [ \"https://www.instagram.com/zapply.jobs\", \"https://www.tiktok.com/@zapply.jobs\", \"https://www.linkedin.com/company/zapply-jobs\", \"https://discord.com/invite/UswBsduwcD\", \"https://www.reddit.com/r/Zapply/\", \"https://github.com/zapplyjobs\" ] } @font"
@@ -974,10 +982,6 @@
   "69174431d5f9dcc7": {
    "checked": "2026-11-12T01:40:13.278050+00:00",
    "snippet": "{ \"jobLocation\" : { \"@type\" : \"Place\", \"address\" : { \"@type\" : \"PostalAddress\", \"addressCountry\" : \"United States of America\", \"addressLocality\" : \"US-IN-FT WAYNE-150A ~ 1010 Production Rd ~ BLDG 150A\" } }, \"hiringOrganization\" : { \"name\" : \"\", \"@type\" : \"Organization\", \"sameAs\" : \"\" }, \"identifier\" : { \"name\" : \"Electrical (Firmware) Engineering Intern (Summer 2027)(Onsite)\", \"@type\" : \"PropertyValue\", \"value\" : \"01888316\" }, \"datePosted\" : \"2026-11-11\", \"validThrough\" : \"2026-11-16\", \"employmentType\" : \"FULL_TIME\", \"title\" : \"Electrical (Firmware) Engineering Intern (Summer 2027)(Onsite)\", \"description\" : \"Date Posted: 2026-11-11 Country: United States of America Location: US-IN-FT WAYNE-150A ~ 1010 Production Rd ~ BLDG 150A Position Role Type: Onsite U.S. Citizen, U.S. Person, or Immigration Status Requirements: U.S. citizenship is required, as only U.S. citizens are authorized to access information under this program/contract. Security Clearance Type: None/Not Required Security Clearance Status: Not Required Are you ready to explore the world of aerospace and defense? Do you want to learn from and collaborate with some of the greatest minds in the industry? At RTX, our internships, co-ops and full-time careers provide an exceptional foundation to work on complex problems, advance your skills and create a safer, more connected world. Discover opportunities to make a difference at RTX. At RTX, the world's largest aerospace and defense company, 185,000 great minds are united by purpose and inspired to make a difference solving the world\u00e2\u0080\u0099s most complex problems. With our three market leading businesses, world-class operations and investments in research and development, we offer capabilities and opportunity no one else can. Together, we push the boundaries of known science and find new ways to connect and protect our world. Collins Aerospace is a leader in technologically advanced, intelligent solutions that help redefine the aerospace and defense industry. With a"
-  },
-  "6943633a37571679": {
-   "checked": "2026-10-21T02:01:23.663886+00:00",
-   "snippet": "{ \"jobLocation\" : { \"@type\" : \"Place\", \"address\" : { \"@type\" : \"PostalAddress\", \"addressCountry\" : \"United States of America\", \"addressLocality\" : \"US-AZ-TUCSON-M10 ~ 3360 E Hemisphere Loop ~ BLDG M10\" } }, \"hiringOrganization\" : { \"name\" : \"\", \"@type\" : \"Organization\", \"sameAs\" : \"\" }, \"identifier\" : { \"name\" : \"Electrical Components Engineer Intern (Summer 2027)(Onsite)\", \"@type\" : \"PropertyValue\", \"value\" : \"01879761\" }, \"datePosted\" : \"2026-10-20\", \"validThrough\" : \"2026-10-31\", \"employmentType\" : \"FULL_TIME\", \"title\" : \"Electrical Components Engineer Intern (Summer 2027)(Onsite)\", \"description\" : \"Date Posted: 2026-10-20 Country: United States of America Location: US-AZ-TUCSON-M10 ~ 3360 E Hemisphere Loop ~ BLDG M10 Position Role Type: Onsite U.S. Citizen, U.S. Person, or Immigration Status Requirements: The ability to obtain and maintain a U.S. government issued security clearance is required. U.S. citizenship is required, as only U.S. citizens are eligible for a security clearance Security Clearance Type: DoD Clearance: Secret Security Clearance Status: Active and existing security clearance required after day 1 Are you ready to explore the world of aerospace and defense? Do you want to learn from and collaborate with some of the greatest minds in the industry? At RTX, our internships, co-ops and full-time careers provide an exceptional foundation to work on complex problems, advance your skills and create a safer, more connected world. Discover opportunities to make a difference at RTX. The Parts, Libraries, and Obsolescence Department is looking for individuals to provide Components Engineering support for the circuit card design process, turning designs into robust and reliable reality. Individuals will interface with multiple internal stakeholders and external suppliers to develop high quality producible designs. Team members will be exposed to all phases of the circuit card lifecycle from development through production and will present their findings thr"
   },
   "6a081f51470854a9": {
    "checked": "2026-10-30T10:41:07.550484+00:00",
@@ -1355,10 +1359,6 @@
    "checked": "2026-10-29T10:40:40.121989+00:00",
    "snippet": "html { font-family: 'inter', 'inter Fallback', -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, Helvetica, sans-serif; } Manufacturing Engineering Intern @ Arc | Jobright.ai {\"@context\":\"https://schema.org/\",\"@type\":\"JobPosting\",\"title\":\"Manufacturing Engineering Intern\",\"description\":\" Arc is electrifying the marine industry and scaling production of electric vessels. The Manufacturing Engineering Intern will lead a scoped production improvement project, helping improve processes, tools, quality, and manufacturability. Responsibilities Observe production processes and perform time studies to identify bottlenecks, excess motion, rework, and opportunities to reduce build hours Create and improve work instructions, process flows, and assembly sequences with input from technicians and engineers Design, prototype, and validate tools, fixtures, and shop aids that improve repeatability, ergonomics, and build quality Support root-cause investigations into production issues and help implement corrective actions Partner with design engineering and quality to improve manufacturability and support the introduction of new parts or processes Use build and quality data to compare performance before and after changes, documenting results and lessons learned Present your project, results, and recommended next steps to the team at the end of the internship Skills Pursuing a degree in Manufacturing, Mechanical or a related engineering discipline Experience building, assembling, testing, or improving hardware through coursework, a student team, research, an internship, or personal projects Foundational understanding of engineering drawings, tolerances, and common manufacturing or assembly methods Basic ability to create or modify parts in a 3D CAD tool Ability to organize and analyze data using Excel, Google Sheets, or a similar tool Clear communication, attention to detail, and a collaborative approach to solving problems Willingness to work hands-on in a production environment,"
   },
-  "9567481afb97f323": {
-   "checked": "2026-10-20T23:23:50.219411+00:00",
-   "snippet": "{ \"jobLocation\" : { \"@type\" : \"Place\", \"address\" : { \"@type\" : \"PostalAddress\", \"addressCountry\" : \"United States of America\", \"addressLocality\" : \"Richardson, TX\" } }, \"hiringOrganization\" : { \"name\" : \"1000 Micron Technology, Inc.\", \"@type\" : \"Organization\", \"sameAs\" : \"\" }, \"identifier\" : { \"name\" : \"Intern - Design Engineer, HBM\", \"@type\" : \"PropertyValue\", \"value\" : \"JR112545\" }, \"datePosted\" : \"2026-10-19\", \"employmentType\" : \"FULL_TIME\", \"title\" : \"Intern - Design Engineer, HBM\", \"description\" : \"Our vision is to transform how the world uses information to enrich life for all. Micron Technology is a world leader in innovating memory and storage solutions that accelerate the transformation of information into intelligence, inspiring the world to learn, communicate and advance faster than ever. At Micron, we are transforming how the world uses information to enrich life. The High Bandwidth Memory (HBM) Design team develops industry-leading memory solutions that power artificial intelligence (AI), high-performance computing, graphics, and data-center applications. Our engineers collaborate across global teams to deliver next-generation memory architectures, advanced design methodologies, and innovative semiconductor solutions. As an HBM Design Engineer Intern, you will work alongside experienced memory engineers on the design, development, and validation of advanced HBM products. This role provides hands-on experience with digital design, circuit design, design verification, simulation, and semiconductor development flows while collaborating with Design, Verification, Physical Design, Product Engineering, and CAD teams. Responsibilities Assist with the design, simulation, analysis, and verification of HBM memory and logic circuits using industry-standard EDA tools. Support RTL development, circuit implementation, timing analysis, power analysis, and functional verification activities. Develop scripting, automation, and AI-assisted workflows to improve design pro"
-  },
   "95da076d4cb191a4": {
    "checked": "2026-10-29T05:22:41.147103+00:00",
    "snippet": "{ \"jobLocation\" : { \"@type\" : \"Place\", \"address\" : { \"@type\" : \"PostalAddress\", \"addressCountry\" : \"United States of America\", \"addressLocality\" : \"AZGI04\" } }, \"hiringOrganization\" : { \"name\" : \"0090 CORP-Corporate Office\", \"@type\" : \"Organization\", \"sameAs\" : \"\" }, \"identifier\" : { \"name\" : \"2027 Structural Engineer Intern - Gilbert AZ\", \"@type\" : \"PropertyValue\", \"value\" : \"R10258208\" }, \"datePosted\" : \"2026-10-28\", \"validThrough\" : \"2026-11-01\", \"employmentType\" : \"FULL_TIME\", \"title\" : \"2027 Structural Engineer Intern - Gilbert AZ\", \"description\" : \"RELOCATION ASSISTANCE: Relocation assistance may be available CLEARANCE REQUIRED FOR START: No CLEARANCE TYPE: None TRAVEL: Yes, 10% of the Time Description At Northrop Grumman, our employees have incredible opportunities to work on revolutionary systems that impact people's lives around the world today, and for generations to come. Our pioneering and inventive spirit has enabled us to be at the forefront of many technological advancements in our nation's history - from the first flight across the Atlantic Ocean, to stealth bombers, to landing on the moon. We look for people who have bold new ideas, courage and a pioneering spirit to join forces to invent the future, and have fun along the way. Our culture thrives on intellectual curiosity, cognitive diversity and bringing your whole self to work \u00e2\u0080\u0094 and we have an insatiable drive to do what others think is impossible. Our employees are not only part of history, they're making history. Northrop Grumman is a space pioneer, supporting government, civil and commercial customers in solving their biggest challenges. Our forward-leaning, innovative spirit is backed by a legacy of expertise that began at the dawn of the space age. Our mission experience in space runs deep, we know our customers well, and our capabilities are unmatched. This is what allows us to provide reliable, agile and affordable space solutions to best serve our customers. From defending freedom to ad"
@@ -1385,6 +1385,10 @@
   },
   "97424ffd1a7f94ca": {
    "checked": "2026-12-02T10:38:01.846489+00:00",
+   "snippet": ""
+  },
+  "976fa161f255cab4": {
+   "checked": "2026-12-05T02:40:56.828389+00:00",
    "snippet": ""
   },
   "977a0641b42b4d2a": {
@@ -1438,6 +1442,10 @@
   "9d648ed11dad5f70": {
    "checked": "2026-11-11T00:14:44.232295+00:00",
    "snippet": "{ \"jobLocation\" : { \"@type\" : \"Place\", \"address\" : { \"@type\" : \"PostalAddress\", \"addressCountry\" : \"United States of America\", \"addressLocality\" : \"VADU05\" } }, \"hiringOrganization\" : { \"name\" : \"0909 SP - Orbital Space Systems\", \"@type\" : \"Organization\", \"sameAs\" : \"\" }, \"identifier\" : { \"name\" : \"2027 Systems Engineer Intern - Dulles VA or McLean VA\", \"@type\" : \"PropertyValue\", \"value\" : \"R10259857\" }, \"datePosted\" : \"2026-11-10\", \"validThrough\" : \"2026-11-17\", \"employmentType\" : \"FULL_TIME\", \"title\" : \"2027 Systems Engineer Intern - Dulles VA or McLean VA\", \"description\" : \"RELOCATION ASSISTANCE: Relocation assistance may be available CLEARANCE REQUIRED FOR START: No CLEARANCE TYPE: None TRAVEL: No Description At Northrop Grumman, our employees have incredible opportunities to work on revolutionary systems that impact people's lives around the world today, and for generations to come. Our pioneering and inventive spirit has enabled us to be at the forefront of many technological advancements in our nation's history - from the first flight across the Atlantic Ocean, to stealth bombers, to landing on the moon. We look for people who have bold new ideas, courage and a pioneering spirit to join forces to invent the future, and have fun along the way. Our culture thrives on intellectual curiosity, cognitive diversity and bringing your whole self to work \u00e2\u0080\u0094 and we have an insatiable drive to do what others think is impossible. Our employees are not only part of history, they're making history. At Northrop Grumman, our employees have incredible opportunities to work on revolutionary systems that impact people's lives around the world today and for generations to come. Our pioneering and innovative spirit has enabled us to be at the forefront of many technological advancements in our nation's history - from the first flight across the Atlantic Ocean, to stealth bombers, to landing on the moon. We look for people who have bold new ideas, courage, and a pioneering spirit "
+  },
+  "9e23b88866e693a1": {
+   "checked": "2026-12-05T02:40:56.828389+00:00",
+   "snippet": "Security check | Jobright (function () { \"use strict\"; var widgetId = null; var widgetReady = false; var submitting = false; var pendingToken = null; var slowTimer = null; var stalledTimer = null; function element(id) { return document.getElementById(id); } function setStatus(message, state) { var status = element(\"challenge-status\"); if (!status) { return; } status.textContent = message; status.setAttribute(\"data-state\", state || \"loading\"); } function showRetry(visible) { var retry = element(\"challenge-retry\"); if (retry) { retry.hidden = !visible; } } function requiresManualContinue() { var form = element(\"challenge-form\"); return form && form.getAttribute(\"data-manual-continue\") === \"true\"; } function setContinueReady(ready) { var continueButton = element(\"challenge-continue\"); if (!continueButton) { return; } continueButton.hidden = !requiresManualContinue(); continueButton.disabled = !ready; } function loadingStatus() { return requiresManualContinue() ? \"Loading secure verification\u2026 Continue is unavailable until verification is complete.\" : \"Loading secure verification\u2026 You\u2019ll continue automatically.\"; } function clearLoadingTimers() { if (slowTimer) { window.clearTimeout(slowTimer); slowTimer = null; } if (stalledTimer) { window.clearTimeout(stalledTimer); stalledTimer = null; } } function startLoadingTimers() { clearLoadingTimers(); slowTimer = window.setTimeout(function () { if (!widgetReady && !submitting) { setStatus( requiresManualContinue() ? \"Still loading \u2014 Continue will become available when verification is complete.\" : \"Still loading \u2014 you\u2019ll continue automatically when the check is ready.\", \"loading\" ); } }, 8000); stalledTimer = window.setTimeout(function () { if (!widgetReady && !submitting) { setStatus(\"The security check is taking longer than expected.\", \"error\"); showRetry(true); } }, 15000); } function markWidgetReady() { if (widgetReady) { return; } widgetReady = true; clearLoadingTimers(); var shell = element(\"challenge-widget-shell\"); if ("
   },
   "9e29ec3fc44e65b2": {
    "checked": "2026-11-17T04:24:19.613885+00:00",
@@ -1494,10 +1502,6 @@
   "a39cb5489dc14b65": {
    "checked": "2026-11-17T20:44:13.867782+00:00",
    "snippet": "html { font-family: 'inter', 'inter Fallback', -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, Helvetica, sans-serif; } Manufacturing Engineer Intern @ Analog Devices | Jobright.ai {\"@context\":\"https://schema.org/\",\"@type\":\"JobPosting\",\"title\":\"Manufacturing Engineer Intern\",\"description\":\" Analog Devices is a global semiconductor company that develops analog, digital, AI, and software technologies for applications including automation, robotics, mobility, healthcare, energy, and data centers. The Manufacturing Engineer Intern will address manufacturing issues affecting output, quality, and cost while supporting process improvement, data analysis, statistical process control, documentation, equipment evaluation, and production readiness. Responsibilities Generate detailed assembly guides documenting processes, including component attach, mechanical assembly, wirebond, and seal operations Identify opportunities to improve efficiency, reliability, and quality within assembly and manufacturing processes Collaborate with mechanical design engineers to develop fixturing and improve designs for manufacturability Implement process improvements for existing assembly methods Work with Design Engineering to incorporate design-for-manufacturing best practices to improve time-to-market, cost, and quality Aid in risk identification and mitigation with Design and Process Development engineers to support production release schedules Characterize and monitor newly released processes in collaboration with Development and Process Sustaining engineers Contribute to robust product test plans and methods in partnership with Design and Test Engineering teams Support process documentation updates, including implementation in a Manufacturing Execution System (MES) Perform data analysis to optimize processes, ensure Statistical Process Control (SPC), and improve yield Assist in coordinating manufacturing plans and schedules for pipeline development Skills Ability to work hands-on with"
-  },
-  "a40e82fd52b6fec7": {
-   "checked": "2026-10-21T02:01:23.663886+00:00",
-   "snippet": "{ \"jobLocation\" : { \"@type\" : \"Place\", \"address\" : { \"@type\" : \"PostalAddress\", \"addressCountry\" : \"United States of America\", \"addressLocality\" : \"Folsom, CA\" } }, \"hiringOrganization\" : { \"name\" : \"1000 Micron Technology, Inc.\", \"@type\" : \"Organization\", \"sameAs\" : \"\" }, \"identifier\" : { \"name\" : \"Intern - Design Engineer, Pathfinding\", \"@type\" : \"PropertyValue\", \"value\" : \"JR114189\" }, \"datePosted\" : \"2026-10-20\", \"employmentType\" : \"FULL_TIME\", \"title\" : \"Intern - Design Engineer, Pathfinding\", \"description\" : \"Our vision is to transform how the world uses information to enrich life for all. Micron Technology is a world leader in innovating memory and storage solutions that accelerate the transformation of information into intelligence, inspiring the world to learn, communicate and advance faster than ever. Department Overview The Pathfinding Design team explores and develops innovative circuit architectures and design concepts that enable future generations of Micron memory products. By combining advanced digital, analog, and mixed-signal design techniques with simulation, modeling, and performance analysis, the team drives early-stage technology development and helps shape the future of memory solutions. Position Overview As a Design Engineer on Micron's Pathfinding Design Team, you will support the design, modeling, and analysis of digital, analog, and mixed-signal circuits used in next-generation memory technologies. You will work with experienced engineers to evaluate design concepts, develop simulation models, analyze performance trade-offs, and contribute to innovative circuit solutions that improve memory performance, power efficiency, and scalability. Responsibilities Develop simulation models to evaluate the performance of digital, analog, and mixed-signal circuit designs. Perform simulations, analyze results, and create performance scorecards to compare design alternatives and architectural trade-offs. Design and evaluate new circuit concepts that imp"
   },
   "a41b3b32bbf84642": {
    "checked": "2026-11-19T20:24:04.221263+00:00",
@@ -1945,6 +1949,10 @@
   },
   "cc1b006d7b7a3324": {
    "checked": "2026-11-16T21:53:54.298138+00:00",
+   "snippet": ""
+  },
+  "cc3a9b600a8406a3": {
+   "checked": "2026-12-05T02:40:56.828389+00:00",
    "snippet": ""
   },
   "ccd312ed02f0dba1": {
@@ -2459,6 +2467,10 @@
    "checked": "2026-10-21T14:49:04.793796+00:00",
    "snippet": "{ \"jobLocation\" : { \"@type\" : \"Place\", \"address\" : { \"@type\" : \"PostalAddress\", \"addressCountry\" : \"United States of America\", \"addressLocality\" : \"Kokomo Technical Center - Indiana - USA\" } }, \"hiringOrganization\" : { \"name\" : \"BorgWarner Noblesville LLC\", \"@type\" : \"Organization\", \"sameAs\" : \"\" }, \"identifier\" : { \"name\" : \"EMC Design Engineer Intern (Year-Round)\", \"@type\" : \"PropertyValue\", \"value\" : \"R2026-4152\" }, \"datePosted\" : \"2026-10-21\", \"employmentType\" : \"PART_TIME\", \"title\" : \"EMC Design Engineer Intern (Year-Round)\", \"description\" : \"Position EMC Engineering Intern (Year-Round) Location Kokomo, Indiana About Us BorgWarner is a global product leader in delivering innovative and sustainable mobility solutions. We are a company of innovators and independent thinkers that brings together talented employees, meaningful work and amazing technology in a unique environment. At BorgWarner, we constantly work towards our vision of a clean and energy-efficient world. Our Culture BorgWarner promotes and nurtures a diverse and inclusive environment, honors integrity, strives for excellence, commits to responsibility for our communities and the environment, and builds on the power of collaboration. We believe the health and safety of our employees are a top priority. Career Opportunities We manage talent as seriously as we manage our businesses and encourage you to learn about our proud history, strong culture, technologies, and vision for the future. We offer positions locally and globally with over 80 locations in 19 countries. If this position energizes you and you feel you can help us achieve our mission and vision, you are invited to submit an application for consideration. You may see the list of requirements and feel you do not meet all of them. However, remember that BorgWarner thinks differently. If your qualifications align with the majority of those outlined in this job description, we encourage you to apply and share your experience and skills with us. J"
   },
+  "fcf4bad448ce0a96": {
+   "checked": "2026-12-05T02:40:56.828389+00:00",
+   "snippet": ""
+  },
   "fd0ad12a15f54634": {
    "checked": "2026-10-22T09:06:49.058319+00:00",
    "snippet": "html { font-family: 'inter', 'inter Fallback', -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, Helvetica, sans-serif; } 2027 Engineering Intern (Manufacturing and Operations) - Chandler AZ @ Northrop Grumman | Jobright.ai {\"@context\":\"https://schema.org/\",\"@type\":\"JobPosting\",\"title\":\"2027 Engineering Intern (Manufacturing and Operations) - Chandler AZ\",\"description\":\" Northrop Grumman is hiring a 2027 Engineering Intern to support Manufacturing and Operations opportunities in its Space sector. The internship provides experience and professional development in the company\u2019s space-focused work. Responsibilities Northrop Grumman is seeking Interns to support Manufacturing and Operations opportunities Skills Be a student who is enrolled full-time and pursuing an undergraduate or graduate degree from an accredited college/university and will be enrolled full time in Fall 2027 Be majoring in a STEM degree Be able to obtain and maintain a U.S. Government security clearance (U.S. citizenship is a pre-requisite) as well as Program Special access within a reasonable period of time, as determined by the company to meet its business needs (U.S. citizenship is a pre-requisite) Have an overall cumulative GPA of 3.00/4.0 or higher Benefits Relocation assistance may be available Training, professional development and networking opportunities Employees may be eligible for overtime, shift differential, and a discretionary bonus in addition to base pay Annual bonuses are designed to reward individual contributions as well as allow employees to share in company results Employees in Vice President or Director positions may be eligible for Long Term Incentives Health insurance coverage Life and disability insurance Savings plan Company paid holidays Paid time off (PTO) for vacation and/or personal business Company Overview Northrop Grumman is an aerospace, defense and security company that provides training and satellite ground network communications software. It was founded in 19"
@@ -2480,53 +2492,8 @@
    "snippet": "html { font-family: 'inter', 'inter Fallback', -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, Helvetica, sans-serif; } Electrical Engineering Intern @ L3Harris Technologies | Jobright.ai {\"@context\":\"https://schema.org/\",\"@type\":\"JobPosting\",\"title\":\"Electrical Engineering Intern\",\"description\":\" L3Harris Technologies develops technology solutions for national security missions. The Electrical Engineering Intern will learn to design and develop electrical systems for integrating electrical and electronic equipment on military and commercial aircraft and ground stations, and may support aircraft systems testing and integration. Responsibilities Create system wiring diagrams, circuit breaker panels, control panels and other items using CAD (Computer Aided Design) tool Research and preparation of engineering drawings, and coordination of design activities with Systems Engineering, Manufacturing, and Production to ensure that designs meet requirements at minimum cost Designs can include development of Avionics Systems, RF, LAN, Data Processing, Power Distribution Systems, Electrical Loads analysis, Load shedding scheme to name a few, along with the opportunity to support testing and integration of systems on the aircraft Skills Must be pursuing a Bachelor's degree, a Master's degree or a PhD in Electrical Engineering, Electrical Engineering Technology, Computer Science degree or related technical degree at an accredited university Skills/Knowledge of with CAD and PLM software, including NX and Teamcenter Knowledge of Siemens Capital software Benefits 9/80 schedule: Employees work 9 out of every 14 days\u2014totaling 80 hours worked\u2014and have every other Friday off. Relocation stipend 401(k) EAP Company-paid holidays Company Overview L3Harris Technologies provides platform management system solutions for armed forces. It was founded in 1895, and is headquartered in Melbourne, Florida, USA, with a workforce of 10001+ employees. Its website is https://www.l3harris.com. \","
   }
  },
- "digest_queue": [
-  {
-   "company": "Waupaca Foundry",
-   "location": "Waupaca, WI, United States",
-   "pid": "ac41c4316ff093d4",
-   "posted_at": "2026-12-04T00:00:00+00:00",
-   "rank": "C",
-   "role": "Mechanical Engineer (Internship - Summer 2027)",
-   "score": 6,
-   "term": "target",
-   "url": "https://jobright.ai/jobs/info/6b12ab5d16fb26a9adf3202e?utm_campaign=1048&utm_source=git"
-  },
-  {
-   "company": "ATI",
-   "location": "Cudahy, WI, United States",
-   "pid": "f64e44e8b75aab50",
-   "posted_at": "2026-12-04T00:00:00+00:00",
-   "rank": "S",
-   "role": "Design Engineering Intern - Summer 2027",
-   "score": 8,
-   "term": "target",
-   "url": "https://jobright.ai/jobs/info/6af6065ef10ae27369e15e43?utm_campaign=1048&utm_source=git"
-  },
-  {
-   "company": "Impulse Space",
-   "location": "Redondo Beach, California",
-   "pid": "23a2e6e43c2f2f05",
-   "posted_at": null,
-   "rank": "S",
-   "role": "Materials Engineering Internship (Summer 2027)",
-   "score": 8,
-   "term": "target",
-   "url": "https://zapply.jobs/l/d/pinpoint-impulsespace-631939?s=gh-internships-2027"
-  },
-  {
-   "company": "Northrop Grumman",
-   "location": "United States-Illinois-Rolling...",
-   "pid": "86a2ca7b71a882aa",
-   "posted_at": null,
-   "rank": "A",
-   "role": "2027 Test Engineer Intern - Rolling Meadows IL",
-   "score": 9,
-   "term": "target",
-   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262872?s=gh-internships-2027"
-  }
- ],
- "last_digest": "2026-12-04T13:30:39.392082+00:00",
+ "digest_queue": [],
+ "last_digest": "2026-12-05T02:40:56.828389+00:00",
  "postings": {
   "0011c5d92e2815b6": {
    "company": "Textron Aviation",
@@ -2651,7 +2618,7 @@
   "00eeb1e77b0575ba": {
    "company": "Hermeus",
    "first_seen": "2026-09-11T16:20:10.601296+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Los Angeles, CA",
    "posted_at": "2026-09-08T16:13:08.569000+00:00",
    "rank": "S",
@@ -3257,7 +3224,7 @@
   "03a8ba3657d179ce": {
    "company": "RTX",
    "first_seen": "2026-10-14T20:37:08.499192+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "CA-EL SEGUNDO-E01",
    "posted_at": "2026-10-14T01:01:25.739490+00:00",
    "rank": "A",
@@ -3266,7 +3233,8 @@
    "scored_live": true,
    "sources": [
     "zapply-2027",
-    "simplify-2027"
+    "simplify-2027",
+    "jobright-engineering"
    ],
    "term": "target",
    "tier": 2,
@@ -3389,7 +3357,7 @@
    "company": "Micron Technology",
    "elig": "ok",
    "first_seen": "2026-10-20T23:23:50.219411+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Richardson, TX",
    "posted_at": "2026-10-18T00:00:00+00:00",
    "rank": "B",
@@ -3439,7 +3407,7 @@
   "04d287b5d70ecef7": {
    "company": "Kairos Power",
    "first_seen": "2026-07-30T19:14:47.654252+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Alameda, CA, Albuquerque, NM or Oak Ridge, TN ",
    "posted_at": "2026-07-22T19:11:37+00:00",
    "rank": "A",
@@ -3557,7 +3525,7 @@
   "057f55c52d12207d": {
    "company": "Lucid Motors",
    "first_seen": "2026-11-21T01:18:47.212264+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Newark, CA",
    "posted_at": "2026-11-20T20:10:18+00:00",
    "rank": "A",
@@ -3762,7 +3730,7 @@
   "06df48af4cb2d4f3": {
    "company": "Anduril",
    "first_seen": "2026-12-01T01:43:23.364623+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Costa Mesa, California, United States",
    "posted_at": "2026-11-30T17:54:57+00:00",
    "rank": "S",
@@ -3781,7 +3749,7 @@
   "06e9b01c9e55c6b3": {
    "company": "Intuitive",
    "first_seen": "2026-12-02T10:38:01.846489+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Sunnyvale, CA",
    "posted_at": "2026-12-01T00:00:00+00:00",
    "rank": "A",
@@ -3817,7 +3785,7 @@
    "company": "Micron Technology",
    "elig": "ok",
    "first_seen": "2026-12-03T14:55:53.352767+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Longmont, CO",
    "posted_at": "2026-11-16T00:00:00+00:00",
    "rank": "B",
@@ -4020,7 +3988,7 @@
   "08796486acb42d4b": {
    "company": "RTX",
    "first_seen": "2026-09-08T19:34:55.758644+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "MN-BURNSVILLE-WEST",
    "posted_at": "2026-09-08T08:34:05.928422+00:00",
    "rank": "A",
@@ -4351,7 +4319,7 @@
    "filtered": true,
    "first_seen": "2026-10-13T02:37:16.517536+00:00",
    "grad_only": true,
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Santa Clara, CA, United States",
    "posted_at": "2026-10-12T00:00:00+00:00",
    "rank": "A",
@@ -4408,7 +4376,7 @@
    "dup": true,
    "filtered": true,
    "first_seen": "2026-10-08T23:42:17.445229+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Marlborough, MA",
    "posted_at": "2026-10-08T23:42:17.445229+00:00",
    "rank": "A",
@@ -4574,6 +4542,23 @@
    "term": "assumed",
    "tier": 9,
    "url": "https://jobright.ai/jobs/info/6a91ef828e59685453378631?utm_campaign=1048&utm_source=git"
+  },
+  "0d0407536f161a52": {
+   "company": "Rivian and Volkswagen Group Technologies",
+   "first_seen": "2026-12-05T02:40:56.828389+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
+   "location": "Palo Alto, California",
+   "posted_at": "2026-12-04T02:40:56.828389+00:00",
+   "rank": "A",
+   "role": "Mechanical Lab Engineering Intern (May/June - December 2027)",
+   "score": 11,
+   "sources": [
+    "zapply-2027",
+    "simplify-2027"
+   ],
+   "term": "target",
+   "tier": 2,
+   "url": "https://zapply.jobs/l/d/ashby-rivianvw.tech-69cf5348-3371-44b5-88ad-796c5fc61a61?s=gh-internships-2027"
   },
   "0d0a4294b82112aa": {
    "company": "Philips",
@@ -4752,7 +4737,7 @@
   "0df8dfaf21f14748": {
    "company": "Texas Instruments",
    "first_seen": "2026-12-04T00:46:39.452742+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Dallas, TX, United States",
    "posted_at": "2026-12-03T00:46:39.452742+00:00",
    "rank": "C",
@@ -4870,7 +4855,7 @@
    "company": "Anduril",
    "elig": "ok",
    "first_seen": "2026-10-19T22:38:35.701466+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Costa Mesa, California, United States",
    "posted_at": "2026-10-19T19:48:33+00:00",
    "rank": "S",
@@ -5076,7 +5061,7 @@
    "company": "Lockheed Martin",
    "elig": "ok",
    "first_seen": "2026-11-26T13:29:21.091623+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Owego, NY",
    "posted_at": "2026-11-25T00:00:00+00:00",
    "rank": "A",
@@ -5212,7 +5197,7 @@
    "company": "Anduril",
    "elig": "ok",
    "first_seen": "2026-10-02T17:46:22.260973+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Ashville, Ohio, United States; Costa Mesa, California, United States",
    "me_ok": true,
    "posted_at": "2026-10-02T16:42:09+00:00",
@@ -5457,7 +5442,7 @@
    "company": "Kairos Power",
    "filtered": true,
    "first_seen": "2026-07-30T19:14:47.654252+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Alameda, CA, Albuquerque, NM or Oak Ridge, TN ",
    "posted_at": "2026-07-23T19:46:38+00:00",
    "rank": "A",
@@ -5491,7 +5476,7 @@
   "123a333d21e1ef14": {
    "company": "Tesla",
    "first_seen": "2026-12-02T10:38:01.846489+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Houston, TX Fremont, CA Reno, NV",
    "posted_at": "2026-12-02T10:38:01.846489+00:00",
    "rank": "A",
@@ -5791,7 +5776,7 @@
    "company": "Rocket Lab",
    "elig": "ok",
    "first_seen": "2026-09-10T00:04:07.653942+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Long Beach, CA",
    "posted_at": "2026-09-09T22:43:44+00:00",
    "rank": "S",
@@ -5808,7 +5793,7 @@
   "14604feecd673913": {
    "company": "Tesla",
    "first_seen": "2026-12-02T10:38:01.846489+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Palo Alto, CA",
    "posted_at": "2026-12-02T10:38:01.846489+00:00",
    "rank": "A",
@@ -5933,7 +5918,7 @@
    "filtered": true,
    "first_seen": "2026-11-06T06:05:47.376942+00:00",
    "grad_only": true,
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "CA Santa Clara",
    "posted_at": "2026-11-05T06:05:47.376942+00:00",
    "rank": "A",
@@ -5952,7 +5937,7 @@
    "company": "Anduril",
    "elig": "ok",
    "first_seen": "2026-11-18T20:19:56.342238+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Costa Mesa, California, United States",
    "posted_at": "2026-11-18T16:45:29+00:00",
    "rank": "S",
@@ -6209,7 +6194,7 @@
   "17148ab9d009a5dc": {
    "company": "Stryker",
    "first_seen": "2026-09-01T01:52:13.440809+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Kalamazoo, MI, United States",
    "posted_at": "2026-08-31T00:00:00+00:00",
    "rank": "B",
@@ -6260,7 +6245,7 @@
   "177b4c1b24b0d3b5": {
    "company": "Lockheed Martin",
    "first_seen": "2026-12-02T10:38:01.846489+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Mount Laurel, NJ",
    "posted_at": "2026-12-01T19:38:01.846489+00:00",
    "rank": "C",
@@ -6651,7 +6636,7 @@
   "19ff6a5b2df5ed66": {
    "company": "Skydio",
    "first_seen": "2026-10-25T23:33:27.498924+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "San Mateo, California, United States",
    "posted_at": "2026-10-25T23:09:06.779000+00:00",
    "rank": "S",
@@ -7120,7 +7105,7 @@
    "company": "Vast",
    "elig": "ok",
    "first_seen": "2026-09-10T23:56:50.697690+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Long Beach, California, United States",
    "posted_at": "2026-09-10T18:53:47+00:00",
    "rank": "A",
@@ -7376,6 +7361,22 @@
    "tier": 3,
    "url": "https://zapply.jobs/l/d/workday-amat-external-R2623409?s=gh-internships-2027"
   },
+  "1e089c88b21cadbe": {
+   "company": "Tesla",
+   "first_seen": "2026-12-05T02:40:56.828389+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
+   "location": "Palo Alto, CA",
+   "posted_at": "2026-12-05T02:40:56.828389+00:00",
+   "rank": "A",
+   "role": "Service Engineer Intern - Product Support Engineer - Service Engineering",
+   "score": 6,
+   "sources": [
+    "simplify-2027"
+   ],
+   "term": "target",
+   "tier": 2,
+   "url": "https://www.tesla.com/careers/search/job/292179?utm_source=Simplify&ref=Simplify"
+  },
   "1e48878055a8f4a0": {
    "company": "Leonardo DRS",
    "first_seen": "2026-09-09T08:34:05.928422+00:00",
@@ -7411,7 +7412,7 @@
   "1ea677142b933093": {
    "company": "KION Group",
    "first_seen": "2026-09-11T19:12:48.057188+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Henrietta NY United States",
    "posted_at": "2026-09-11T18:12:48.057188+00:00",
    "rank": "C",
@@ -7463,7 +7464,7 @@
   "1eef6ff708a16361": {
    "company": "BAE Systems",
    "first_seen": "2026-09-30T01:20:47.154141+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Rockville, MD, United States",
    "posted_at": "2026-09-29T00:00:00+00:00",
    "rank": "C",
@@ -7567,7 +7568,7 @@
   "1f3b9376cc44a899": {
    "company": "Northrop Grumman",
    "first_seen": "2026-11-23T13:58:02.977397+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Morrisville, NC",
    "posted_at": "2026-11-19T00:00:00+00:00",
    "rank": "A",
@@ -7602,7 +7603,7 @@
   "1fa3506adf30ba91": {
    "company": "Tesla",
    "first_seen": "2026-11-26T03:45:49.820942+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Palo Alto, CA",
    "posted_at": "2026-11-26T03:45:49.820942+00:00",
    "rank": "A",
@@ -7619,7 +7620,7 @@
   "1fd813bc1b9f155f": {
    "company": "Hermeus",
    "first_seen": "2026-09-01T16:27:59.214215+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Atlanta, GA",
    "posted_at": "2026-09-01T15:46:08.009000+00:00",
    "rank": "S",
@@ -7993,7 +7994,7 @@
    "company": "Saronic",
    "elig": "ok",
    "first_seen": "2026-09-09T21:56:52.378071+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Austin, TX",
    "posted_at": "2026-09-09T19:46:26.327000+00:00",
    "rank": "S",
@@ -8030,7 +8031,7 @@
    "company": "Varda Space",
    "elig": "ok",
    "first_seen": "2026-10-01T17:14:09.987377+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "El Segundo, California, United States",
    "posted_at": "2026-10-01T16:30:00+00:00",
    "rank": "S",
@@ -8066,7 +8067,7 @@
    "company": "Intuitive",
    "elig": "ok",
    "first_seen": "2026-12-02T10:38:01.846489+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Sunnyvale, CA, United States",
    "posted_at": "2026-12-01T00:00:00+00:00",
    "rank": "C",
@@ -8134,12 +8135,13 @@
   "23a2e6e43c2f2f05": {
    "company": "Impulse Space",
    "first_seen": "2026-12-04T20:39:04.788901+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Redondo Beach, California",
    "posted_at": null,
    "rank": "S",
    "role": "Materials Engineering Internship (Summer 2027)",
    "score": 8,
+   "scored_live": true,
    "sources": [
     "zapply-2027"
    ],
@@ -8179,6 +8181,22 @@
    "term": "assumed",
    "tier": 9,
    "url": "https://magna.wd3.myworkdayjobs.com/Magna/job/Auburn-Hills-Michigan-US/Student---Engineering-Mechanical-Optics_R00256153"
+  },
+  "23df4a3810e2125e": {
+   "company": "Tesla",
+   "first_seen": "2026-12-05T02:40:56.828389+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
+   "location": "Palo Alto, CA, United States",
+   "posted_at": "2026-12-04T00:00:00+00:00",
+   "rank": "A",
+   "role": "Internship, Thermal Modeling Engineer, Product Safety Engineering (Summer 2027)",
+   "score": 9,
+   "sources": [
+    "jobright-engineering"
+   ],
+   "term": "target",
+   "tier": 2,
+   "url": "https://jobright.ai/jobs/info/6b135ecfb9c61e97cf3cfb51?utm_campaign=1048&utm_source=git"
   },
   "23f35fdbef9ade6c": {
    "company": "Blue Origin",
@@ -8590,7 +8608,7 @@
   "268f954760c95f68": {
    "company": "Hermeus",
    "first_seen": "2026-09-30T22:09:02.655995+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Los Angeles, CA",
    "posted_at": "2026-09-30T20:04:52.257000+00:00",
    "rank": "S",
@@ -8791,7 +8809,7 @@
   "2744b8683725e313": {
    "company": "General Atomics",
    "first_seen": "2026-11-24T09:29:45.131658+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Adelanto, CA, United States",
    "posted_at": "2026-11-23T00:00:00+00:00",
    "rank": "B",
@@ -8894,7 +8912,7 @@
    "company": "Ursa Major",
    "elig": "ok",
    "first_seen": "2026-10-22T23:36:45.579881+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Berthoud, Colorado",
    "posted_at": "2026-10-22T22:23:19+00:00",
    "rank": "S",
@@ -8911,7 +8929,7 @@
   "27ef27e8d8906c7b": {
    "company": "Northrop Grumman",
    "first_seen": "2026-11-20T06:49:20.277920+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "United States-North...",
    "posted_at": "2026-11-20T05:49:20.277920+00:00",
    "rank": "A",
@@ -9421,7 +9439,7 @@
    "company": "L3Harris Technologies",
    "elig": "ok",
    "first_seen": "2026-10-03T01:14:28.294402+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Tulsa, OK, United States",
    "posted_at": "2026-10-02T00:00:00+00:00",
    "rank": "A",
@@ -9560,7 +9578,7 @@
    "dup": true,
    "filtered": true,
    "first_seen": "2026-11-03T11:33:35.863732+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Cedar Rapids, IA",
    "posted_at": "2026-11-02T00:00:00+00:00",
    "rank": "A",
@@ -9627,7 +9645,7 @@
   "2c099f6e93e8aa4d": {
    "company": "Boston Dynamics",
    "first_seen": "2026-12-04T00:46:39.452742+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Waltham",
    "posted_at": null,
    "rank": "A",
@@ -9697,7 +9715,7 @@
   "2cc168edd7d5c03f": {
    "company": "Honeywell",
    "first_seen": "2026-12-03T03:23:10.111308+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Muncie, IN, United States",
    "posted_at": "2026-12-03T00:23:10.111308+00:00",
    "rank": "C",
@@ -10043,7 +10061,7 @@
    "company": "Astranis",
    "elig": "ok",
    "first_seen": "2026-09-23T04:23:12.056061+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "San Francisco",
    "posted_at": "2026-09-23T02:57:48+00:00",
    "rank": "S",
@@ -10078,7 +10096,7 @@
   "2ebfc516cec40ea4": {
    "company": "Rocket Lab",
    "first_seen": "2026-09-22T16:45:19.156787+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Albuquerque, NM",
    "posted_at": "2026-09-18T16:45:19.156787+00:00",
    "rank": "S",
@@ -10096,7 +10114,7 @@
   "2ec025be99d9ca96": {
    "company": "Hermeus",
    "first_seen": "2026-09-03T19:20:05.241440+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Atlanta, GA",
    "posted_at": "2026-09-03T16:35:01.429000+00:00",
    "rank": "S",
@@ -10287,7 +10305,7 @@
   "30176064716daec3": {
    "company": "Boston Dynamics",
    "first_seen": "2026-12-02T21:10:19.093376+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Waltham",
    "posted_at": null,
    "rank": "A",
@@ -10375,7 +10393,7 @@
   "30839da84eeef59f": {
    "company": "Northrop Grumman",
    "first_seen": "2026-12-02T10:38:01.846489+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "United States-Virginia-Radford",
    "posted_at": "2026-12-01T10:38:01.846489+00:00",
    "rank": "A",
@@ -10392,7 +10410,7 @@
   "3094c976af428d7e": {
    "company": "Impulse Space",
    "first_seen": "2026-11-17T04:24:19.613885+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Redondo Beach, CA",
    "posted_at": "2026-11-16T00:00:00+00:00",
    "rank": "S",
@@ -10871,7 +10889,7 @@
    "company": "Anduril",
    "elig": "ok",
    "first_seen": "2026-10-19T22:38:35.701466+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Costa Mesa, California, United States; Quincy, Massachusetts, United States",
    "posted_at": "2026-10-19T19:14:00+00:00",
    "rank": "S",
@@ -10997,7 +11015,7 @@
    "company": "Anduril",
    "elig": "ok",
    "first_seen": "2026-10-06T01:27:33.505025+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Boston, Massachusetts, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Reston, Virginia, United States; Seattle, Washington, United States",
    "posted_at": "2026-10-06T00:08:43+00:00",
    "rank": "S",
@@ -11185,7 +11203,7 @@
    "company": "Lockheed Martin",
    "elig": "ok",
    "first_seen": "2026-10-13T23:19:23.141656+00:00",
-   "last_seen": "2026-12-04T00:46:39.452742+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "King of Prussia, PA, United States",
    "posted_at": "2026-10-13T00:00:00+00:00",
    "rank": "C",
@@ -11193,7 +11211,8 @@
    "score": 4,
    "scored_live": true,
    "sources": [
-    "jobright-engineering"
+    "jobright-engineering",
+    "zapply-2027"
    ],
    "term": "target",
    "tier": 2,
@@ -11682,7 +11701,7 @@
   "386542c3ae9f3269": {
    "company": "Northrop Grumman",
    "first_seen": "2026-12-03T03:23:10.111308+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "United States-California-San Diego",
    "posted_at": "2026-12-02T14:55:53.352767+00:00",
    "rank": "A",
@@ -11809,7 +11828,7 @@
    "dup": true,
    "filtered": true,
    "first_seen": "2026-09-14T16:07:19.658427+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Tucson, AZ",
    "posted_at": "2026-09-08T16:07:19.658427+00:00",
    "rank": "A",
@@ -12082,7 +12101,7 @@
   "3b7ccb0ca1bb3acb": {
    "company": "MITRE",
    "first_seen": "2026-09-29T10:22:08.390616+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "McLean, VA, United States",
    "posted_at": "2026-09-28T00:00:00+00:00",
    "rank": "C",
@@ -12113,6 +12132,22 @@
    "term": "assumed",
    "tier": 9,
    "url": "https://jobright.ai/jobs/info/6ada911d950ef68d51858f10?utm_campaign=1048&utm_source=git"
+  },
+  "3b8a66a7a99fdd25": {
+   "company": "General Motors",
+   "first_seen": "2026-12-05T02:40:56.828389+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
+   "location": "Warren, MI",
+   "posted_at": "2026-12-04T02:40:56.828389+00:00",
+   "rank": "A",
+   "role": "AI Acceleration Engineering Intern",
+   "score": 6,
+   "sources": [
+    "simplify-2027"
+   ],
+   "term": "target",
+   "tier": 2,
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048?utm_source=Simplify&ref=Simplify"
   },
   "3b8f626064baa890": {
    "company": "Inversion",
@@ -12253,7 +12288,7 @@
    "company": "Rivian",
    "elig": "ok",
    "first_seen": "2026-10-09T18:16:08.318089+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Champaign, Illinois",
    "posted_at": "2026-10-09T14:46:24.390000+00:00",
    "rank": "A",
@@ -12305,7 +12340,7 @@
   "3d1edc9618ec65c8": {
    "company": "Anduril",
    "first_seen": "2026-07-30T19:14:47.654252+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Costa Mesa, California, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States",
    "nudged": "2026-08-05T21:22:05.990588+00:00",
    "posted_at": "2026-06-11T17:34:22+00:00",
@@ -12724,7 +12759,7 @@
    "company": "Northrop Grumman",
    "elig": "ok",
    "first_seen": "2026-10-13T23:19:23.141656+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Manhattan Beach, CA",
    "posted_at": "2026-10-13T23:19:23.141656+00:00",
    "rank": "A",
@@ -12897,7 +12932,7 @@
   "4107911c960a968b": {
    "company": "Lockheed Martin",
    "first_seen": "2026-12-02T10:38:01.846489+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Palo Alto, CA",
    "posted_at": "2026-12-01T10:38:01.846489+00:00",
    "rank": "C",
@@ -13036,7 +13071,7 @@
   "416c955cab34cd96": {
    "company": "Tesla",
    "first_seen": "2026-12-03T03:23:10.111308+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Palo Alto, CA",
    "posted_at": "2026-12-03T03:23:10.111308+00:00",
    "rank": "A",
@@ -13123,7 +13158,7 @@
   "42100a4b5cd06f1e": {
    "company": "Apple",
    "first_seen": "2026-10-29T02:16:04.784767+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Beaverton, OR",
    "posted_at": "2026-10-28T00:00:00+00:00",
    "rank": "A",
@@ -13237,7 +13272,7 @@
    "company": "Anduril",
    "elig": "ok",
    "first_seen": "2026-10-19T22:38:35.701466+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Costa Mesa, California, United States",
    "posted_at": "2026-10-19T19:37:17+00:00",
    "rank": "S",
@@ -13890,7 +13925,7 @@
   "47ac6a285d537601": {
    "company": "Tesla",
    "first_seen": "2026-12-02T10:38:01.846489+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Palo Alto, CA",
    "posted_at": "2026-12-02T10:38:01.846489+00:00",
    "rank": "A",
@@ -14061,7 +14096,7 @@
   "495e6747c6cf1d58": {
    "company": "ASML",
    "first_seen": "2026-10-27T17:51:27.094713+00:00",
-   "last_seen": "2026-12-04T13:58:43.421603+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Wilton, CT, USA",
    "posted_at": "2026-10-27T10:17:07.660424+00:00",
    "rank": "C",
@@ -14401,7 +14436,7 @@
   "4bf3d0af263387ca": {
    "company": "Draper",
    "first_seen": "2026-11-28T03:14:32.311223+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Cambridge, MA",
    "posted_at": "2026-11-24T03:14:32.311223+00:00",
    "rank": "B",
@@ -15108,7 +15143,7 @@
   "5182d548ef11a6e4": {
    "company": "Kairos Power",
    "first_seen": "2026-07-30T19:14:47.654252+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Alameda, CA, Albuquerque, NM, or Oak Ridge, TN",
    "posted_at": "2026-07-23T20:03:32+00:00",
    "rank": "A",
@@ -15233,7 +15268,7 @@
   "52850b213aa5a313": {
    "company": "Intuitive",
    "first_seen": "2026-11-21T01:18:47.212264+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Sunnyvale, CA",
    "posted_at": "2026-11-19T00:00:00+00:00",
    "rank": "A",
@@ -15253,7 +15288,7 @@
    "company": "General Motors",
    "elig": "ok",
    "first_seen": "2026-10-29T22:58:10.350552+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Seattle, WA Sunnyvale, CA",
    "posted_at": "2026-10-28T00:00:00+00:00",
    "rank": "A",
@@ -15305,7 +15340,7 @@
    "company": "Astranis",
    "elig": "ok",
    "first_seen": "2026-09-19T00:06:13.261782+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "San Francisco",
    "posted_at": "2026-09-18T23:39:52+00:00",
    "rank": "S",
@@ -15390,7 +15425,7 @@
   "53eaef0246102c1a": {
    "company": "Tesla",
    "first_seen": "2026-12-02T10:38:01.846489+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Palo Alto, CA Fremont, CA California",
    "posted_at": "2026-12-02T10:38:01.846489+00:00",
    "rank": "A",
@@ -15616,7 +15651,7 @@
    "filtered": true,
    "first_seen": "2026-08-24T09:41:28.665091+00:00",
    "grad_only": true,
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Durham, NC",
    "posted_at": "2026-08-24T08:41:28.665091+00:00",
    "rank": "B",
@@ -15670,7 +15705,7 @@
   "55fcfde763a89394": {
    "company": "Curtiss-Wright",
    "first_seen": "2026-12-04T00:46:39.452742+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "NY-East Farmingdale",
    "posted_at": "2026-12-04T07:43:34.540111+00:00",
    "rank": "B",
@@ -15824,7 +15859,7 @@
    "company": "Lucid Motors",
    "elig": "ok",
    "first_seen": "2026-11-20T01:53:38.558585+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Newark, CA",
    "posted_at": "2026-11-20T01:12:03+00:00",
    "rank": "A",
@@ -16126,7 +16161,7 @@
    "dup": true,
    "filtered": true,
    "first_seen": "2026-09-29T16:45:31.678449+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Cedar Rapids, IA",
    "posted_at": "2026-09-21T16:45:31.678449+00:00",
    "rank": "A",
@@ -17130,7 +17165,7 @@
   "5eb75c8c0604baaa": {
    "company": "AeroVironment",
    "first_seen": "2026-12-02T21:10:19.093376+00:00",
-   "last_seen": "2026-12-04T08:43:34.540111+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "San Diego, CA",
    "posted_at": "2026-12-02T14:55:53.352767+00:00",
    "rank": "C",
@@ -17656,7 +17691,7 @@
   "61c6e90e76e8c299": {
    "company": "Johnson Controls",
    "first_seen": "2026-10-08T18:45:42.572422+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Burlington-Massachusetts-United...",
    "posted_at": "2026-10-08T21:42:17.445229+00:00",
    "rank": "C",
@@ -17859,7 +17894,7 @@
   "6314ba30f7460134": {
    "company": "Skydio",
    "first_seen": "2026-11-09T22:13:37.046533+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "San Mateo, California, United States",
    "posted_at": "2026-11-09T19:53:20.602000+00:00",
    "rank": "B",
@@ -18273,7 +18308,7 @@
   "6541206bfec3c8ab": {
    "company": "Stryker",
    "first_seen": "2026-12-04T00:46:39.452742+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Columbia City, Indiana",
    "posted_at": "2026-12-04T00:56:38.182431+00:00",
    "rank": "B",
@@ -18557,7 +18592,7 @@
   "6701dc9a0e662f49": {
    "company": "RTX",
    "first_seen": "2026-10-07T02:12:30.957858+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "McKinney, TX",
    "posted_at": "2026-10-06T02:12:30.957858+00:00",
    "rank": "A",
@@ -18783,7 +18818,7 @@
   "688109b749e2fc40": {
    "company": "CAS",
    "first_seen": "2026-11-20T12:26:33.378906+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Columbus, OH",
    "posted_at": "2026-11-20T00:00:00+00:00",
    "rank": "S",
@@ -18835,7 +18870,7 @@
   "68d7cb1168c980dd": {
    "company": "Unison (GE Aerospace)",
    "first_seen": "2026-07-30T19:14:47.654252+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Jacksonville, FL",
    "posted_at": "2026-07-16T00:00:00+00:00",
    "rank": "A",
@@ -19071,7 +19106,7 @@
   "6a1f4cd1bea0778e": {
    "company": "Intuitive",
    "first_seen": "2026-12-02T10:38:01.846489+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Sunnyvale, CA",
    "posted_at": "2026-12-01T00:00:00+00:00",
    "rank": "A",
@@ -19210,7 +19245,7 @@
    "company": "Northrop Grumman",
    "elig": "ok",
    "first_seen": "2026-10-22T23:36:45.579881+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Dulles, VA",
    "posted_at": "2026-10-22T23:36:45.579881+00:00",
    "rank": "A",
@@ -19399,7 +19434,7 @@
    "company": "Micron Technology",
    "elig": "ok",
    "first_seen": "2026-10-21T20:42:25.912882+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "San Jose, CA Folsom, CA",
    "posted_at": "2026-10-19T00:00:00+00:00",
    "rank": "B",
@@ -19777,7 +19812,7 @@
   "6e7d4968954761bd": {
    "company": "Draper",
    "first_seen": "2026-11-24T22:16:00.576594+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Cambridge, MA",
    "posted_at": "2026-11-24T21:16:00.576594+00:00",
    "rank": "B",
@@ -20016,7 +20051,7 @@
    "company": "Vast",
    "elig": "ok",
    "first_seen": "2026-09-10T23:56:50.697690+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Long Beach, California, United States",
    "me_ok": true,
    "posted_at": "2026-09-10T19:11:36+00:00",
@@ -20618,7 +20653,7 @@
    "company": "Northrop Grumman",
    "elig": "ok",
    "first_seen": "2026-11-04T11:48:49.711450+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Sykesville, MD",
    "posted_at": "2026-11-03T00:00:00+00:00",
    "rank": "A",
@@ -20981,7 +21016,7 @@
    "filtered": true,
    "first_seen": "2026-08-21T19:43:03.283447+00:00",
    "grad_only": true,
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Wilmington, MA",
    "posted_at": "2026-08-21T20:58:24.165159+00:00",
    "rank": "B",
@@ -21194,7 +21229,7 @@
   "75ffebc61d223483": {
    "company": "Saronic",
    "first_seen": "2026-09-09T21:56:52.378071+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Franklin, LA",
    "posted_at": "2026-09-09T19:46:42.155000+00:00",
    "rank": "S",
@@ -21332,7 +21367,7 @@
   "76b6f9f01ff8dde3": {
    "company": "Honeywell",
    "first_seen": "2026-12-04T00:46:39.452742+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Northford, CT, United States",
    "posted_at": "2026-12-03T00:46:39.452742+00:00",
    "rank": "C",
@@ -21402,7 +21437,7 @@
    "company": "Lucid Motors",
    "elig": "ok",
    "first_seen": "2026-11-21T01:18:47.212264+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Newark, CA",
    "posted_at": "2026-11-20T19:56:16+00:00",
    "rank": "A",
@@ -21501,6 +21536,22 @@
    "tier": 9,
    "url": "https://jobright.ai/jobs/info/6a95b9ad4c22023a079355e0?utm_campaign=1048&utm_source=git"
   },
+  "778cb7fed541c024": {
+   "company": "Rivian",
+   "first_seen": "2026-12-05T02:40:56.828389+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
+   "location": "Palo Alto, California",
+   "posted_at": "2026-12-04T22:08:33.807000+00:00",
+   "rank": "A",
+   "role": "Mechanical Lab Engineering Intern (May/June - December 2027)",
+   "score": 11,
+   "sources": [
+    "ashby:rivianvw.tech"
+   ],
+   "term": "target",
+   "tier": 2,
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/69cf5348-3371-44b5-88ad-796c5fc61a61"
+  },
   "779917a67f478bfe": {
    "company": "General Motors",
    "first_seen": "2026-09-02T08:20:19.327082+00:00",
@@ -21571,7 +21622,7 @@
   "77ebc4da8bc9173a": {
    "company": "GE Aerospace",
    "first_seen": "2026-12-04T00:46:39.452742+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Bohemia, NY",
    "posted_at": "2026-11-13T00:00:00+00:00",
    "rank": "A",
@@ -21604,7 +21655,7 @@
   "77f8331befcb93ab": {
    "company": "ASML",
    "first_seen": "2026-10-30T02:32:06.798711+00:00",
-   "last_seen": "2026-12-04T13:58:43.421603+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Wilton, CT, USA",
    "posted_at": "2026-10-30T01:32:06.798711+00:00",
    "rank": "C",
@@ -22318,7 +22369,7 @@
   "7b95a017ca14afb1": {
    "company": "Rockwell Automation",
    "first_seen": "2026-11-30T07:40:44.448519+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "East Setauket, New York, United...",
    "posted_at": "2026-11-30T06:40:44.448519+00:00",
    "rank": "C",
@@ -22352,7 +22403,7 @@
   "7bcf999e75d7d840": {
    "company": "Lucid Motors",
    "first_seen": "2026-11-20T01:53:38.558585+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Newark, CA",
    "posted_at": "2026-11-19T22:56:55+00:00",
    "rank": "A",
@@ -22389,7 +22440,7 @@
    "filtered": true,
    "first_seen": "2026-10-17T22:39:34.041951+00:00",
    "grad_only": true,
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Warren, MI",
    "posted_at": "2026-10-12T00:00:00+00:00",
    "rank": "A",
@@ -22545,7 +22596,7 @@
   "7cf30223615c798c": {
    "company": "Eaton",
    "first_seen": "2026-12-01T15:34:13.908071+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Davenport, Iowa, USA, 52804",
    "posted_at": "2026-11-30T15:34:13.908071+00:00",
    "rank": "C",
@@ -22681,7 +22732,7 @@
   "7dbe23a55dbd75f1": {
    "company": "RTX",
    "first_seen": "2026-09-15T20:06:24.152929+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "IA-CEDAR RAPIDS",
    "posted_at": "2026-09-16T00:19:27.485958+00:00",
    "rank": "A",
@@ -22995,7 +23046,7 @@
   "7f628f25c5645f7d": {
    "company": "EXP",
    "first_seen": "2026-11-03T03:05:03.443739+00:00",
-   "last_seen": "2026-11-14T17:53:06.844907+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Maitland, FL, United States",
    "posted_at": "2026-11-02T00:00:00+00:00",
    "rank": "C",
@@ -23130,7 +23181,7 @@
   "800ae749664813a8": {
    "company": "RTX",
    "first_seen": "2026-10-02T22:04:12.738129+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "AZ-TUCSON",
    "posted_at": "2026-10-02T23:14:28.294402+00:00",
    "rank": "A",
@@ -23285,7 +23336,7 @@
   "817f651842a5d758": {
    "company": "Eaton",
    "first_seen": "2026-12-01T15:34:13.908071+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Davenport, Iowa, USA, 52804",
    "posted_at": "2026-11-30T15:34:13.908071+00:00",
    "rank": "C",
@@ -23338,7 +23389,7 @@
    "company": "Anduril",
    "filtered": true,
    "first_seen": "2026-07-30T19:14:47.654252+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Costa Mesa, California, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States",
    "nudged": "2026-08-05T21:22:05.990588+00:00",
    "posted_at": "2026-06-11T17:00:56+00:00",
@@ -23628,7 +23679,7 @@
    "company": "Anduril",
    "elig": "ok",
    "first_seen": "2026-10-21T20:42:25.912882+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Costa Mesa, California, United States; Irvine, California, United States; Santa Ana, California, United States",
    "posted_at": "2026-10-21T17:32:16+00:00",
    "rank": "S",
@@ -23820,7 +23871,7 @@
   "85791987bfe7f215": {
    "company": "Tesla",
    "first_seen": "2026-12-02T10:38:01.846489+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Palo Alto, CA",
    "posted_at": "2026-12-02T10:38:01.846489+00:00",
    "rank": "A",
@@ -23902,12 +23953,13 @@
   "86a2ca7b71a882aa": {
    "company": "Northrop Grumman",
    "first_seen": "2026-12-04T20:39:04.788901+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "United States-Illinois-Rolling...",
    "posted_at": null,
    "rank": "A",
    "role": "2027 Test Engineer Intern - Rolling Meadows IL",
    "score": 9,
+   "scored_live": true,
    "sources": [
     "zapply-2027"
    ],
@@ -24037,7 +24089,7 @@
    "company": "Skydio",
    "elig": "ok",
    "first_seen": "2026-10-20T23:23:50.219411+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "San Mateo, California, United States",
    "posted_at": "2026-10-20T21:15:04.664000+00:00",
    "rank": "S",
@@ -24075,7 +24127,7 @@
   "87a3a556b29f2bcb": {
    "company": "Leidos",
    "first_seen": "2026-10-01T22:54:05.826836+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Huntsville, AL",
    "posted_at": "2026-10-01T18:54:05.826836+00:00",
    "rank": "C",
@@ -24404,7 +24456,7 @@
    "company": "Anduril",
    "elig": "ok",
    "first_seen": "2026-12-01T22:10:17.427379+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Boulder, Colorado, United States; Waltham, Massachusetts, United States",
    "me_ok": true,
    "posted_at": "2026-12-01T19:49:35+00:00",
@@ -24629,7 +24681,7 @@
    "company": "General Motors",
    "elig": "ok",
    "first_seen": "2026-10-02T10:16:18.219341+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Sunnyvale, CA",
    "posted_at": "2026-10-01T10:16:18.219341+00:00",
    "rank": "A",
@@ -24767,7 +24819,7 @@
   "8b6f9240b132815a": {
    "company": "Baxter International",
    "first_seen": "2026-07-30T20:38:03.239238+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Skaneateles, NY",
    "posted_at": "2026-11-24T08:29:45.131658+00:00",
    "rank": "C",
@@ -25144,7 +25196,7 @@
   "8db033ba7902119f": {
    "company": "Rocket Lab",
    "first_seen": "2026-08-03T03:37:04.796041+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Tucson, AZ",
    "nudged": "2026-08-06T06:08:16.468765+00:00",
    "posted_at": "2026-08-03T03:15:31+00:00",
@@ -25333,7 +25385,7 @@
    "company": "Northrop Grumman",
    "elig": "ok",
    "first_seen": "2026-10-17T20:27:09.434728+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Oklahoma City, OK",
    "posted_at": "2026-10-13T00:00:00+00:00",
    "rank": "A",
@@ -25588,7 +25640,7 @@
   "905c139537a644bc": {
    "company": "Intuitive",
    "first_seen": "2026-11-02T21:38:48.046833+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Sunnyvale, CA",
    "posted_at": "2026-11-02T00:00:00+00:00",
    "rank": "A",
@@ -25743,7 +25795,7 @@
   "91db94556e92b6ac": {
    "company": "KLA",
    "first_seen": "2026-12-01T01:43:23.364623+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Milpitas, CA",
    "posted_at": "2026-12-01T00:43:23.364623+00:00",
    "rank": "B",
@@ -26189,7 +26241,7 @@
   "9415b53ec44123b0": {
    "company": "Skydio",
    "first_seen": "2026-07-30T19:14:47.654252+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "San Mateo, California, United States",
    "nudged": "2026-08-05T21:22:05.990588+00:00",
    "posted_at": "2026-07-28T18:27:09.057000+00:00",
@@ -26243,7 +26295,7 @@
   "94738e60d7c36e98": {
    "company": "RTX",
    "first_seen": "2026-11-23T23:44:09.946946+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "CT-WINDSOR LOCKS-B1",
    "posted_at": "2026-11-23T21:44:09.946946+00:00",
    "rank": "A",
@@ -26484,7 +26536,7 @@
    "company": "Skydio",
    "filtered": true,
    "first_seen": "2026-07-30T19:14:47.654252+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "San Mateo, California, United States",
    "posted_at": "2026-07-28T18:35:36.967000+00:00",
    "rank": "S",
@@ -26605,7 +26657,7 @@
   "96f45523ace565ce": {
    "company": "Lockheed Martin",
    "first_seen": "2026-11-03T19:23:31.733009+00:00",
-   "last_seen": "2026-11-15T18:43:14.839810+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "King of Prussia, PA, United States",
    "posted_at": "2026-11-03T00:00:00+00:00",
    "rank": "A",
@@ -26613,7 +26665,8 @@
    "score": 7,
    "scored_live": true,
    "sources": [
-    "jobright-engineering"
+    "jobright-engineering",
+    "zapply-2027"
    ],
    "term": "target",
    "tier": 2,
@@ -26676,7 +26729,7 @@
   "975e72207adee291": {
    "company": "Intuitive",
    "first_seen": "2026-10-28T16:56:43.097467+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Sunnyvale, CA",
    "posted_at": "2026-10-28T14:56:43.097467+00:00",
    "rank": "A",
@@ -26712,7 +26765,7 @@
   "97c7c753a776e04d": {
    "company": "Waymo",
    "first_seen": "2026-10-28T01:27:57.810978+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Mountain View, CA",
    "posted_at": "2026-10-28T01:27:57.810978+00:00",
    "rank": "A",
@@ -27053,7 +27106,7 @@
   "998a874488360ed4": {
    "company": "Amentum",
    "first_seen": "2026-08-18T20:31:38.813141+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Scoville, ID",
    "posted_at": "2026-08-18T00:00:00+00:00",
    "rank": "C",
@@ -27418,7 +27471,7 @@
   "9b71b11d12d334f7": {
    "company": "Skydio",
    "first_seen": "2026-10-26T16:25:42.680960+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Zurich, Switzerland",
    "posted_at": "2026-10-26T16:15:37.074000+00:00",
    "rank": "S",
@@ -27660,7 +27713,7 @@
   "9c9a91206a30efe1": {
    "company": "Honeywell Aerospace",
    "first_seen": "2026-11-20T12:26:33.378906+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "United States",
    "posted_at": "2026-11-19T00:00:00+00:00",
    "rank": "A",
@@ -27710,7 +27763,7 @@
   "9cd2f543e87c5ed7": {
    "company": "NVIDIA",
    "first_seen": "2026-11-20T06:49:20.277920+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "US, CA, Santa Clara",
    "posted_at": "2026-11-19T00:00:00+00:00",
    "rank": "A",
@@ -27730,7 +27783,7 @@
    "company": "Anduril",
    "elig": "ok",
    "first_seen": "2026-09-09T16:26:01.086685+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Dublin, Dublin, Ireland",
    "posted_at": "2026-09-09T14:24:16+00:00",
    "rank": "S",
@@ -27748,7 +27801,7 @@
   "9d1cd130998eba27": {
    "company": "Emerson Electric",
    "first_seen": "2026-12-02T21:10:19.093376+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Pittsburgh, PA, United States",
    "posted_at": "2026-12-02T00:10:19.093376+00:00",
    "rank": "B",
@@ -27886,7 +27939,7 @@
    "filtered": true,
    "first_seen": "2026-09-22T04:26:48.285993+00:00",
    "grad_only": true,
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "4 locations Austin, TX Milford, MI Mountain View, CA Warren, MI",
    "posted_at": "2026-09-21T04:26:48.285993+00:00",
    "rank": "A",
@@ -27940,7 +27993,7 @@
   "9e1e54ab4915a20c": {
    "company": "Northrop Grumman",
    "first_seen": "2026-12-04T00:46:39.452742+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "United States-Utah-Corinne",
    "posted_at": "2026-12-04T06:43:34.540111+00:00",
    "rank": "A",
@@ -27948,7 +28001,8 @@
    "score": 6,
    "scored_live": true,
    "sources": [
-    "zapply-2027"
+    "zapply-2027",
+    "jobright-engineering"
    ],
    "term": "target",
    "tier": 2,
@@ -27975,7 +28029,7 @@
   "9e57864f1b1cad16": {
    "company": "Boston Dynamics",
    "first_seen": "2026-12-02T21:10:19.093376+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Waltham",
    "posted_at": null,
    "rank": "A",
@@ -28060,7 +28114,7 @@
   "9edfe0199d243b5d": {
    "company": "RTX",
    "first_seen": "2026-09-22T13:57:34.466192+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "CT-EAST HARTFORD-L",
    "posted_at": "2026-08-15T00:00:00+00:00",
    "rank": "A",
@@ -28662,7 +28716,7 @@
    "company": "Astranis",
    "elig": "ok",
    "first_seen": "2026-09-24T23:26:54.949329+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "San Francisco",
    "posted_at": "2026-09-24T21:27:51+00:00",
    "rank": "S",
@@ -29032,7 +29086,7 @@
   "a4d07d665684a925": {
    "company": "Tesla",
    "first_seen": "2026-09-02T04:03:29.446333+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Palo Alto, CA",
    "posted_at": "2026-09-02T04:03:29.446333+00:00",
    "rank": "A",
@@ -29719,7 +29773,7 @@
    "dup": true,
    "filtered": true,
    "first_seen": "2026-12-01T22:10:17.427379+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "San Mateo, California, United States",
    "posted_at": "2026-10-26T00:00:00+00:00",
    "rank": "S",
@@ -29926,7 +29980,7 @@
   "ab69b49cd763ad4e": {
    "company": "Draper",
    "first_seen": "2026-11-24T22:16:00.576594+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Cambridge, MA",
    "posted_at": "2026-11-24T00:00:00+00:00",
    "rank": "B",
@@ -29980,7 +30034,7 @@
   "ab80e40d9667b908": {
    "company": "Tesla",
    "first_seen": "2026-12-03T03:23:10.111308+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Palo Alto, CA",
    "posted_at": "2026-12-03T03:23:10.111308+00:00",
    "rank": "A",
@@ -30048,7 +30102,7 @@
   "ac1be78c1c9370fc": {
    "company": "Cisco",
    "first_seen": "2026-12-04T00:46:39.452742+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "San Jose, California, US",
    "posted_at": "2026-09-29T10:14:39.162331+00:00",
    "rank": "C",
@@ -30202,7 +30256,7 @@
    "company": "Shield AI",
    "elig": "ok",
    "first_seen": "2026-12-03T14:55:53.352767+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Seattle, WA",
    "me_ok": true,
    "posted_at": "2026-12-02T14:55:53.352767+00:00",
@@ -30304,7 +30358,7 @@
   "ad9d9adde3fef3f6": {
    "company": "Skydio",
    "first_seen": "2026-12-01T01:43:23.364623+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "San Mateo, California, United States",
    "posted_at": "2026-11-06T17:49:17.303000+00:00",
    "rank": "A",
@@ -30339,7 +30393,7 @@
    "company": "Northrop Grumman",
    "elig": "ok",
    "first_seen": "2026-10-20T23:23:50.219411+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Tampa, FL",
    "posted_at": "2026-10-20T00:00:00+00:00",
    "rank": "A",
@@ -31138,7 +31192,7 @@
    "company": "Varda Space",
    "elig": "ok",
    "first_seen": "2026-10-23T23:14:31.328516+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "El Segundo, California, United States",
    "posted_at": "2026-10-01T06:06:38+00:00",
    "rank": "S",
@@ -31224,7 +31278,7 @@
   "b3c5cb85e0d95059": {
    "company": "Northrop Grumman",
    "first_seen": "2026-12-03T03:23:10.111308+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "United States-Maryland-Sykesville",
    "posted_at": "2026-12-03T00:46:39.452742+00:00",
    "rank": "A",
@@ -31346,7 +31400,7 @@
    "company": "Micron Technology",
    "elig": "ok",
    "first_seen": "2026-10-20T16:45:06.803110+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Richardson, TX",
    "posted_at": "2026-10-19T00:00:00+00:00",
    "rank": "B",
@@ -31696,7 +31750,7 @@
   "b6b38f9420b17b5e": {
    "company": "Kairos Power",
    "first_seen": "2026-07-30T19:14:47.654252+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Alameda, CA, Albuquerque, NM, Oak Ridge, TN",
    "posted_at": "2026-07-23T22:04:30+00:00",
    "rank": "A",
@@ -31803,7 +31857,7 @@
   "b782e1bb3be96927": {
    "company": "Crane Co.",
    "first_seen": "2026-12-03T03:23:10.111308+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Fort Walton Beach, Florida",
    "posted_at": "2026-12-02T14:55:53.352767+00:00",
    "rank": "C",
@@ -32250,7 +32304,7 @@
   "b958769146e01f3d": {
    "company": "Micron Technology",
    "first_seen": "2026-10-26T16:25:42.680960+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Richardson, TX",
    "posted_at": "2026-10-03T00:00:00+00:00",
    "rank": "B",
@@ -32390,7 +32444,7 @@
    "company": "General Motors",
    "elig": "ok",
    "first_seen": "2026-10-17T20:27:09.434728+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Sunnyvale, CA",
    "posted_at": "2026-10-15T00:00:00+00:00",
    "rank": "A",
@@ -32457,7 +32511,7 @@
   "ba7c212bbfc5b60a": {
    "company": "ABB",
    "first_seen": "2026-11-09T22:13:37.046533+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "USA, NC, Mebane",
    "posted_at": "2026-11-09T00:00:00+00:00",
    "rank": "C",
@@ -32931,7 +32985,7 @@
    "company": "Hadrian",
    "elig": "ok",
    "first_seen": "2026-09-03T08:29:43.049970+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Los Angeles, CA, United States",
    "posted_at": "2026-09-02T00:00:00+00:00",
    "rank": "A",
@@ -33102,7 +33156,7 @@
   "bf22a003da9449d9": {
    "company": "RTX",
    "first_seen": "2026-09-23T01:33:20.563974+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "East Hartford, CT",
    "posted_at": "2026-09-22T01:33:20.563974+00:00",
    "rank": "A",
@@ -33345,7 +33399,7 @@
    "company": "Astranis",
    "elig": "ok",
    "first_seen": "2026-10-01T01:20:02.214117+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "San Francisco",
    "posted_at": "2026-09-30T22:48:17+00:00",
    "rank": "S",
@@ -33961,7 +34015,7 @@
    "company": "Anduril",
    "elig": "ok",
    "first_seen": "2026-10-06T01:27:33.505025+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Costa Mesa, California, United States",
    "posted_at": "2026-10-06T00:01:25+00:00",
    "rank": "S",
@@ -34132,7 +34186,7 @@
    "company": "L3Harris Technologies",
    "elig": "ok",
    "first_seen": "2026-10-28T22:42:51.791757+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Salt Lake City, UT",
    "posted_at": "2026-10-28T00:00:00+00:00",
    "rank": "A",
@@ -34184,7 +34238,7 @@
    "company": "Saronic",
    "elig": "ok",
    "first_seen": "2026-09-09T21:56:52.378071+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Austin, TX",
    "posted_at": "2026-09-09T19:47:04.501000+00:00",
    "rank": "S",
@@ -34545,7 +34599,7 @@
   "c717f7d4dc64ba9f": {
    "company": "NVIDIA",
    "first_seen": "2026-12-01T15:34:13.908071+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Santa Clara, CA",
    "posted_at": "2026-11-30T15:34:13.908071+00:00",
    "rank": "A",
@@ -35315,7 +35369,7 @@
   "cb5c5aa839836df7": {
    "company": "MITRE",
    "first_seen": "2026-08-31T19:04:17.018922+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Bedford, MA, United States",
    "posted_at": "2026-08-31T00:00:00+00:00",
    "rank": "B",
@@ -35535,7 +35589,7 @@
   "cc97e834f0839d3c": {
    "company": "KLA",
    "first_seen": "2026-12-04T04:56:38.182431+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Ann Arbor, MI",
    "posted_at": "2026-12-04T03:56:38.182431+00:00",
    "rank": "C",
@@ -35587,7 +35641,7 @@
   "ccd9177d57388d50": {
    "company": "Globus Medical",
    "first_seen": "2026-12-02T21:10:19.093376+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Methuen, MA",
    "posted_at": "2026-12-02T00:00:00+00:00",
    "rank": "C",
@@ -35827,7 +35881,7 @@
   "cf2077406fb2063a": {
    "company": "General Motors",
    "first_seen": "2026-10-26T18:36:05.789313+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Warren, MI",
    "posted_at": "2026-09-27T00:00:00+00:00",
    "rank": "A",
@@ -35840,6 +35894,22 @@
    "term": "target",
    "tier": 2,
    "url": "https://go.vansh.nyc/Q1?s=y"
+  },
+  "cf4e23c9a6ccb3a3": {
+   "company": "Redwire",
+   "first_seen": "2026-12-05T02:40:56.828389+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
+   "location": "Albuquerque, NM, United States",
+   "posted_at": "2026-12-04T00:00:00+00:00",
+   "rank": "C",
+   "role": "Mechanical Engineering Intern - Summer 2027",
+   "score": 6,
+   "sources": [
+    "jobright-engineering"
+   ],
+   "term": "target",
+   "tier": 9,
+   "url": "https://jobright.ai/jobs/info/6b130bd17a4d7d5d6e91be84?utm_campaign=1048&utm_source=git"
   },
   "cf4e89a9ff77c0ef": {
    "company": "Northrop Grumman",
@@ -36195,7 +36265,7 @@
   "d0aa6919f519f5e2": {
    "company": "RTX",
    "first_seen": "2026-10-14T23:27:06.457510+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "CA-EL SEGUNDO-E01",
    "posted_at": "2026-10-14T22:27:06.457510+00:00",
    "rank": "A",
@@ -36297,7 +36367,7 @@
    "company": "Skydio",
    "elig": "ok",
    "first_seen": "2026-10-14T20:37:08.499192+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "San Mateo, California, United States",
    "posted_at": "2026-10-14T20:29:12.049000+00:00",
    "rank": "S",
@@ -36463,7 +36533,7 @@
    "dup": true,
    "filtered": true,
    "first_seen": "2026-11-06T00:55:12.674939+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Foster City, CA",
    "posted_at": "2026-11-03T00:55:12.674939+00:00",
    "rank": "A",
@@ -36585,7 +36655,7 @@
   "d3b37ddf885cdf0a": {
    "company": "Apple",
    "first_seen": "2026-07-30T19:14:47.654252+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "United States",
    "posted_at": "2026-06-08T05:00:12.980017+00:00",
    "rank": "C",
@@ -36652,7 +36722,7 @@
   "d415fd2d8c344378": {
    "company": "RTX",
    "first_seen": "2026-11-10T19:35:43.520345+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Cedar Rapids, IA",
    "posted_at": "2026-11-08T00:00:00+00:00",
    "rank": "A",
@@ -36717,6 +36787,22 @@
    "term": "target",
    "tier": 9,
    "url": "https://jobright.ai/jobs/info/6a92eef13603630099196c9d?utm_campaign=1048&utm_source=git"
+  },
+  "d49f03b7ca336ac9": {
+   "company": "NVIDIA",
+   "first_seen": "2026-12-05T02:40:56.828389+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
+   "location": "US, CA, Santa Clara",
+   "posted_at": null,
+   "rank": "A",
+   "role": "Agentic AI Engineer Intern - Summer 2027",
+   "score": 6,
+   "sources": [
+    "zapply-2027"
+   ],
+   "term": "target",
+   "tier": 2,
+   "url": "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2028524?s=gh-internships-2027"
   },
   "d4b7034e1a4e83c0": {
    "company": "Rivian",
@@ -36887,6 +36973,22 @@
    "tier": 9,
    "url": "https://jobright.ai/jobs/info/6b0df6ff4ecd54c2a7ecc9a6?utm_campaign=1048&utm_source=git"
   },
+  "d5e19f6656a47df3": {
+   "company": "TerraPower",
+   "first_seen": "2026-12-05T02:40:56.828389+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
+   "location": "Kemmerer, WY, United States",
+   "posted_at": "2026-12-04T00:00:00+00:00",
+   "rank": "C",
+   "role": "Project Engineering Intern",
+   "score": 4,
+   "sources": [
+    "jobright-engineering"
+   ],
+   "term": "assumed",
+   "tier": 2,
+   "url": "https://jobright.ai/jobs/info/6b13481a1d0a5ca530b42906?utm_campaign=1048&utm_source=git"
+  },
   "d5edec46253416a0": {
    "company": "Apex - Satellite Platforms",
    "first_seen": "2026-09-02T19:29:53.620605+00:00",
@@ -37013,7 +37115,7 @@
    "company": "Anduril",
    "elig": "ok",
    "first_seen": "2026-11-11T00:14:44.232295+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Costa Mesa, California, United States",
    "posted_at": "2026-11-10T21:46:19+00:00",
    "rank": "S",
@@ -37050,7 +37152,7 @@
    "company": "Anduril",
    "elig": "ok",
    "first_seen": "2026-10-14T20:37:08.499192+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Costa Mesa, California, United States",
    "posted_at": "2026-10-14T18:18:04+00:00",
    "rank": "S",
@@ -37560,7 +37662,7 @@
    "company": "Rivian and Volkswagen Group Technologies",
    "elig": "ok",
    "first_seen": "2026-10-09T18:16:08.318089+00:00",
-   "last_seen": "2026-10-25T08:54:14.834587+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Champaign, Illinois",
    "posted_at": "2026-10-09T15:16:08.318089+00:00",
    "rank": "A",
@@ -37568,7 +37670,8 @@
    "score": 14,
    "scored_live": true,
    "sources": [
-    "zapply-2027"
+    "zapply-2027",
+    "jobright-engineering"
    ],
    "term": "target",
    "tier": 2,
@@ -37684,7 +37787,7 @@
   "da0ff04541ed3c28": {
    "company": "Draper",
    "first_seen": "2026-12-04T00:46:39.452742+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Cambridge, MA",
    "posted_at": "2026-12-03T00:46:39.452742+00:00",
    "rank": "B",
@@ -37990,7 +38093,7 @@
   "dbcf52696c49f4bf": {
    "company": "General Atomics",
    "first_seen": "2026-11-24T22:16:00.576594+00:00",
-   "last_seen": "2026-12-04T00:46:39.452742+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Huntsville, Alabama",
    "posted_at": "2026-11-24T00:16:00.576594+00:00",
    "rank": "A",
@@ -38019,6 +38122,22 @@
    "term": "target",
    "tier": 9,
    "url": "https://jobright.ai/jobs/info/6aa497998275e3a211760f64?utm_campaign=1048&utm_source=git"
+  },
+  "dc1d6520990f6de3": {
+   "company": "HP Inc",
+   "first_seen": "2026-12-05T02:40:56.828389+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
+   "location": "Corvallis, Oregon, United...",
+   "posted_at": null,
+   "rank": "C",
+   "role": "Engineering Modeling & Analysis Group Intern: Thermal Fluidics Modeling",
+   "score": 4,
+   "sources": [
+    "zapply-2027"
+   ],
+   "term": "assumed",
+   "tier": 9,
+   "url": "https://zapply.jobs/l/d/workday-hp-externalcareersite-UNI4775?s=gh-internships-2027"
   },
   "dc391f8d37db624d": {
    "company": "RTX",
@@ -38233,7 +38352,7 @@
   "dda0937619b70746": {
    "company": "NVIDIA",
    "first_seen": "2026-12-01T01:43:23.364623+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "US, CA, Santa Clara",
    "posted_at": "2026-11-30T15:34:13.908071+00:00",
    "rank": "A",
@@ -39055,7 +39174,7 @@
    "dup": true,
    "filtered": true,
    "first_seen": "2026-09-04T21:34:19.882789+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Milwaukee, WI, United States",
    "posted_at": "2026-09-03T21:34:19.882789+00:00",
    "rank": "C",
@@ -39265,7 +39384,7 @@
   "e62192304cd4f4d9": {
    "company": "Honeywell",
    "first_seen": "2026-08-25T21:35:28.774500+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "United States",
    "posted_at": "2026-08-25T21:35:28.774500+00:00",
    "rank": "A",
@@ -39300,7 +39419,7 @@
   "e63ae16c56312f99": {
    "company": "Shield AI",
    "first_seen": "2026-12-02T10:38:01.846489+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Seattle, WA",
    "posted_at": "2026-11-02T10:38:01.846489+00:00",
    "rank": "S",
@@ -39334,7 +39453,7 @@
   "e65fa7289116633f": {
    "company": "Micron Technology",
    "first_seen": "2026-10-26T16:25:42.680960+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Richardson, TX",
    "posted_at": "2026-10-15T00:00:00+00:00",
    "rank": "B",
@@ -40000,7 +40119,7 @@
   "eab9a26ef0bdfa9c": {
    "company": "Formlabs",
    "first_seen": "2026-12-01T22:10:17.427379+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Somerville, MA",
    "posted_at": "2026-12-01T21:10:17.427379+00:00",
    "rank": "A",
@@ -40632,7 +40751,7 @@
   "ee41cb8a6c95bf33": {
    "company": "Anduril",
    "first_seen": "2026-11-17T04:24:19.613885+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Honolulu, Hawaii, United States; Washington, District of Columbia, United States",
    "posted_at": "2026-11-16T23:37:28+00:00",
    "rank": "S",
@@ -41060,7 +41179,7 @@
   "f07dcbd9200bee75": {
    "company": "Emerson Electric",
    "first_seen": "2026-12-02T21:10:19.093376+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Austin, TX, United States",
    "posted_at": "2026-12-01T00:00:00+00:00",
    "rank": "B",
@@ -41300,7 +41419,7 @@
   "f2d7ec954ee5be77": {
    "company": "Skydio",
    "first_seen": "2026-10-26T16:25:42.680960+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Zurich, Switzerland",
    "posted_at": "2026-10-26T16:16:01.929000+00:00",
    "rank": "S",
@@ -41322,7 +41441,7 @@
    "company": "Lucid Motors",
    "elig": "ok",
    "first_seen": "2026-11-26T21:19:18.581118+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Amsterdam, NH",
    "posted_at": "2026-11-26T14:46:44+00:00",
    "rank": "C",
@@ -41781,7 +41900,7 @@
   "f55c6dc5509366db": {
    "company": "RTX",
    "first_seen": "2026-10-13T23:19:23.141656+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Cedar Rapids, IA",
    "posted_at": "2026-10-13T23:19:23.141656+00:00",
    "rank": "A",
@@ -42037,7 +42156,7 @@
    "company": "Astranis",
    "elig": "ok",
    "first_seen": "2026-09-24T23:26:54.949329+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "San Francisco",
    "posted_at": "2026-09-24T21:28:51+00:00",
    "rank": "S",
@@ -42212,7 +42331,7 @@
   "f7af0f25ce64cd90": {
    "company": "Honeywell Aerospace",
    "first_seen": "2026-11-20T12:26:33.378906+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "United States",
    "posted_at": "2026-11-20T12:26:33.378906+00:00",
    "rank": "A",
@@ -42747,7 +42866,7 @@
    "company": "General Motors",
    "elig": "ok",
    "first_seen": "2026-10-17T20:27:09.434728+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Sunnyvale, CA",
    "posted_at": "2026-10-15T00:00:00+00:00",
    "rank": "A",
@@ -43302,7 +43421,7 @@
   "fdc8d7fb6c343383": {
    "company": "Anduril",
    "first_seen": "2026-07-30T19:14:47.654252+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Costa Mesa, California, United States; Irvine, California, United States; Seattle, Washington, United States",
    "nudged": "2026-08-05T21:22:05.990588+00:00",
    "posted_at": "2026-06-11T17:51:24+00:00",
@@ -43547,7 +43666,7 @@
   "ff3d7eecbc802c43": {
    "company": "NVIDIA",
    "first_seen": "2026-10-30T02:32:06.798711+00:00",
-   "last_seen": "2026-12-04T20:39:04.788901+00:00",
+   "last_seen": "2026-12-05T02:40:56.828389+00:00",
    "location": "US, CA, Santa Clara",
    "posted_at": "2026-10-29T02:32:06.798711+00:00",
    "rank": "A",
@@ -43630,33 +43749,33 @@
   },
   "ats:ashby:radiant": {
    "company": "Radiant Nuclear",
-   "last_ok": "2026-12-04T20:39:04.788901+00:00",
+   "last_ok": "2026-12-05T02:40:56.828389+00:00",
    "rows": 50
   },
   "ats:ashby:rivianvw.tech": {
    "company": "Rivian",
-   "last_ok": "2026-12-04T20:39:04.788901+00:00",
-   "rows": 169
+   "last_ok": "2026-12-05T02:40:56.828389+00:00",
+   "rows": 168
   },
   "ats:ashby:saronic": {
    "company": "Saronic",
-   "last_ok": "2026-12-04T20:39:04.788901+00:00",
-   "rows": 325
+   "last_ok": "2026-12-05T02:40:56.828389+00:00",
+   "rows": 324
   },
   "ats:ashby:skydio": {
    "company": "Skydio",
-   "last_ok": "2026-12-04T20:39:04.788901+00:00",
-   "rows": 184
+   "last_ok": "2026-12-05T02:40:56.828389+00:00",
+   "rows": 185
   },
   "ats:greenhouse:andurilindustries": {
    "company": "Anduril",
-   "last_ok": "2026-12-04T20:39:04.788901+00:00",
+   "last_ok": "2026-12-05T02:40:56.828389+00:00",
    "rows": 2597
   },
   "ats:greenhouse:apptronik": {
    "company": "Apptronik",
-   "last_ok": "2026-12-04T20:39:04.788901+00:00",
-   "rows": 86
+   "last_ok": "2026-12-05T02:40:56.828389+00:00",
+   "rows": 81
   },
   "ats:greenhouse:archeraviation": {
    "company": "Archer Aviation",
@@ -43664,8 +43783,8 @@
   },
   "ats:greenhouse:astranis": {
    "company": "Astranis",
-   "last_ok": "2026-12-04T20:39:04.788901+00:00",
-   "rows": 163
+   "last_ok": "2026-12-05T02:40:56.828389+00:00",
+   "rows": 164
   },
   "ats:greenhouse:betatechnologies": {
    "company": "Beta Technologies",
@@ -43685,13 +43804,13 @@
   },
   "ats:greenhouse:electraaero": {
    "company": "Electra",
-   "last_ok": "2026-12-04T20:39:04.788901+00:00",
-   "rows": 29
+   "last_ok": "2026-12-05T02:40:56.828389+00:00",
+   "rows": 30
   },
   "ats:greenhouse:figureai": {
    "company": "Figure AI",
-   "last_ok": "2026-12-04T20:39:04.788901+00:00",
-   "rows": 102
+   "last_ok": "2026-12-05T02:40:56.828389+00:00",
+   "rows": 103
   },
   "ats:greenhouse:fireflyaerospace": {
    "company": "Firefly Aerospace",
@@ -43715,22 +43834,22 @@
   },
   "ats:greenhouse:kairospower": {
    "company": "Kairos Power",
-   "last_ok": "2026-12-04T20:39:04.788901+00:00",
-   "rows": 91
+   "last_ok": "2026-12-05T02:40:56.828389+00:00",
+   "rows": 88
   },
   "ats:greenhouse:lucidmotors": {
    "company": "Lucid Motors",
-   "last_ok": "2026-12-04T20:39:04.788901+00:00",
-   "rows": 524
+   "last_ok": "2026-12-05T02:40:56.828389+00:00",
+   "rows": 522
   },
   "ats:greenhouse:oklo": {
    "company": "Oklo",
-   "last_ok": "2026-12-04T20:39:04.788901+00:00",
+   "last_ok": "2026-12-05T02:40:56.828389+00:00",
    "rows": 51
   },
   "ats:greenhouse:redwoodmaterials": {
    "company": "Redwood Materials",
-   "last_ok": "2026-12-04T20:39:04.788901+00:00",
+   "last_ok": "2026-12-05T02:40:56.828389+00:00",
    "rows": 96
   },
   "ats:greenhouse:relativityspace": {
@@ -43739,13 +43858,13 @@
   },
   "ats:greenhouse:rocketlab": {
    "company": "Rocket Lab",
-   "last_ok": "2026-12-04T20:39:04.788901+00:00",
-   "rows": 546
+   "last_ok": "2026-12-05T02:40:56.828389+00:00",
+   "rows": 544
   },
   "ats:greenhouse:spacex": {
    "company": "SpaceX",
-   "last_ok": "2026-12-04T20:39:04.788901+00:00",
-   "rows": 3372
+   "last_ok": "2026-12-05T02:40:56.828389+00:00",
+   "rows": 3361
   },
   "ats:greenhouse:stokespace": {
    "company": "Stoke Space",
@@ -43753,18 +43872,18 @@
   },
   "ats:greenhouse:ursamajor": {
    "company": "Ursa Major",
-   "last_ok": "2026-12-04T20:39:04.788901+00:00",
-   "rows": 134
+   "last_ok": "2026-12-05T02:40:56.828389+00:00",
+   "rows": 133
   },
   "ats:greenhouse:vardaspace": {
    "company": "Varda Space",
-   "last_ok": "2026-12-04T20:39:04.788901+00:00",
-   "rows": 119
+   "last_ok": "2026-12-05T02:40:56.828389+00:00",
+   "rows": 116
   },
   "ats:greenhouse:vast": {
    "company": "Vast",
-   "last_ok": "2026-12-04T20:39:04.788901+00:00",
-   "rows": 202
+   "last_ok": "2026-12-05T02:40:56.828389+00:00",
+   "rows": 201
   },
   "ats:greenhouse:zipline": {
    "company": "Zipline",
@@ -43776,7 +43895,7 @@
   },
   "ats:lever:hermeus": {
    "company": "Hermeus",
-   "last_ok": "2026-12-04T20:39:04.788901+00:00",
+   "last_ok": "2026-12-05T02:40:56.828389+00:00",
    "rows": 79
   },
   "ats:lever:shieldai": {
@@ -43785,24 +43904,24 @@
    "rows": 0
   },
   "jobright-engineering": {
-   "last_ok": "2026-12-04T20:39:04.788901+00:00",
+   "last_ok": "2026-12-05T02:40:56.828389+00:00",
    "last_warned": "2026-08-17T15:00:08.379057+00:00",
    "rows": 100
   },
   "simplify-2027": {
-   "last_ok": "2026-12-04T20:39:04.788901+00:00",
-   "rows": 1260
+   "last_ok": "2026-12-05T02:40:56.828389+00:00",
+   "rows": 1304
   },
   "sndsh-2027": {
-   "last_ok": "2026-12-04T20:39:04.788901+00:00",
+   "last_ok": "2026-12-05T02:40:56.828389+00:00",
    "rows": 137
   },
   "vansh-2027": {
-   "last_ok": "2026-12-04T20:39:04.788901+00:00",
-   "rows": 3735
+   "last_ok": "2026-12-05T02:40:56.828389+00:00",
+   "rows": 3763
   },
   "zapply-2027": {
-   "last_ok": "2026-12-04T20:39:04.788901+00:00",
+   "last_ok": "2026-12-05T02:40:56.828389+00:00",
    "last_warned": "2026-08-17T15:00:08.379057+00:00",
    "rows": 600
   }
