@@ -1,9 +1,13 @@
-# Brief 2026-12-07 14:36 UTC
+# Brief 2026-12-08 01:45 UTC
 
-5 new since the last brief.
+9 new since the last brief.
 
-- `A` **Tesla** — Internship, Mechanical Design Engineer, Lubrication & Thermal, Drive Systems (Summer 2027) · Palo Alto, CA, United States · score 17 · [apply](https://jobright.ai/jobs/info/6b1609729f42096f7bd8c403?utm_campaign=1048&utm_source=git)
-- `A` **Tesla** — Internship, Mechanical Design Engineer, High Voltage Distribution (Summer 2027) · Palo Alto, CA, United States · score 12 · [apply](https://jobright.ai/jobs/info/6b1608ab1b008128d0ccfb35?utm_campaign=1048&utm_source=git)
-- `A` **Tesla** — Internship, Mechanical Test Engineer, Vehicle Engineering (Summer 2027) · Fremont, CA, United States · score 12 · [apply](https://jobright.ai/jobs/info/6b16096de00bdd2555935741?utm_campaign=1048&utm_source=git)
-- `B` **Parker Hannifin** — Product Design Engineering Co-Op - Aerospace January-August 2027 · Fort Worth, TX, United States · score 5 · [apply](https://jobright.ai/jobs/info/6aa5f2bd82e82a31997bf61d?utm_campaign=1048&utm_source=git)
-- `C` **Whelix** — Mechanical Engineering Intern (Summer 2027) · Boston, MA, United States · score 6 · [apply](https://jobright.ai/jobs/info/6b1631f8762b442799610413?utm_campaign=1048&utm_source=git)
+- `A` **Northrop Grumman** — 2027 Manufacturing Engineering Intern - San Diego CA · United States-California-San Diego · score 9 · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263238?s=gh-internships-2027)
+- `A` **Northrop Grumman** — 2027 Manufacturing Process Engineering Intern - Rolling Meadows IL · United States-Illinois-Rolling... · score 6 · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263213?s=gh-internships-2027)
+- `B` **Intuitive Machines** — Intern, Composites Manufacturing Engineering · Mountain View, CA, United States · score 5 · [apply](https://jobright.ai/jobs/info/6b173ee0b9f85466568f4df9?utm_campaign=1048&utm_source=git)
+- `C` **Johns Hopkins Applied Physics Laboratory** — 2027 Internship - Mechanical Engineer- Intelligence Surveillance & Reconnaissance · Laurel, MD, United States · score 6 · [apply](https://jobright.ai/jobs/info/6b1741ef846376c5e53ca367?utm_campaign=1048&utm_source=git)
+- `C` **MKS Inc.** — 2027 Summer / Fall Mechanical Engineer Intern/Co-op (R20811) · Andover, MA, United States · score 6 · [apply](https://jobright.ai/jobs/info/6b173d59b9f85466568f4d1f?utm_campaign=1048&utm_source=git)
+- `C` **MKS Inc.** — 2027 Summer Mechanical Engineering Intern (R20851) · Andover, MA, United States · score 6 · [apply](https://jobright.ai/jobs/info/6b173d4fb9f85466568f4d0f?utm_campaign=1048&utm_source=git)
+- `C` **MKS Inc.** — 2027 Graduate Mechanical Engineer Intern (R20548) · Irvine, CA, United States · score 6 · [apply](https://jobright.ai/jobs/info/6b173d51b9f85466568f4d12?utm_campaign=1048&utm_source=git)
+- `C` **ASML** — Internship - Thermal design · San Jose, CA, USA · score 4 · [apply](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360184?s=gh-internships-2027)
+- `C` **Ascendria Consulting** — Mechanical Engineer Intern (ASC0068) · El Segundo, CA, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b173e51b9f85466568f4da3?utm_campaign=1048&utm_source=git)
