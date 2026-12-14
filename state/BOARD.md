@@ -1,5 +1,5 @@
 # Summer 2027 board
-_rebuilt 2026-12-14 13:35 UTC · tick the top box when you apply · tick 📌 to keep something past the 10-day expiry_
+_rebuilt 2026-12-14 20:21 UTC · tick the top box when you apply · tick 📌 to keep something past the 10-day expiry_
 
 **50 open · 1 apply-now · 0 saved · 3 applied all-time**
 
@@ -47,7 +47,7 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **Tesla** — Systems Architecture Engineer Intern - LV Architecture · posted Dec 09 (5d ago) · Palo Alto, CA · S27 confirmed · [apply](https://www.tesla.com/careers/search/job/291573?utm_source=Simplify&ref=Simplify) <!--a:c30263e24b5b8429-->
   - [ ] 📌 keep on the board <!--s:c30263e24b5b8429-->
 
-- [ ] **Northrop Grumman** — 2027 H/W Mechanical Engineering Intern – Apopka FL · posted Dec 10 (3d ago) · United States-Florida-Apopka · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263114?s=gh-internships-2027) <!--a:9f879c5a596bc071-->
+- [ ] **Northrop Grumman** — 2027 H/W Mechanical Engineering Intern – Apopka FL · posted Dec 10 (4d ago) · United States-Florida-Apopka · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263114?s=gh-internships-2027) <!--a:9f879c5a596bc071-->
   - [ ] 📌 keep on the board <!--s:9f879c5a596bc071-->
 - [ ] **Northrop Grumman** — 2027 Test Engineer Intern - Rolling Meadows IL · posted Dec 05 (9d ago) · United States-Illinois-Rolling... · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262872?s=gh-internships-2027) <!--a:86a2ca7b71a882aa-->
   - [ ] 📌 keep on the board <!--s:86a2ca7b71a882aa-->
@@ -59,11 +59,11 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
   - [ ] 📌 keep on the board <!--s:0ca430b4a4c6e156-->
 - [ ] **Northrop Grumman** — 2027 Quality Engineering Intern - Apopka FL · posted Dec 10 (4d ago) · United States-Florida-Apopka · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263621?s=gh-internships-2027) <!--a:91608d95d0ae8326-->
   - [ ] 📌 keep on the board <!--s:91608d95d0ae8326-->
-- [ ] **Northrop Grumman** — 2027 Systems Engineering Intern – Apopka FL · posted Dec 10 (3d ago) · United States-Florida-Apopka · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263128?s=gh-internships-2027) <!--a:b47dd053925e0588-->
+- [ ] **Northrop Grumman** — 2027 Systems Engineering Intern – Apopka FL · posted Dec 10 (4d ago) · United States-Florida-Apopka · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263128?s=gh-internships-2027) <!--a:b47dd053925e0588-->
   - [ ] 📌 keep on the board <!--s:b47dd053925e0588-->
-- [ ] **Northrop Grumman** — Hardware Electronics Engineering Intern · posted Dec 10 (3d ago) · Apopka, FL · S27 confirmed · [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Apopka/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Apopka-FL_R10263120?utm_source=Simplify&ref=Simplify) <!--a:b5182f1028ab59c6-->
+- [ ] **Northrop Grumman** — Hardware Electronics Engineering Intern · posted Dec 10 (4d ago) · Apopka, FL · S27 confirmed · [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Apopka/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Apopka-FL_R10263120?utm_source=Simplify&ref=Simplify) <!--a:b5182f1028ab59c6-->
   - [ ] 📌 keep on the board <!--s:b5182f1028ab59c6-->
-- [ ] **Northrop Grumman** — 2027 H/W Electronics Engineering Intern – Apopka FL · posted Dec 10 (3d ago) · United States-Florida-Apopka · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263120?s=gh-internships-2027) <!--a:e9a58ad37492fe80-->
+- [ ] **Northrop Grumman** — 2027 H/W Electronics Engineering Intern – Apopka FL · posted Dec 10 (4d ago) · United States-Florida-Apopka · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263120?s=gh-internships-2027) <!--a:e9a58ad37492fe80-->
   - [ ] 📌 keep on the board <!--s:e9a58ad37492fe80-->
 
 - [ ] **Rivian** — Mechanical Lab Engineering Intern (May/June - December 2027) · posted Dec 04 (9d ago) · Palo Alto, California · S27 confirmed · [apply](https://jobs.ashbyhq.com/rivianvw.tech/69cf5348-3371-44b5-88ad-796c5fc61a61) <!--a:778cb7fed541c024-->
@@ -72,12 +72,12 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **Rivian and Volkswagen Group Technologies** — Mechanical Lab Engineering Intern (May/June - December 2027) · posted Dec 04 (10d ago) · Palo Alto, California · S27 confirmed · [apply](https://zapply.jobs/l/d/ashby-rivianvw.tech-69cf5348-3371-44b5-88ad-796c5fc61a61?s=gh-internships-2027) <!--a:0d0407536f161a52-->
   - [ ] 📌 keep on the board <!--s:0d0407536f161a52-->
 
-- [ ] **Boston Dynamics** — Platform Mechanical Engineer Intern · posted Dec 09 (4d ago) · Waltham · season unstated · [apply](https://zapply.jobs/l/d/workday-bostondynamics-boston-dynamics-R3497?s=gh-internships-2027) <!--a:7b38c966837e902a-->
+- [ ] **Boston Dynamics** — Platform Mechanical Engineer Intern · posted Dec 09 (5d ago) · Waltham · season unstated · [apply](https://zapply.jobs/l/d/workday-bostondynamics-boston-dynamics-R3497?s=gh-internships-2027) <!--a:7b38c966837e902a-->
   - [ ] 📌 keep on the board <!--s:7b38c966837e902a-->
 - [ ] **Boston Dynamics** — Mechanical Engineer Co-op, Atlas Hardware- Head · posted Dec 08 (5d ago) · Waltham · season unstated · [apply](https://zapply.jobs/l/d/workday-bostondynamics-boston-dynamics-R3489?s=gh-internships-2027) <!--a:5f5d767173d2d051-->
   - [ ] 📌 keep on the board <!--s:5f5d767173d2d051-->
 
-- [ ] **Intuitive** — Mechanical Engineering Intern – Intuitive Foundation · posted Dec 08 (5d ago) · Sunnyvale, CA · season unstated · [apply](https://zapply.jobs/l/d/sr-Intuitive-744000166040699?s=gh-internships-2027) <!--a:7cadd9cc23cc1fe5-->
+- [ ] **Intuitive** — Mechanical Engineering Intern – Intuitive Foundation · posted Dec 08 (6d ago) · Sunnyvale, CA · season unstated · [apply](https://zapply.jobs/l/d/sr-Intuitive-744000166040699?s=gh-internships-2027) <!--a:7cadd9cc23cc1fe5-->
   - [ ] 📌 keep on the board <!--s:7cadd9cc23cc1fe5-->
 - [ ] **Intuitive** — Manufacturing Engineering Intern · posted Dec 08 (6d ago) · Blacksburg, VA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b1847412577beec1bc152f3?utm_campaign=1048&utm_source=git) <!--a:228fea4f148ff76d-->
   - [ ] 📌 keep on the board <!--s:228fea4f148ff76d-->
@@ -87,9 +87,6 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 
 - [ ] **Intuitive Machines** — Thermal Analysis Intern · posted Dec 09 (5d ago) · Houston, TX, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b163e561b008128d0cd072a?utm_campaign=1048&utm_source=git) <!--a:9d2ffa6e6946c359-->
   - [ ] 📌 keep on the board <!--s:9d2ffa6e6946c359-->
-
-- [ ] **ATI** — Design Engineering Intern - Summer 2027 · posted Dec 04 (10d ago) · Cudahy, WI, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6af6065ef10ae27369e15e43?utm_campaign=1048&utm_source=git) <!--a:f64e44e8b75aab50-->
-  - [ ] 📌 keep on the board <!--s:f64e44e8b75aab50-->
 
 - [ ] **General Motors** — AI Acceleration Engineering Intern · posted Dec 04 (10d ago) · Warren, MI · S27 confirmed · [apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048?utm_source=Simplify&ref=Simplify) <!--a:3b8a66a7a99fdd25-->
   - [ ] 📌 keep on the board <!--s:3b8a66a7a99fdd25-->
@@ -108,6 +105,8 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
   - [ ] 📌 keep on the board <!--s:a7e085c4f62193da-->
 - [ ] **RTX** — Advanced Technology AISS Engineering Intern (Summer 2027) (Onsite) · posted Dec 09 (4d ago) · MA-TEWKSBURY-TB2 · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01893750?s=gh-internships-2027) <!--a:e2b143563d854b65-->
   - [ ] 📌 keep on the board <!--s:e2b143563d854b65-->
+- [ ] **RTX** — Plant Engineering Intern (Summer 2027) · posted Dec 14 (0m ago) · CT-WINDSOR LOCKS-B1 · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01893041?s=gh-internships-2027) <!--a:88887f488235df3e-->
+  - [ ] 📌 keep on the board <!--s:88887f488235df3e-->
 
 - [ ] **Shield AI** — 2027 June Co-Op - Engineering Intern - 6460 - 6466 - 6377 · posted Nov 22 (22d ago) · Seattle, WA, US · S27 confirmed · [apply](https://zapply.jobs/l/d/ashby-shield-87aa1797-09c6-4d1b-84ec-f07e3eb959d7?s=gh-internships-2027) <!--a:71eca96a31ff421b-->
   - [ ] 📌 keep on the board <!--s:71eca96a31ff421b-->
@@ -130,5 +129,5 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **Westinghouse Electric Company** — Summer Intern - Piping Mechanical Engineering · posted Dec 10 (4d ago) · Cranberry Township, PA, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6afdd8980cde47528ec0f06a?utm_campaign=1048&utm_source=git) <!--a:ba251d8c5421edbd-->
   - [ ] 📌 keep on the board <!--s:ba251d8c5421edbd-->
 
-### · Wide net (67)
+### · Wide net (73)
 Unlisted companies that still match. Parked on [wide net](https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/3) so they cannot bury the bands above. Ticking 📌 there moves one here.
