@@ -1,5 +1,5 @@
 # Summer 2027 board
-_rebuilt 2026-12-15 19:15 UTC · tick the top box when you apply · tick 📌 to keep something past the 10-day expiry_
+_rebuilt 2026-12-15 23:59 UTC · tick the top box when you apply · tick 📌 to keep something past the 10-day expiry_
 
 **45 open · 2 apply-now · 0 saved · 3 applied all-time**
 
@@ -7,10 +7,10 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 
 ## ⭐ Apply now (2)
 
-- [ ] **Castelion** — Mechanical Engineer Intern (Spring/Summer 2027) · posted Dec 15 (19h ago) · Torrance, CA, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6afc657f1e98d304ea7f0753?utm_campaign=1048&utm_source=git) <!--a:92a88b38155be75e-->
+- [ ] **Castelion** — Mechanical Engineer Intern (Spring/Summer 2027) · posted Dec 15 (23h ago) · Torrance, CA, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6afc657f1e98d304ea7f0753?utm_campaign=1048&utm_source=git) <!--a:92a88b38155be75e-->
   - [ ] 📌 keep on the board <!--s:92a88b38155be75e-->
 
-- [ ] **Skydio** — Camera Systems Engineering Intern - Summer 2027 · posted Dec 15 (18h ago) · San Mateo, California, United States · S27 confirmed · [apply](https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52) <!--a:1726ec50176373bf-->
+- [ ] **Skydio** — Camera Systems Engineering Intern - Summer 2027 · posted Dec 15 (23h ago) · San Mateo, California, United States · S27 confirmed · [apply](https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52) <!--a:1726ec50176373bf-->
   - [ ] 📌 keep on the board <!--s:1726ec50176373bf-->
 
 ## 🔷 Strong (37)
@@ -46,7 +46,7 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 
 - [ ] **Northrop Grumman** — 2027 H/W Mechanical Engineering Intern – Apopka FL · posted Dec 10 (5d ago) · United States-Florida-Apopka · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263114?s=gh-internships-2027) <!--a:9f879c5a596bc071-->
   - [ ] 📌 keep on the board <!--s:9f879c5a596bc071-->
-- [ ] **Northrop Grumman** — 2027 Mechanical or Facilities Engineering Intern- Commerce CA · posted Dec 15 (1h ago) · United States-California-Commerce · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10264189?s=gh-internships-2027) <!--a:bb2e6d4c5e40e23b-->
+- [ ] **Northrop Grumman** — 2027 Mechanical or Facilities Engineering Intern- Commerce CA · posted Dec 15 (5h ago) · United States-California-Commerce · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10264189?s=gh-internships-2027) <!--a:bb2e6d4c5e40e23b-->
   - [ ] 📌 keep on the board <!--s:bb2e6d4c5e40e23b-->
 - [ ] **Northrop Grumman** — 2027 Material Process Engineer Intern- Redondo Beach CA · posted Dec 09 (6d ago) · United... · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263434?s=gh-internships-2027) <!--a:86f2da1eb4e26b33-->
   - [ ] 📌 keep on the board <!--s:86f2da1eb4e26b33-->
@@ -65,7 +65,7 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 
 - [ ] **Boston Dynamics** — Platform Mechanical Engineer Intern · posted Dec 09 (6d ago) · Waltham · season unstated · [apply](https://zapply.jobs/l/d/workday-bostondynamics-boston-dynamics-R3497?s=gh-internships-2027) <!--a:7b38c966837e902a-->
   - [ ] 📌 keep on the board <!--s:7b38c966837e902a-->
-- [ ] **Boston Dynamics** — Mechanical Engineer Co-op, Atlas Hardware- Head · posted Dec 08 (6d ago) · Waltham · season unstated · [apply](https://zapply.jobs/l/d/workday-bostondynamics-boston-dynamics-R3489?s=gh-internships-2027) <!--a:5f5d767173d2d051-->
+- [ ] **Boston Dynamics** — Mechanical Engineer Co-op, Atlas Hardware- Head · posted Dec 08 (7d ago) · Waltham · season unstated · [apply](https://zapply.jobs/l/d/workday-bostondynamics-boston-dynamics-R3489?s=gh-internships-2027) <!--a:5f5d767173d2d051-->
   - [ ] 📌 keep on the board <!--s:5f5d767173d2d051-->
 
 - [ ] **Intuitive** — Mechanical Engineering Intern – Intuitive Foundation · posted Dec 08 (7d ago) · Sunnyvale, CA · season unstated · [apply](https://zapply.jobs/l/d/sr-Intuitive-744000166040699?s=gh-internships-2027) <!--a:7cadd9cc23cc1fe5-->
@@ -79,7 +79,7 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **Intuitive Machines** — Thermal Analysis Intern · posted Dec 09 (6d ago) · Houston, TX, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b163e561b008128d0cd072a?utm_campaign=1048&utm_source=git) <!--a:9d2ffa6e6946c359-->
   - [ ] 📌 keep on the board <!--s:9d2ffa6e6946c359-->
 
-- [ ] **Lockheed Martin** — DevSecOps Engineering Intern - Summer 2027 · posted Dec 08 (6d ago) · King of Prussia, PA · S27 confirmed · [apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477564738?s=gh-internships-2027) <!--a:3584ec56afbb2a2d-->
+- [ ] **Lockheed Martin** — DevSecOps Engineering Intern - Summer 2027 · posted Dec 08 (7d ago) · King of Prussia, PA · S27 confirmed · [apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477564738?s=gh-internships-2027) <!--a:3584ec56afbb2a2d-->
   - [ ] 📌 keep on the board <!--s:3584ec56afbb2a2d-->
 
 - [ ] **Lucid Motors** — IT Salesforce Engineering Intern · posted Dec 09 (6d ago) · Newark, CA · S27 confirmed · [apply](https://go.vansh.nyc/1Wo?s=y) <!--a:83ed2452da577181-->
@@ -87,13 +87,13 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **Lucid Motors** — IT AI Engineering Intern · posted Dec 08 (7d ago) · Newark, CA · S27 confirmed · [apply](https://go.vansh.nyc/1V4?s=y) <!--a:cb5501b8a25a9ebd-->
   - [ ] 📌 keep on the board <!--s:cb5501b8a25a9ebd-->
 
-- [ ] **RTX** — Plant Engineering Intern (Summer 2027) · posted Dec 15 (12h ago) · CT-WINDSOR LOCKS-B1 · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01893041?s=gh-internships-2027) <!--a:88887f488235df3e-->
+- [ ] **RTX** — Plant Engineering Intern (Summer 2027) · posted Dec 15 (17h ago) · CT-WINDSOR LOCKS-B1 · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01893041?s=gh-internships-2027) <!--a:88887f488235df3e-->
   - [ ] 📌 keep on the board <!--s:88887f488235df3e-->
 - [ ] **RTX** — Tool Design Engineering Intern (Summer 2027) · posted Dec 08 (7d ago) · CT-WINDSOR LOCKS-B1 · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01893061?s=gh-internships-2027) <!--a:8bf74f2b0b19f370-->
   - [ ] 📌 keep on the board <!--s:8bf74f2b0b19f370-->
-- [ ] **RTX** — Factory Enablement Engineering Intern (Summer 2027) · posted Dec 10 (4d ago) · IA-CEDAR RAPIDS · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01893911?s=gh-internships-2027) <!--a:a7e085c4f62193da-->
+- [ ] **RTX** — Factory Enablement Engineering Intern (Summer 2027) · posted Dec 10 (5d ago) · IA-CEDAR RAPIDS · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01893911?s=gh-internships-2027) <!--a:a7e085c4f62193da-->
   - [ ] 📌 keep on the board <!--s:a7e085c4f62193da-->
-- [ ] **RTX** — Advanced Technology AISS Engineering Intern (Summer 2027) (Onsite) · posted Dec 09 (5d ago) · MA-TEWKSBURY-TB2 · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01893750?s=gh-internships-2027) <!--a:e2b143563d854b65-->
+- [ ] **RTX** — Advanced Technology AISS Engineering Intern (Summer 2027) (Onsite) · posted Dec 09 (6d ago) · MA-TEWKSBURY-TB2 · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01893750?s=gh-internships-2027) <!--a:e2b143563d854b65-->
   - [ ] 📌 keep on the board <!--s:e2b143563d854b65-->
 
 - [ ] **Shield AI** — 2027 June Co-Op - Engineering Intern - 6460 - 6466 - 6377 · posted Nov 22 (23d ago) · Seattle, WA, US · S27 confirmed · [apply](https://zapply.jobs/l/d/ashby-shield-87aa1797-09c6-4d1b-84ec-f07e3eb959d7?s=gh-internships-2027) <!--a:71eca96a31ff421b-->
@@ -111,7 +111,7 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **Intuitive Machines** — Intern, Composites Manufacturing Engineering · posted Dec 07 (8d ago) · Mountain View, CA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b173ee0b9f85466568f4df9?utm_campaign=1048&utm_source=git) <!--a:b896859aca735624-->
   - [ ] 📌 keep on the board <!--s:b896859aca735624-->
 
-- [ ] **Northrop Grumman** — SkillBridge Internship - Systems Engineer - 2 · posted Dec 09 (5d ago) · United States-Alabama-Huntsville · season unstated · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10260427?s=gh-internships-2027) <!--a:f227024e31604e35-->
+- [ ] **Northrop Grumman** — SkillBridge Internship - Systems Engineer - 2 · posted Dec 09 (6d ago) · United States-Alabama-Huntsville · season unstated · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10260427?s=gh-internships-2027) <!--a:f227024e31604e35-->
   - [ ] 📌 keep on the board <!--s:f227024e31604e35-->
 
 - [ ] **Westinghouse Electric Company** — Summer Intern - Piping Mechanical Engineering · posted Dec 10 (5d ago) · Cranberry Township, PA, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6afdd8980cde47528ec0f06a?utm_campaign=1048&utm_source=git) <!--a:ba251d8c5421edbd-->
