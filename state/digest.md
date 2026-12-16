@@ -1,17 +1,12 @@
-# Brief 2026-12-16 11:34 UTC
+# Brief 2026-12-16 20:57 UTC
 
-13 new since the last brief.
+8 new since the last brief.
 
-- `A` **NVIDIA** — Materials Testing and Validation Intern, Liquid Cooling Lab - Summer 2027 · US, CA, Santa Clara · score 9 · [apply](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031621?s=gh-internships-2027)
-- `A` **NVIDIA** — Industrial Automation and Simulation Intern, Omniverse Product Management - Summer 2027 · US, CA, Santa Clara · score 7 · [apply](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2030977?s=gh-internships-2027)
-- `A` **NVIDIA** — Flow Network Modeling and CFD Digital Twins Intern- Summer 2027 - Heat Rejection · CA Santa Clara · score 7 · [apply](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031622?s=gh-internships-2027)
-- `A` **Tesla** — Internship, Process Engineer, Lithography, Terafab (Summer 2027) · Austin, TX, United States · score 7 · [apply](https://jobright.ai/jobs/info/6b22100c93b485be5433d24f?utm_campaign=1048&utm_source=git)
-- `A` **Tesla** — Internship, Process Engineer, Wet Etch, Terafab (Summer 2027) · Austin, TX, United States · score 7 · [apply](https://jobright.ai/jobs/info/6b2210e419685f257d0ac85f?utm_campaign=1048&utm_source=git)
-- `A` **Tesla** — Internship, Process Engineer, Mask, Terafab (Summer 2027) · Austin, TX, United States · score 7 · [apply](https://jobright.ai/jobs/info/6b221004133f06fbbf4db37b?utm_campaign=1048&utm_source=git)
-- `A` **Tesla** — Internship, Process Engineer, Metal Deposition, Terafab (Summer 2027) · Austin, TX, United States · score 7 · [apply](https://jobright.ai/jobs/info/6b221c28133f06fbbf4db83a?utm_campaign=1048&utm_source=git)
-- `A` **Lucid Motors** — IT Applications Engineering Intern · Newark, CA · score 6 · [apply](https://go.vansh.nyc/22a?s=y)
-- `C` **AMETEK** — Franklin Mechanical Engineering Intern MA 02038 · Franklin, US · score 4 · [apply](https://zapply.jobs/l/d/successfactors-ametek-1458446800?s=gh-internships-2027)
-- `C` **CoBot** — Mechanical Engineering Intern – Rising Freshmen, Sophomores & Juniors · Santa Clara · score 4 · [apply](https://zapply.jobs/l/d/ashby-cobot-f4dc3335-555e-4b6e-9b47-5340cd8bafe1?s=gh-internships-2027)
-- `C` **CoBot** — Mechanical Engineer Intern, Design & Validation · Santa Clara · score 4 · [apply](https://zapply.jobs/l/d/ashby-cobot-55e5c261-148e-4447-b1e9-b0cdb4f3df9a?s=gh-internships-2027)
-- `C` **CoBot** — Mechanical Engineer Intern — Rising Senior · Santa Clara · score 4 · [apply](https://zapply.jobs/l/d/ashby-cobot-bf3aded4-d792-4ad1-b3c8-af21f642a494?s=gh-internships-2027)
-- `C` **Eastman Kodak Company** — Mechanical Engineering Co-Op · Dayton, OH, United States · score 4 · [apply](https://jobright.ai/jobs/info/6afcbea7d1637502949263df?utm_campaign=1048&utm_source=git)
+- `A` **GE Aerospace** — GE Aerospace Research - Mechanical Components and Systems Internship, 2027 · Niskayuna · score 9 · [apply](https://zapply.jobs/l/d/workday-geaerospace-ge-externalsite-R5044741?s=gh-internships-2027)
+- `A` **General Motors** — 2027 Summer Intern - Research and Development - Defense Lab Modeling and Simulation · Warren, Michigan, United States... · score 7 · [apply](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202621729?s=gh-internships-2027)
+- `A` **Lockheed Martin** — Reliability Engineer Intern - N5 · Orlando, FL · score 7 · [apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477028575?s=gh-internships-2027)
+- `A` **Tesla** — Internship, Process Engineer, Dry Etch, Terafab (Summer 2027) · Austin, TX, United States · score 7 · [apply](https://jobright.ai/jobs/info/6b22cf20714c4b0694cee8ac?utm_campaign=1048&utm_source=git)
+- `C` **WhiteOptics LLC** — Mechanical Design Engineering Intern · Decatur, GA, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b12f3167a4d7d5d6e91acc8?utm_campaign=1048&utm_source=git)
+- `C` **CoBot** — Mechanical Engineer Intern – Rising Freshmen, Sophomores & Juniors · Santa Clara · score 4 · [apply](https://zapply.jobs/l/d/ashby-cobot-f4dc3335-555e-4b6e-9b47-5340cd8bafe1?s=gh-internships-2027)
+- `C` **McKim & Creed, Inc.** — Engineering Student Intern - Mechanical · Raleigh, NC, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b22a935a6f00505d4e60df0?utm_campaign=1048&utm_source=git)
+- `C` **Nokia** — Nokia Bell Labs Thermal Research Intern · United States · score 4 · [apply](https://zapply.jobs/l/d/oracle-nokia-42821?s=gh-internships-2027)
