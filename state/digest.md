@@ -1,12 +1,14 @@
-# Brief 2026-12-18 10:16 UTC
+# Brief 2026-12-18 21:18 UTC
 
-8 new since the last brief.
+10 new since the last brief.
 
-- `A` **Tesla** — Internship, Robotics CAE Mechanical Design Engineer, Optimus (Summer 2027) · Palo Alto, CA, United States · score 12 · [apply](https://jobright.ai/jobs/info/6b2486bd79cb96bfd8bf3c57?utm_campaign=1048&utm_source=git)
-- `A` **Tesla** — Internship, Mechanical Engineer, Global Body Repair Business & Technical Operations (Summer 2027) · Austin, TX, United States · score 9 · [apply](https://jobright.ai/jobs/info/6b2486dae1324869aea00876?utm_campaign=1048&utm_source=git)
-- `A` **NVIDIA** — Flow Network Modeling and CFD Digital Twins Intern- Summer 2027 · CA Santa Clara · score 7 · [apply](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Flow-Network-Modeling-and-CFD-Digital-Twins-Intern--Summer-2027---Heat-Rejection_JR2031622?utm_source=zapply)
-- `A` **Northrop Grumman** — 2027 H/W Electronics Engineering Intern – Buffalo NY · Buffalo, NY, United States · score 6 · [apply](https://jobright.ai/jobs/info/6b2493a3155d4348d2e2fbd1?utm_campaign=1048&utm_source=git)
-- `A` **Northrop Grumman** — 2027 Systems Engineering Intern – Buffalo NY · Buffalo, NY, United States · score 6 · [apply](https://jobright.ai/jobs/info/6b2493cbe1324869aea00b16?utm_campaign=1048&utm_source=git)
-- `A` **Northrop Grumman** — 2027 S/W Embedded Engineering Intern – Buffalo NY · United States-New York-Buffalo · score 6 · [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Buffalo-NY_R10264765?utm_source=zapply)
-- `B` **Sandia National Laboratories** — Intern, R&D Graduate Year Round - Hydrodynamic Energy Systems, Remote · United States · score 5 · [apply](https://jobright.ai/jobs/info/6b2457e8e1324869ae9ff332?utm_campaign=1048&utm_source=git)
-- `C` **Toyota Material Handling** — Mechanical Engineering Co-op · Greene, NY, United States · score 4 · [apply](https://jobright.ai/jobs/info/6aed1b81465e3d23713848c6?utm_campaign=1048&utm_source=git)
+- `S` **Astranis Space Technologies** — Harness Design Engineer Intern (Summer 2027) · San Francisco, CA, United States · score 11 · [apply](https://jobright.ai/jobs/info/6ab597659d4843569fe4b293?utm_campaign=1048&utm_source=git)
+- `S` **Shield AI** — Summer 2027 - Flight Test Engineering Intern - 001 · Dallas, TX, US · score 8 · [apply](https://jobs.ashbyhq.com/shield/7fba650d-8b90-4a60-a4f1-13e09126d12f?utm_source=zapply)
+- `A` **Lucid Motors** — AME Intern - Powertrain · Phoenix, AZ · score 7 · [apply](https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007)
+- `B` **Moog** — Design Engineer Intern - Embedded Systems · Blacksburg, VA · score 5 · [apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086?utm_source=Simplify&ref=Simplify)
+- `C` **Daimler Truck** — Powertrain Mechatronics Engineering Internship · Detroit, MI US · score 9 · [apply](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Detroit-MI-US/Powertrain-Mechatronics-Engineering-Internship_DT-21164?utm_source=zapply)
+- `C` **Verkada** — Product Design Mechanical Engineer (Summer Co-op) · San Mateo, CA, United States · score 9 · [apply](https://jobright.ai/jobs/info/6b256ecd6b78cb6383705177?utm_campaign=1048&utm_source=git)
+- `C` **Corning Incorporated** — Mechanical Testing Intern - Materials and Mechanics - Summer 2027 · Corning, NY, United States · score 6 · [apply](https://jobright.ai/jobs/info/6b257e9c6b78cb6383705af0?utm_campaign=1048&utm_source=git)
+- `C` **Mitsubishi Electric Power Products, Inc.** — MEPPI Summer 2027 Internship Program - Electrical & Mechanical Engineering · Warrendale, PA, United States · score 6 · [apply](https://jobright.ai/jobs/info/6b257826b389ac6326ac10df?utm_campaign=1048&utm_source=git)
+- `C` **Synopsys** — S&A Mechanical Intern · Canonsburg, PA · score 6 · [apply](https://synopsys.avature.net/careers/JobDetail/20122?utm_source=Simplify&ref=Simplify)
+- `C` **Design Ready Controls** — Mechanical Engineer Intern · Brooklyn Park, MN, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b2548cb14df4cb6e63c316c?utm_campaign=1048&utm_source=git)
