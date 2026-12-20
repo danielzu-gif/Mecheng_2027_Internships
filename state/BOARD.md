@@ -1,7 +1,7 @@
 # Summer 2027 board
-_rebuilt 2026-12-20 17:07 UTC · tick the top box when you apply · tick 📌 to keep something past the 10-day expiry_
+_rebuilt 2026-12-20 20:36 UTC · tick the top box when you apply · tick 📌 to keep something past the 10-day expiry_
 
-**46 open · 4 apply-now · 0 saved · 3 applied all-time**
+**45 open · 4 apply-now · 0 saved · 3 applied all-time**
 
 Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif/Mecheng_2027_Internships/blob/main/state/APPLIED.md)
 
@@ -16,10 +16,10 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **Astranis Space Technologies** — Harness Design Engineer Intern (Summer 2027) · posted Dec 18 (2d ago) · San Francisco, CA, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6ab597659d4843569fe4b293?utm_campaign=1048&utm_source=git) <!--a:b52c242f78336cd1-->
   - [ ] 📌 keep on the board <!--s:b52c242f78336cd1-->
 
-- [ ] **Shield AI** — Summer 2027 - Flight Test Engineering Intern - 001 · posted Dec 18 (47h ago) · Dallas, TX, US · S27 confirmed · [apply](https://jobs.ashbyhq.com/shield/7fba650d-8b90-4a60-a4f1-13e09126d12f?utm_source=zapply) <!--a:6c6d6476b02039d9-->
+- [ ] **Shield AI** — Summer 2027 - Flight Test Engineering Intern - 001 · posted Dec 18 (2d ago) · Dallas, TX, US · S27 confirmed · [apply](https://jobs.ashbyhq.com/shield/7fba650d-8b90-4a60-a4f1-13e09126d12f?utm_source=zapply) <!--a:6c6d6476b02039d9-->
   - [ ] 📌 keep on the board <!--s:6c6d6476b02039d9-->
 
-## 🔷 Strong (31)
+## 🔷 Strong (30)
 
 - [ ] **Tesla** — Internship, Robotics CAE Mechanical Design Engineer, Optimus (Summer 2027) · posted Dec 17 (3d ago) · Palo Alto, CA, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b2486bd79cb96bfd8bf3c57?utm_campaign=1048&utm_source=git) <!--a:806b19f15548ce7f-->
   - [ ] 📌 keep on the board <!--s:806b19f15548ce7f-->
@@ -45,10 +45,10 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
   - [ ] 📌 keep on the board <!--s:f3549c97aa17fb7a-->
 - [ ] **Tesla** — Product Engineer Intern - Applications Engineering · posted Dec 12 (8d ago) · Fremont, CA · S27 confirmed · [apply](https://www.tesla.com/careers/search/job/292724?utm_source=Simplify&ref=Simplify) <!--a:750333af850520b7-->
   - [ ] 📌 keep on the board <!--s:750333af850520b7-->
-- [ ] **Tesla** — Computer Vision Engineer Intern - Cell Qualification · posted Dec 19 (40h ago) · Palo Alto, CA · S27 confirmed · [apply](https://www.tesla.com/careers/search/job/293236?utm_source=Simplify&ref=Simplify) <!--a:7deb9151ce7da06c-->
+- [ ] **Tesla** — Computer Vision Engineer Intern - Cell Qualification · posted Dec 19 (43h ago) · Palo Alto, CA · S27 confirmed · [apply](https://www.tesla.com/careers/search/job/293236?utm_source=Simplify&ref=Simplify) <!--a:7deb9151ce7da06c-->
   - [ ] 📌 keep on the board <!--s:7deb9151ce7da06c-->
 
-- [ ] **Northrop Grumman** — 2027 Mechanical or Facilities Engineering Intern- Commerce CA · posted Dec 15 (4d ago) · United States-California-Commerce · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10264189?s=gh-internships-2027) <!--a:bb2e6d4c5e40e23b-->
+- [ ] **Northrop Grumman** — 2027 Mechanical or Facilities Engineering Intern- Commerce CA · posted Dec 15 (5d ago) · United States-California-Commerce · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10264189?s=gh-internships-2027) <!--a:bb2e6d4c5e40e23b-->
   - [ ] 📌 keep on the board <!--s:bb2e6d4c5e40e23b-->
 - [ ] **Northrop Grumman** — 2027 S/W Embedded Engineering Intern – Buffalo NY · posted Dec 18 (2d ago) · United States-New York-Buffalo · S27 confirmed · [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Buffalo-NY_R10264765?utm_source=zapply) <!--a:3c517655b489db3e-->
   - [ ] 📌 keep on the board <!--s:3c517655b489db3e-->
@@ -87,8 +87,6 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 
 - [ ] **RTX** — Plant Engineering Intern (Summer 2027) · posted Dec 15 (5d ago) · CT-WINDSOR LOCKS-B1 · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01893041?s=gh-internships-2027) <!--a:88887f488235df3e-->
   - [ ] 📌 keep on the board <!--s:88887f488235df3e-->
-- [ ] **RTX** — Factory Enablement Engineering Intern (Summer 2027) · posted Dec 10 (9d ago) · IA-CEDAR RAPIDS · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01893911?s=gh-internships-2027) <!--a:a7e085c4f62193da-->
-  - [ ] 📌 keep on the board <!--s:a7e085c4f62193da-->
 
 - [ ] **Shield** — Summer 2027 - Flight Test Engineering Intern - 001 · posted Dec 18 (2d ago) · Dallas, TX, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b2569326b78cb6383704e44?utm_campaign=1048&utm_source=git) <!--a:2f084bfdea3db587-->
   - [ ] 📌 keep on the board <!--s:2f084bfdea3db587-->
@@ -108,7 +106,7 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **Intuitive Machines** — Intern, Electrical Hardware Engineering - Power & Analog · posted Dec 16 (4d ago) · San Jose, CA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b22e13f714c4b0694ceff6d?utm_campaign=1048&utm_source=git) <!--a:d93244b3b50ee462-->
   - [ ] 📌 keep on the board <!--s:d93244b3b50ee462-->
 
-- [ ] **Moog** — Design Engineer Intern - Embedded Systems · posted Dec 18 (43h ago) · Blacksburg, VA · S27 confirmed · [apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086?utm_source=Simplify&ref=Simplify) <!--a:47eefc9764bf8533-->
+- [ ] **Moog** — Design Engineer Intern - Embedded Systems · posted Dec 18 (47h ago) · Blacksburg, VA · S27 confirmed · [apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086?utm_source=Simplify&ref=Simplify) <!--a:47eefc9764bf8533-->
   - [ ] 📌 keep on the board <!--s:47eefc9764bf8533-->
 - [ ] **Moog** — Intern, Development & Additive Manufacturing - FastWorks · posted Dec 17 (3d ago) · Buffalo, NY · S27 confirmed · [apply](https://zapply.jobs/l/d/workday-moog-moog-external-career-site-R-26-22166?s=gh-internships-2027) <!--a:6001ae81f8e4c0e2-->
   - [ ] 📌 keep on the board <!--s:6001ae81f8e4c0e2-->
@@ -123,5 +121,5 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **Tesla** — Internship, Process Engineer, Metal Deposition, Terafab (Summer 2027) · posted Dec 15 (5d ago) · Austin, TX, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b221c28133f06fbbf4db83a?utm_campaign=1048&utm_source=git) <!--a:5d4b85d74dba72bc-->
   - [ ] 📌 keep on the board <!--s:5d4b85d74dba72bc-->
 
-### · Wide net (80)
+### · Wide net (78)
 Unlisted companies that still match. Parked on [wide net](https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/3) so they cannot bury the bands above. Ticking 📌 there moves one here.
