@@ -1,7 +1,9 @@
-# Brief 2026-12-21 20:58 UTC
+# Brief 2026-12-22 06:20 UTC
 
-3 new since the last brief.
+5 new since the last brief.
 
-- `A` **General Motors** — Summer Intern - Research and Development, Display Optical Simulation · Warren, MI · score 7 · [apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Developement---Display-Optical-Simulation_JR-202621740?utm_source=Simplify&ref=Simplify)
-- `A` **Lockheed Martin** — College Student Technical Intern · Manassas, VA · score 6 · [apply](https://go.vansh.nyc/26C?s=y)
-- `C` **Legrand** — Mechanical Engineer Intern · Concord, NC, United States · score 4 · [apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2322?utm_source=zapply)
+- `B` **General Atomics Aeronautical Systems** — Intern - Materials and Process Engineer · Poway, CA, United States · score 5 · [apply](https://jobright.ai/jobs/info/6b29ce868c05d77f41274a96?utm_campaign=1048&utm_source=git)
+- `C` **Amphenol Communications Solutions** — Mechanical Engineering Intern (Summer 2027) · Harrisburg, PA, United States · score 6 · [apply](https://jobright.ai/jobs/info/6b29b820b389ac6326acfe6e?utm_campaign=1048&utm_source=git)
+- `C` **Miller Industries, LLC** — Internship - Mechanical Engineering - 2027 · Fenton, MI, United States · score 6 · [apply](https://jobright.ai/jobs/info/6b29914d095adb9185292a22?utm_campaign=1048&utm_source=git)
+- `C` **ASML** — Internship - Production Engineer (Optical/Mechanical) · Wilton, CT, USA · score 4 · [apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship----Production-Engineer--Optical-Mechanical-_J-00359993?utm_source=zapply)
+- `C` **Twenty-Six Defense** — Intern - Mechanical Engineering · Roanoke, VA, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b299e4c6b78cb63837132d9?utm_campaign=1048&utm_source=git)
