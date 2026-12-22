@@ -1,9 +1,12 @@
-# Brief 2026-12-22 06:20 UTC
+# Brief 2026-12-22 17:52 UTC
 
-5 new since the last brief.
+8 new since the last brief.
 
-- `B` **General Atomics Aeronautical Systems** — Intern - Materials and Process Engineer · Poway, CA, United States · score 5 · [apply](https://jobright.ai/jobs/info/6b29ce868c05d77f41274a96?utm_campaign=1048&utm_source=git)
-- `C` **Amphenol Communications Solutions** — Mechanical Engineering Intern (Summer 2027) · Harrisburg, PA, United States · score 6 · [apply](https://jobright.ai/jobs/info/6b29b820b389ac6326acfe6e?utm_campaign=1048&utm_source=git)
-- `C` **Miller Industries, LLC** — Internship - Mechanical Engineering - 2027 · Fenton, MI, United States · score 6 · [apply](https://jobright.ai/jobs/info/6b29914d095adb9185292a22?utm_campaign=1048&utm_source=git)
-- `C` **ASML** — Internship - Production Engineer (Optical/Mechanical) · Wilton, CT, USA · score 4 · [apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship----Production-Engineer--Optical-Mechanical-_J-00359993?utm_source=zapply)
-- `C` **Twenty-Six Defense** — Intern - Mechanical Engineering · Roanoke, VA, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b299e4c6b78cb63837132d9?utm_campaign=1048&utm_source=git)
+- `A` **Northrop Grumman** — 2027 Quality Engineering Intern - Rolling Meadows IL · United States-Illinois-Rolling... · score 6 · [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Quality-Engineering-Intern---Rolling-Meadows-IL_R10264939?utm_source=zapply)
+- `B` **General Atomics Aeronautical Systems** — Intern - Aircraft Design Engineer · Adelanto, CA, United States · score 5 · [apply](https://jobright.ai/jobs/info/6b2a0bb48adab3bec5619c2e?utm_campaign=1048&utm_source=git)
+- `B` **Intuitive Machines** — Intern, Structures Manufacturing Engineering · Mountain View, CA, United States · score 5 · [apply](https://jobright.ai/jobs/info/6b2a091e095adb91852957e7?utm_campaign=1048&utm_source=git)
+- `B` **Eaton** — Electronics Hardware Engineer Intern · Moon Township, Pennsylvania,... · score 5 · [apply](https://eaton.eightfold.ai/careers/job/687240985494?utm_source=zapply)
+- `B` **GE Vernova** — GE Vernova Lean Manufacturing Engineering Intern - Summer 2027 · Chamblee · score 5 · [apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Chamblee/GE-Vernova-Lean-Manufacturing-Engineering-Intern---Summer-2027_R5062180-2?utm_source=zapply)
+- `C` **Dyno Nobel** — Engineering Intern - Electrical or Mechanical (Summer 2027) · Cheyenne, WY, United States · score 6 · [apply](https://jobright.ai/jobs/info/6b20715622255db1d5b2ba30?utm_campaign=1048&utm_source=git)
+- `C` **Arvento A** — Mechanical Automation Intern · Boston, MA, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b2a8d27fa9450e2fd07a127?utm_campaign=1048&utm_source=git)
+- `C` **Starkey México** — Mechanical Engineer Intern · Eden Prairie, MN, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b0dd39c39539c788e6dc52e?utm_campaign=1048&utm_source=git)
