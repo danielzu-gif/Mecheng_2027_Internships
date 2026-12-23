@@ -1,11 +1,8 @@
-# Brief 2026-12-23 11:07 UTC
+# Brief 2026-12-23 23:41 UTC
 
-7 new since the last brief.
+4 new since the last brief.
 
-- `S` **Firefly Aerospace** — Internship - Manufacturing (Tooling Design) - Summer 2027 · Briggs, TX · score 9 · [apply](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Manufacturing--Tooling-Design----Summer-2027_JR100497?utm_source=zapply)
-- `A` **Tesla** — Internship, Electric Motor Mechanical Modeling Engineer, Motor Design (Summer 2027) · Palo Alto, CA, United States · score 9 · [apply](https://jobright.ai/jobs/info/6b2b2710fa9450e2fd07e7e1?utm_campaign=1048&utm_source=git)
-- `A` **Tesla** — Robotics Electronic Design Engineer Intern · Palo Alto, CA · score 9 · [apply](https://www.tesla.com/careers/search/job/291226?utm_source=Simplify&ref=Simplify)
-- `A` **Lockheed Martin** — Mechanical Engineer - Intern · Cape Canaveral, FL · score 7 · [apply](https://lockheedmartin.eightfold.ai/careers/job/996478264480?utm_source=zapply)
-- `A` **Northrop Grumman** — 2027 Systems Engineering Intern – Charlottesville VA · Charlottesville, VA, United States · score 6 · [apply](https://jobright.ai/jobs/info/6b2b4b04f7e7f735c23b325f?utm_campaign=1048&utm_source=git)
-- `C` **Charter Steel** — Mechanical Engineer Intern (Summer 2027) · Milwaukee, WI, United States · score 6 · [apply](https://jobright.ai/jobs/info/6b2af6b40f76006e96e0e238?utm_campaign=1048&utm_source=git)
-- `C` **AAM - American Axle & Manufacturing** — Mechanical Engineering College Co-Op · Auburn Hills, MI, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b2b14a4fa9450e2fd07e2e4?utm_campaign=1048&utm_source=git)
+- `B` **Rocketdyne** — Manufacturing Engineering Intern (Summer 2027) · Redmond, WA, United States · score 5 · [apply](https://jobright.ai/jobs/info/6b2be9ad3e6a59afa76c9eb6?utm_campaign=1048&utm_source=git)
+- `C` **Applied Technical Services, LLC** — Mechanical Engineering Intern (Phoenix) - Summer 2027 (58860) · Tempe, AZ, United States · score 6 · [apply](https://jobright.ai/jobs/info/6b2c177e7906d2159fe48ae7?utm_campaign=1048&utm_source=git)
+- `C` **10x Genomics** — Intern, Mechanical Engineering, Consumables NPI and Sustaining Engineering · Pleasanton, CA, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b24f0cd8adab3bec5606bca?utm_campaign=1048&utm_source=git)
+- `C` **10x Genomics** — Mechanical Engineering Intern · Pleasanton, CA, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b1a998062673928271b9569?utm_campaign=1048&utm_source=git)
