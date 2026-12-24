@@ -1,13 +1,9 @@
-# Brief 2026-12-24 11:08 UTC
+# Brief 2026-12-24 23:15 UTC
 
-9 new since the last brief.
+5 new since the last brief.
 
-- `A` **Tesla** — Internship, Mechanical Design Engineer, Structures, Drive Systems (Summer 2027) · Palo Alto, CA, United States · score 12 · [apply](https://www.tesla.com/careers/search/job/292510?utm_source=zapply)
-- `B` **Cummins** — Thermal and Fluid Sciences Engineering - Internship Positions · Columbus, IN, United States · score 5 · [apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444398?utm_source=zapply)
-- `C` **Fluor** — Mechanical Engineering - Summer Internship - Aiken (SRPPF) · Aiken, US-SC, United States · score 6 · [apply](https://careers.fluor.com/careers/job/1099557788241?utm_source=zapply)
-- `C` **Fluor Corporation** — Mechanical Engineering - Summer Internship - Aiken (SRPPF) · Aiken, SC, United States · score 6 · [apply](https://jobright.ai/jobs/info/6b2ca4ebb9c5ea21ace0e593?utm_campaign=1048&utm_source=git)
-- `C` **Fluor Corporation** — Mechanical Engineering - Summer Internship (Centrus) · Greenville, SC, United States · score 6 · [apply](https://jobright.ai/jobs/info/6b2ca4e47906d2159fe4bf57?utm_campaign=1048&utm_source=git)
-- `C` **Inversion** — Mechanical Engineer - Summer Internship 2027 · Playa Vista, California, United States · score 6 · [apply](https://jobright.ai/jobs/info/6acfcbe6c9f40bec907fe3d2?utm_campaign=1048&utm_source=git)
-- `C` **Hydromenta Systems** — Mechanical Engineer Intern · El Segundo, CA, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b2cd3cd0e4c205d220a5101?utm_campaign=1048&utm_source=git)
-- `C` **Solakair** — Mechanical Engineer Internship - Aircraft Drone Tech - Fremont,CA (Unpaid, Onsite, Part Time) · Fremont, CA, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b2cdb5d01d02c0be7f10f60?utm_campaign=1048&utm_source=git)
-- `C` **Parker Hannifin** — Hardware Engineering Intern · United States · score 3 · [apply](https://jobright.ai/jobs/info/6b2bf7827906d2159fe47938?utm_campaign=1048&utm_source=git)
+- `S` **Varda Space Industries** — Aerodynamics & Analysis Engineering Internship - Summer 2027 · El Segundo, CA, United States · score 8 · [apply](https://jobright.ai/jobs/info/6abe8f5c0e027c0f3b3998b6?utm_campaign=1048&utm_source=git)
+- `B` **Honeywell Technologies** — HSE Engineering Intern (Bachelor's) · Muncie, IN, United States · score 6 · [apply](https://jobright.ai/jobs/info/6b10dea7277b2b5c22f4a09c?utm_campaign=1048&utm_source=git)
+- `C` **BAE Systems** — Thermal Engineering Intern, Summer 2027 · Boulder, CO, United States · score 6 · [apply](https://jobright.ai/jobs/info/6b086798aa59d5ea1da51738?utm_campaign=1048&utm_source=git)
+- `C` **StructaLink Group** — Mechanical Engineerings Intern · Andover, MA, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b2d3d3b7dc005e5d7574bec?utm_campaign=1048&utm_source=git)
+- `C` **Honeywell Technologies** — HSE Engineering Intern Bachelor's (Northford CT) · Northford, CT, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b2d948dbaa602310700d1ce?utm_campaign=1048&utm_source=git)
