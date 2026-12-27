@@ -1,5 +1,5 @@
 # Summer 2027 board
-_rebuilt 2026-12-27 17:15 UTC · tick the top box when you apply · tick 📌 to keep something past the 10-day expiry_
+_rebuilt 2026-12-27 17:56 UTC · tick the top box when you apply · tick 📌 to keep something past the 10-day expiry_
 
 **45 open · 3 apply-now · 0 saved · 3 applied all-time**
 
@@ -13,7 +13,7 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **Firefly Aerospace** — Internship - Manufacturing (Tooling Design) - Summer 2027 · posted Dec 09 (18d ago) · Briggs, TX · S27 confirmed · [apply](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Manufacturing--Tooling-Design----Summer-2027_JR100497?utm_source=zapply) <!--a:725d9d26d8863bbb-->
   - [ ] 📌 keep on the board <!--s:725d9d26d8863bbb-->
 
-- [ ] **Shield AI** — Summer 2027 - Flight Test Engineering Intern - 001 · posted Dec 18 (8d ago) · Dallas, TX, US · S27 confirmed · [apply](https://jobs.ashbyhq.com/shield/7fba650d-8b90-4a60-a4f1-13e09126d12f?utm_source=zapply) <!--a:6c6d6476b02039d9-->
+- [ ] **Shield AI** — Summer 2027 - Flight Test Engineering Intern - 001 · posted Dec 18 (9d ago) · Dallas, TX, US · S27 confirmed · [apply](https://jobs.ashbyhq.com/shield/7fba650d-8b90-4a60-a4f1-13e09126d12f?utm_source=zapply) <!--a:6c6d6476b02039d9-->
   - [ ] 📌 keep on the board <!--s:6c6d6476b02039d9-->
 
 ## 🔷 Strong (32)
@@ -71,7 +71,7 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **NVIDIA** — Flow Network Modeling and CFD Digital Twins Intern- Summer 2027 · posted Dec 18 (9d ago) · CA Santa Clara · S27 confirmed · [apply](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Flow-Network-Modeling-and-CFD-Digital-Twins-Intern--Summer-2027---Heat-Rejection_JR2031622?utm_source=zapply) <!--a:339aaedb5a3965c0-->
   - [ ] 📌 keep on the board <!--s:339aaedb5a3965c0-->
 
-- [ ] **CLEAR** — Engineering Intern · posted Dec 27 (12h ago) · New York, NY, United States · S27 confirmed · [apply](https://job-boards.greenhouse.io/clear/jobs/8501848?utm_source=zapply) <!--a:d54d7dae4d0be0e6-->
+- [ ] **CLEAR** — Engineering Intern · posted Dec 27 (13h ago) · New York, NY, United States · S27 confirmed · [apply](https://job-boards.greenhouse.io/clear/jobs/8501848?utm_source=zapply) <!--a:d54d7dae4d0be0e6-->
   - [ ] 📌 keep on the board <!--s:d54d7dae4d0be0e6-->
 
 - [ ] **Northrop Grumman** — 2027 S/W Embedded Engineering Intern – Buffalo NY · posted Dec 18 (9d ago) · United States-New York-Buffalo · S27 confirmed · [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Buffalo-NY_R10264765?utm_source=zapply) <!--a:3c517655b489db3e-->
