@@ -1,7 +1,7 @@
-# Brief 2026-12-28 22:16 UTC
+# Brief 2026-12-29 06:47 UTC
 
 3 new since the last brief.
 
-- `C` **Acorn Product Development** — Mechanical Engineer Co-Op - Waltham, MA (Jan-June) · Waltham, MA, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b1c2816c556152b40920cac?utm_campaign=1048&utm_source=git)
-- `C` **Intuitive** — Reinforcement Learning Engineer Intern · Sunnyvale, CA · score 4 · [apply](https://jobs.smartrecruiters.com/Intuitive/744000169163197?utm_source=zapply)
-- `C` **SmartMove Solutions** — Mechanical Engineer Intern · El Segundo, CA, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b32bfd34eb7c84abddb24b3?utm_campaign=1048&utm_source=git)
+- `A` **Tesla** — Internship, Mechanical Design Engineer, Terafab (Summer 2027) · Hawthorne, CA, United States · score 12 · [apply](https://www.tesla.com/careers/search/job/293946?utm_source=zapply)
+- `A` **Tesla** — Internship, Controls Engineer, Terafab (Summer 2027) · Hawthorne, CA, United States · score 7 · [apply](https://www.tesla.com/careers/search/job/293945?utm_source=zapply)
+- `A` **General Atomics** — Undergraduate Intern - Technical · Tyngsborough, MA · score 6 · [apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238048&utm_source=Simplify&ref=Simplify)
