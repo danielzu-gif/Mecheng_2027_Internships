@@ -1,12 +1,11 @@
-# Brief 2026-12-29 19:49 UTC
+# Brief 2026-12-30 05:51 UTC
 
-8 new since the last brief.
+7 new since the last brief.
 
-- `B` **STR** — 5G SA O-RAN Test Bed Co-Op (Engineering Co-Op) · Woburn, MA, United States · score 6 · [apply](https://jobright.ai/jobs/info/6ae8e8d2777c336eb6d677e7?utm_campaign=1048&utm_source=git)
-- `C` **Legence** — Mechanical Engineering Intern - Summer 2027 · San Diego, CA, United States · score 6 · [apply](https://jobright.ai/jobs/info/6b33db878a2fac6e2201b705?utm_campaign=1048&utm_source=git)
-- `C` **Sargent & Lundy** — Mechanical Engineering Intern - Energy & Industrial (Summer 2027) · Englewood, CO, United States · score 6 · [apply](https://jobright.ai/jobs/info/6b33e2038a2fac6e2201b9c4?utm_campaign=1048&utm_source=git)
-- `C` **Constellium** — Intern / Mechanical Engineering · Ravenswood, WV, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b0a943cb80cc2b409d87914?utm_campaign=1048&utm_source=git)
-- `C` **Yazaki North America** — Intern, Mechanical Engineer, High Voltage Component · Canton, MI, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b0e184b0b5cbee9a01ecd9e?utm_campaign=1048&utm_source=git)
-- `C` **Yazaki North America** — Intern, Mechanical Engineer, Low Voltage Connectors · Canton, MI, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b0e18893b4fc075c775cb18?utm_campaign=1048&utm_source=git)
-- `C` **Yazaki North America** — Intern, Mechanical Engineer, Makerspace · Canton, MI, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b0e1850ec821a4c6c714b1f?utm_campaign=1048&utm_source=git)
-- `C` **Radiant Roadways, Inc.** — Mechatronics Engineering Intern · Arvada, CO, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b33e0a2cf95b79b8de63c48?utm_campaign=1048&utm_source=git)
+- `S` **Hermeus** — Avionics Manufacturing Engineering Intern - Summer 2027 · Atlanta, GA · score 11 · [apply](https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246)
+- `C` **Forj Medical** — Design Mechanical Engineering Intern - Summer 2027 · Saint Paul, MN, United States · score 6 · [apply](https://jobright.ai/jobs/info/6b34048d8a2fac6e2201c8b4?utm_campaign=1048&utm_source=git)
+- `C` **Barry-Wehmiller** — Mechanical Engineer (Intern)) · Flagstaff, AZ · score 4 · [apply](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Flagstaff-AZ/Mechanical-Engineer--Intern--_R023920?utm_source=zapply)
+- `C` **Futurewei Technologies, Inc.** — Thermal Engineering Intern · San Jose, CA, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b34001229124bfbce9bc3de?utm_campaign=1048&utm_source=git)
+- `C` **Quantum Space** — Propulsion Engineering Intern · Rockville, MD, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b341a7829124bfbce9bcc0f?utm_campaign=1048&utm_source=git)
+- `C` **We Energies** — Intern - Power Generation Mechanical Engineering · Port Washington, WI, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b3291f8241a73c892d4bbac?utm_campaign=1048&utm_source=git)
+- `C` **Salas O'Brien** — Mechanical Engineer Intern · Charlotte, NC, United States · score 4 · [apply](https://jobright.ai/jobs/info/6b34578529124bfbce9bddaa?utm_campaign=1048&utm_source=git)
