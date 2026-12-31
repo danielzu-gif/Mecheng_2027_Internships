@@ -1,9 +1,9 @@
 # Wide net
-_60 open · rebuilt 2026-12-31 00:32 UTC · tick 📌 to move one onto the main board_
+_61 open · rebuilt 2026-12-31 05:53 UTC · tick 📌 to move one onto the main board_
 
 Main board: https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/4
 
-- [ ] **Applied Technical Services, LLC** — Summer Internship -Mechanical Dimensional Intern (58891) · posted Dec 30 (24h ago) · Fort Wayne, IN, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b3588884aff1da020ca5b22?utm_campaign=1048&utm_source=git) <!--a:2f708c2b412c4a38-->
+- [ ] **Applied Technical Services, LLC** — Summer Internship -Mechanical Dimensional Intern (58891) · posted Dec 30 (29h ago) · Fort Wayne, IN, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b3588884aff1da020ca5b22?utm_campaign=1048&utm_source=git) <!--a:2f708c2b412c4a38-->
   - [ ] 📌 keep on the board <!--s:2f708c2b412c4a38-->
 - [ ] **Applied Technical Services, LLC** — Mechanical Engineering Intern (Phoenix) - Summer 2027 (58860) · posted Dec 23 (8d ago) · Tempe, AZ, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b2c177e7906d2159fe48ae7?utm_campaign=1048&utm_source=git) <!--a:72da0fdea3225907-->
   - [ ] 📌 keep on the board <!--s:72da0fdea3225907-->
@@ -16,7 +16,7 @@ Main board: https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/4
 - [ ] **Dodge Industrial** — Mechanical Engineering Internship Opportunities Summer 2027 · posted Dec 22 (9d ago) · Torrington, CT, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b2ae2172c400b47be4a3dab?utm_campaign=1048&utm_source=git) <!--a:e154e17cd3fba0d2-->
   - [ ] 📌 keep on the board <!--s:e154e17cd3fba0d2-->
 
-- [ ] **Fluor** — Mechanical Engineering - Summer Internship - Aiken (SRPPF) · posted Dec 17 (13d ago) · Aiken, US-SC, United States · S27 confirmed · [apply](https://careers.fluor.com/careers/job/1099557788241?utm_source=zapply) <!--a:e618327b74f055ee-->
+- [ ] **Fluor** — Mechanical Engineering - Summer Internship - Aiken (SRPPF) · posted Dec 17 (14d ago) · Aiken, US-SC, United States · S27 confirmed · [apply](https://careers.fluor.com/careers/job/1099557788241?utm_source=zapply) <!--a:e618327b74f055ee-->
   - [ ] 📌 keep on the board <!--s:e618327b74f055ee-->
 
 - [ ] **Miller Industries, LLC** — Internship - Mechanical Engineering - 2027 · posted Dec 21 (10d ago) · Fenton, MI, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b29914d095adb9185292a22?utm_campaign=1048&utm_source=git) <!--a:8b07edb842c17656-->
@@ -45,7 +45,7 @@ Main board: https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/4
 - [ ] **Arvento A** — Mechanical Automation Intern · posted Dec 22 (9d ago) · Boston, MA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b2a8d27fa9450e2fd07a127?utm_campaign=1048&utm_source=git) <!--a:61793918a991bb13-->
   - [ ] 📌 keep on the board <!--s:61793918a991bb13-->
 
-- [ ] **Barry-Wehmiller** — Mechanical Engineer (Intern)) · posted Dec 30 (24h ago) · Flagstaff, AZ · season unstated · [apply](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Flagstaff-AZ/Mechanical-Engineer--Intern--_R023920?utm_source=zapply) <!--a:7073009d3bcd01c8-->
+- [ ] **Barry-Wehmiller** — Mechanical Engineer (Intern)) · posted Dec 30 (29h ago) · Flagstaff, AZ · season unstated · [apply](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Flagstaff-AZ/Mechanical-Engineer--Intern--_R023920?utm_source=zapply) <!--a:7073009d3bcd01c8-->
   - [ ] 📌 keep on the board <!--s:7073009d3bcd01c8-->
 
 - [ ] **Blue Ventis** — Mechanical Automation Intern · posted Dec 26 (5d ago) · Boston, MA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b2fd29476ff64cd1eb49843?utm_campaign=1048&utm_source=git) <!--a:957c56d660695e44-->
@@ -83,6 +83,11 @@ Main board: https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/4
 - [ ] **Hydromenta Systems** — Mechanical Engineer Intern · posted Dec 24 (7d ago) · El Segundo, CA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b2cd3cd0e4c205d220a5101?utm_campaign=1048&utm_source=git) <!--a:f3ed6f0c0e505356-->
   - [ ] 📌 keep on the board <!--s:f3ed6f0c0e505356-->
 
+- [ ] **ImageSFX** — Mechanical Engineering Intern – CA · posted Dec 30 (29h ago) · Valencia, CA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b35b20cdc2f7ffbf87d66e8?utm_campaign=1048&utm_source=git) <!--a:a63fe8c339176339-->
+  - [ ] 📌 keep on the board <!--s:a63fe8c339176339-->
+- [ ] **ImageSFX** — Mechanical Engineering Intern · posted Dec 30 (29h ago) · Baltimore, MD, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b35b20d4aff1da020ca6268?utm_campaign=1048&utm_source=git) <!--a:91803c818f2e980d-->
+  - [ ] 📌 keep on the board <!--s:91803c818f2e980d-->
+
 - [ ] **Intuitive** — Reinforcement Learning Engineer Intern · posted Dec 28 (2d ago) · Sunnyvale, CA · season unstated · [apply](https://jobs.smartrecruiters.com/Intuitive/744000169163197?utm_source=zapply) <!--a:d3768c9f0076cd1d-->
   - [ ] 📌 keep on the board <!--s:d3768c9f0076cd1d-->
 
@@ -92,16 +97,13 @@ Main board: https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/4
 - [ ] **Legence** — Mechanical Engineering Intern - Summer 2027 · posted Dec 29 (2d ago) · San Diego, CA, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b33db878a2fac6e2201b705?utm_campaign=1048&utm_source=git) <!--a:bacd0f765dfec1fe-->
   - [ ] 📌 keep on the board <!--s:bacd0f765dfec1fe-->
 
-- [ ] **Legrand** — Mechanical Engineer Intern · posted Dec 21 (9d ago) · Concord, NC, United States · season unstated · [apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2322?utm_source=zapply) <!--a:963a0e86fdbcab7a-->
+- [ ] **Legrand** — Mechanical Engineer Intern · posted Dec 21 (10d ago) · Concord, NC, United States · season unstated · [apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2322?utm_source=zapply) <!--a:963a0e86fdbcab7a-->
   - [ ] 📌 keep on the board <!--s:963a0e86fdbcab7a-->
-
-- [ ] **MACOM** — Mechanical Product Engineering Intern · posted Dec 20 (11d ago) · Lowell, MA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b281a7f6b78cb638370d4e2?utm_campaign=1048&utm_source=git) <!--a:a429bf641155cdfc-->
-  - [ ] 📌 keep on the board <!--s:a429bf641155cdfc-->
 
 - [ ] **Marmon Foodservice Technologies** — Mechanical Engineering Intern · posted Dec 26 (5d ago) · Amherst, NH, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b1324638871bada0e27fef2?utm_campaign=1048&utm_source=git) <!--a:55fe35e8c46e12a0-->
   - [ ] 📌 keep on the board <!--s:55fe35e8c46e12a0-->
 
-- [ ] **Miltec UV** — Mechanical Engineering Internship · posted Dec 30 (24h ago) · Stevensville, MD, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b356df7d57a28677af88139?utm_campaign=1048&utm_source=git) <!--a:58eee9c8ae30d243-->
+- [ ] **Miltec UV** — Mechanical Engineering Internship · posted Dec 30 (29h ago) · Stevensville, MD, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b356df7d57a28677af88139?utm_campaign=1048&utm_source=git) <!--a:58eee9c8ae30d243-->
   - [ ] 📌 keep on the board <!--s:58eee9c8ae30d243-->
 
 - [ ] **Powell** — Mechanical Engineering Intern · posted Dec 27 (4d ago) · Houston, TX, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b31a8db2b2cc6cccfe77b56?utm_campaign=1048&utm_source=git) <!--a:a7d49002d7cfae29-->
@@ -110,14 +112,14 @@ Main board: https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/4
 - [ ] **PteroDynamics Inc.** — Mechanical Engineer Intern · posted Dec 22 (9d ago) · Colorado Springs, CO, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b2adc5690afa188b0bcedcb?utm_campaign=1048&utm_source=git) <!--a:c8b3f824d3e81257-->
   - [ ] 📌 keep on the board <!--s:c8b3f824d3e81257-->
 
-- [ ] **RE/SPEC Inc.** — Student Engineering Intern - Mechanical · posted Dec 30 (5h ago) · Juneau, AK · season unstated · [apply](https://jobs.smartrecruiters.com/RESPECInc/744000169430719?utm_source=zapply) <!--a:b1988ffade205695-->
-  - [ ] 📌 keep on the board <!--s:b1988ffade205695-->
-
-- [ ] **RESPEC** — Student Engineering Intern - Mechanical · posted Dec 30 (24h ago) · Juneau, AK, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b354f2fdc2f7ffbf87d4b56?utm_campaign=1048&utm_source=git) <!--a:9724c3c1701a6f07-->
+- [ ] **RESPEC** — Student Engineering Intern - Mechanical · posted Dec 30 (29h ago) · Juneau, AK, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b354f2fdc2f7ffbf87d4b56?utm_campaign=1048&utm_source=git) <!--a:9724c3c1701a6f07-->
   - [ ] 📌 keep on the board <!--s:9724c3c1701a6f07-->
 
 - [ ] **Radiant Roadways, Inc.** — Mechatronics Engineering Intern · posted Dec 29 (2d ago) · Arvada, CO, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b33e0a2cf95b79b8de63c48?utm_campaign=1048&utm_source=git) <!--a:296aa5441c9ab130-->
   - [ ] 📌 keep on the board <!--s:296aa5441c9ab130-->
+
+- [ ] **ReviMo** — Mechanical Engineering Intern · posted Dec 30 (29h ago) · Newton, MA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b35ba6c23c9935090aee115?utm_campaign=1048&utm_source=git) <!--a:00f944f6b5a998bf-->
+  - [ ] 📌 keep on the board <!--s:00f944f6b5a998bf-->
 
 - [ ] **Salas O'Brien** — Mechanical Engineer Intern · posted Dec 29 (2d ago) · Charlotte, NC, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b34578529124bfbce9bddaa?utm_campaign=1048&utm_source=git) <!--a:077ad4286fc9eeb1-->
   - [ ] 📌 keep on the board <!--s:077ad4286fc9eeb1-->
@@ -140,7 +142,7 @@ Main board: https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/4
 - [ ] **Trossen Robotics** — Mechanical Engineering Intern · posted Dec 27 (4d ago) · Downers Grove, IL, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b320d2ea1c613142a3b5ff0?utm_campaign=1048&utm_source=git) <!--a:00b94c6fdabcc0b5-->
   - [ ] 📌 keep on the board <!--s:00b94c6fdabcc0b5-->
 
-- [ ] **Trove Brands** — Mechanical Engineering Intern · posted Dec 30 (24h ago) · Lehi, UT, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b21d7cb3313803f20581939?utm_campaign=1048&utm_source=git) <!--a:d7ef2d6cae1c5acd-->
+- [ ] **Trove Brands** — Mechanical Engineering Intern · posted Dec 30 (29h ago) · Lehi, UT, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b21d7cb3313803f20581939?utm_campaign=1048&utm_source=git) <!--a:d7ef2d6cae1c5acd-->
   - [ ] 📌 keep on the board <!--s:d7ef2d6cae1c5acd-->
 
 - [ ] **Twenty-Six Defense** — Intern - Mechanical Engineering · posted Dec 21 (10d ago) · Roanoke, VA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b299e4c6b78cb63837132d9?utm_campaign=1048&utm_source=git) <!--a:ff4cf633fe702408-->
