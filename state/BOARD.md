@@ -1,5 +1,5 @@
 # Summer 2027 board
-_rebuilt 2026-12-31 05:53 UTC · tick the top box when you apply · tick 📌 to keep something past the 10-day expiry_
+_rebuilt 2026-12-31 11:52 UTC · tick the top box when you apply · tick 📌 to keep something past the 10-day expiry_
 
 **34 open · 2 apply-now · 0 saved · 3 applied all-time**
 
@@ -55,7 +55,7 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **Lockheed Martin** — College Student Technical Intern · posted Dec 17 (14d ago) · Manassas, VA · S27 confirmed · [apply](https://go.vansh.nyc/26C?s=y) <!--a:e98040ddd5b1b054-->
   - [ ] 📌 keep on the board <!--s:e98040ddd5b1b054-->
 
-- [ ] **AFL** — AFL Engineering Co-Op- Summer 2027 · posted Dec 30 (29h ago) · Duncan, SC, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b2a58ea90afa188b0bcb9f9?utm_campaign=1048&utm_source=git) <!--a:6b9da404096aaa5f-->
+- [ ] **AFL** — AFL Engineering Co-Op- Summer 2027 · posted Dec 30 (35h ago) · Duncan, SC, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b2a58ea90afa188b0bcb9f9?utm_campaign=1048&utm_source=git) <!--a:6b9da404096aaa5f-->
   - [ ] 📌 keep on the board <!--s:6b9da404096aaa5f-->
 
 - [ ] **CLEAR** — Engineering Intern · posted Dec 27 (4d ago) · New York, NY, United States · S27 confirmed · [apply](https://job-boards.greenhouse.io/clear/jobs/8501848?utm_source=zapply) <!--a:d54d7dae4d0be0e6-->
