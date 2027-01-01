@@ -1,5 +1,5 @@
 # Wide net
-_57 open · rebuilt 2027-01-01 06:17 UTC · tick 📌 to move one onto the main board_
+_55 open · rebuilt 2027-01-01 12:06 UTC · tick 📌 to move one onto the main board_
 
 Main board: https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/4
 
@@ -51,11 +51,8 @@ Main board: https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/4
 - [ ] **Constellium** — Intern / Mechanical Engineering · posted Dec 29 (3d ago) · Ravenswood, WV, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b0a943cb80cc2b409d87914?utm_campaign=1048&utm_source=git) <!--a:243f2a1e35a3c0e3-->
   - [ ] 📌 keep on the board <!--s:243f2a1e35a3c0e3-->
 
-- [ ] **Crane Co.** — Mechanical Designer Intern · posted Dec 23 (8d ago) · Lynnwood, Washington · season unstated · [apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Mechanical-Designer-Intern_JR103191?utm_source=zapply) <!--a:bb5939efd3bcace4-->
+- [ ] **Crane Co.** — Mechanical Designer Intern · posted Dec 23 (9d ago) · Lynnwood, Washington · season unstated · [apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Mechanical-Designer-Intern_JR103191?utm_source=zapply) <!--a:bb5939efd3bcace4-->
   - [ ] 📌 keep on the board <!--s:bb5939efd3bcace4-->
-
-- [ ] **Dyno Nobel** — Engineering Intern - Electrical or Mechanical (Summer 2027) · posted Dec 21 (11d ago) · Cheyenne, WY, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b20715622255db1d5b2ba30?utm_campaign=1048&utm_source=git) <!--a:35ff8a57e1c4a1eb-->
-  - [ ] 📌 keep on the board <!--s:35ff8a57e1c4a1eb-->
 
 - [ ] **Fluor Corporation** — Mechanical Engineering - Summer Internship (Centrus) · posted Dec 23 (9d ago) · Greenville, SC, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b2ca4e47906d2159fe4bf57?utm_campaign=1048&utm_source=git) <!--a:f4450a4912a2c692-->
   - [ ] 📌 keep on the board <!--s:f4450a4912a2c692-->
@@ -132,9 +129,6 @@ Main board: https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/4
 
 - [ ] **Trove Brands** — Mechanical Engineering Intern · posted Dec 30 (2d ago) · Lehi, UT, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b21d7cb3313803f20581939?utm_campaign=1048&utm_source=git) <!--a:d7ef2d6cae1c5acd-->
   - [ ] 📌 keep on the board <!--s:d7ef2d6cae1c5acd-->
-
-- [ ] **Twenty-Six Defense** — Intern - Mechanical Engineering · posted Dec 21 (11d ago) · Roanoke, VA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b299e4c6b78cb63837132d9?utm_campaign=1048&utm_source=git) <!--a:ff4cf633fe702408-->
-  - [ ] 📌 keep on the board <!--s:ff4cf633fe702408-->
 
 - [ ] **Valorantum** — Mechanical Automation Intern · posted Dec 26 (6d ago) · Boston, MA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b2fcbcba1c613142a3b3785?utm_campaign=1048&utm_source=git) <!--a:96262567f16f7ed4-->
   - [ ] 📌 keep on the board <!--s:96262567f16f7ed4-->

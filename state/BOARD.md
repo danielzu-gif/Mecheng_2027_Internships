@@ -1,7 +1,7 @@
 # Summer 2027 board
-_rebuilt 2027-01-01 06:17 UTC · tick the top box when you apply · tick 📌 to keep something past the 10-day expiry_
+_rebuilt 2027-01-01 12:06 UTC · tick the top box when you apply · tick 📌 to keep something past the 10-day expiry_
 
-**33 open · 2 apply-now · 0 saved · 3 applied all-time**
+**32 open · 2 apply-now · 0 saved · 3 applied all-time**
 
 Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif/Mecheng_2027_Internships/blob/main/state/APPLIED.md)
 
@@ -13,7 +13,7 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **Firefly Aerospace** — Internship - Manufacturing (Tooling Design) - Summer 2027 · posted Dec 09 (23d ago) · Briggs, TX · S27 confirmed · [apply](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Manufacturing--Tooling-Design----Summer-2027_JR100497?utm_source=zapply) <!--a:725d9d26d8863bbb-->
   - [ ] 📌 keep on the board <!--s:725d9d26d8863bbb-->
 
-## 🔷 Strong (23)
+## 🔷 Strong (25)
 
 - [ ] **Tesla** — Internship, Mechanical Design Engineer, Structures, Drive Systems (Summer 2027) · posted Dec 24 (8d ago) · Palo Alto, CA, United States · S27 confirmed · [apply](https://www.tesla.com/careers/search/job/292510?utm_source=zapply) <!--a:77d59952c9153328-->
   - [ ] 📌 keep on the board <!--s:77d59952c9153328-->
@@ -63,6 +63,10 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
   - [ ] 📌 keep on the board <!--s:84f58450a5b42053-->
 - [ ] **Northrop Grumman** — 2027 Systems Engineering Intern – Charlottesville VA · posted Dec 22 (10d ago) · Charlottesville, VA, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b2b4b04f7e7f735c23b325f?utm_campaign=1048&utm_source=git) <!--a:c967f56cce48878d-->
   - [ ] 📌 keep on the board <!--s:c967f56cce48878d-->
+- [ ] **Northrop Grumman** — 2027 Process & Product Engineer Intern - Redondo Beach CA · posted Jan 01 (0m ago) · United... · S27 confirmed · [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Process---Product-Engineer-Intern---Redondo-Beach-CA_R10264623?utm_source=zapply) <!--a:3593c8b85f86f1dd-->
+  - [ ] 📌 keep on the board <!--s:3593c8b85f86f1dd-->
+- [ ] **Northrop Grumman** — 2027 Quality Engineering Intern - Sunnyvale CA · posted Jan 01 (0m ago) · United States-California-Sunnyvale · S27 confirmed · [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/XMLNAME-2027-Quality-Engineering-Intern---Sunnyvale-CA_R10264071?utm_source=zapply) <!--a:3771c78a8ae06182-->
+  - [ ] 📌 keep on the board <!--s:3771c78a8ae06182-->
 
 - [ ] **RTX** — Networking Research Engineer Intern · posted Dec 09 (23d ago) · Cambridge, MA · S27 confirmed · [apply](https://go.vansh.nyc/1Xh?s=y) <!--a:82ce4ddd214606c1-->
   - [ ] 📌 keep on the board <!--s:82ce4ddd214606c1-->
@@ -70,7 +74,7 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **Varda Space Industries** — Aerodynamics & Analysis Engineering Internship - Summer 2027 · posted Dec 24 (8d ago) · El Segundo, CA, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6abe8f5c0e027c0f3b3998b6?utm_campaign=1048&utm_source=git) <!--a:dd84f9eca7edf90b-->
   - [ ] 📌 keep on the board <!--s:dd84f9eca7edf90b-->
 
-## ▫️ Worth a look (8)
+## ▫️ Worth a look (5)
 
 - [ ] **STR** — 5G SA O-RAN Test Bed Co-Op (Engineering Co-Op) · posted Dec 29 (3d ago) · Woburn, MA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6ae8e8d2777c336eb6d677e7?utm_campaign=1048&utm_source=git) <!--a:7f1c050cc23b6588-->
   - [ ] 📌 keep on the board <!--s:7f1c050cc23b6588-->
@@ -81,18 +85,11 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **GE Vernova** — GE Vernova Lean Manufacturing Engineering Intern - Summer 2027 · posted Dec 22 (9d ago) · Chamblee · S27 confirmed · [apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Chamblee/GE-Vernova-Lean-Manufacturing-Engineering-Intern---Summer-2027_R5062180-2?utm_source=zapply) <!--a:ee00b8f08aa356c5-->
   - [ ] 📌 keep on the board <!--s:ee00b8f08aa356c5-->
 
-- [ ] **General Atomics Aeronautical Systems** — Intern - Aircraft Design Engineer · posted Dec 21 (11d ago) · Adelanto, CA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b2a0bb48adab3bec5619c2e?utm_campaign=1048&utm_source=git) <!--a:4aa86b1a374e96e7-->
-  - [ ] 📌 keep on the board <!--s:4aa86b1a374e96e7-->
 - [ ] **General Atomics Aeronautical Systems** — Intern - Systems Engineer · posted Dec 25 (7d ago) · Herndon, VA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b1ca57b49b4975ff6bdfa1e?utm_campaign=1048&utm_source=git) <!--a:5b5a696c821b18ea-->
   - [ ] 📌 keep on the board <!--s:5b5a696c821b18ea-->
-- [ ] **General Atomics Aeronautical Systems** — Intern - Materials and Process Engineer · posted Dec 21 (11d ago) · Poway, CA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b29ce868c05d77f41274a96?utm_campaign=1048&utm_source=git) <!--a:8b5589f242a1817f-->
-  - [ ] 📌 keep on the board <!--s:8b5589f242a1817f-->
-
-- [ ] **Intuitive Machines** — Intern, Structures Manufacturing Engineering · posted Dec 21 (11d ago) · Mountain View, CA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b2a091e095adb91852957e7?utm_campaign=1048&utm_source=git) <!--a:ccd18b832d2d11ed-->
-  - [ ] 📌 keep on the board <!--s:ccd18b832d2d11ed-->
 
 - [ ] **Micron Technology** — Design Engineer Intern · posted Dec 09 (23d ago) · San Jose, CA · S27 confirmed · [apply](https://go.vansh.nyc/2e2?s=y) <!--a:9f7b903ffcc9ffcf-->
   - [ ] 📌 keep on the board <!--s:9f7b903ffcc9ffcf-->
 
-### · Wide net (57)
+### · Wide net (55)
 Unlisted companies that still match. Parked on [wide net](https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/3) so they cannot bury the bands above. Ticking 📌 there moves one here.
