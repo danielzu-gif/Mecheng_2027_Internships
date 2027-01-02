@@ -1,7 +1,7 @@
 # Summer 2027 board
-_rebuilt 2027-01-02 11:02 UTC · tick the top box when you apply · tick 📌 to keep something past the 10-day expiry_
+_rebuilt 2027-01-02 18:08 UTC · tick the top box when you apply · tick 📌 to keep something past the 10-day expiry_
 
-**23 open · 1 apply-now · 0 saved · 3 applied all-time**
+**22 open · 1 apply-now · 0 saved · 3 applied all-time**
 
 Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif/Mecheng_2027_Internships/blob/main/state/APPLIED.md)
 
@@ -10,7 +10,7 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **Hermeus** — Avionics Manufacturing Engineering Intern - Summer 2027 · posted Dec 10 (22d ago) · Atlanta, GA · S27 confirmed · [apply](https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246) <!--a:699d5c6855a6b2d6-->
   - [ ] 📌 keep on the board <!--s:699d5c6855a6b2d6-->
 
-## 🔷 Strong (18)
+## 🔷 Strong (17)
 
 - [ ] **Tesla** — Internship, Mechanical Design Engineer, Structures, Drive Systems (Summer 2027) · posted Dec 24 (9d ago) · Palo Alto, CA, United States · S27 confirmed · [apply](https://www.tesla.com/careers/search/job/292510?utm_source=zapply) <!--a:77d59952c9153328-->
   - [ ] 📌 keep on the board <!--s:77d59952c9153328-->
@@ -44,12 +44,10 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **Lockheed Martin** — Engineering Intern - RMS Core · posted Dec 25 (8d ago) · Mt Laurel Township, NJ · S27 confirmed · [apply](https://lockheedmartin.eightfold.ai/careers/job/996478131488?utm_source=Simplify&ref=Simplify) <!--a:ba26de288351c922-->
   - [ ] 📌 keep on the board <!--s:ba26de288351c922-->
 
-- [ ] **Northrop Grumman** — 2027 Process & Product Engineer Intern - Redondo Beach CA · posted Jan 01 (24h ago) · United... · S27 confirmed · [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Process---Product-Engineer-Intern---Redondo-Beach-CA_R10264623?utm_source=zapply) <!--a:3593c8b85f86f1dd-->
+- [ ] **Northrop Grumman** — 2027 Process & Product Engineer Intern - Redondo Beach CA · posted Jan 01 (31h ago) · United... · S27 confirmed · [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Process---Product-Engineer-Intern---Redondo-Beach-CA_R10264623?utm_source=zapply) <!--a:3593c8b85f86f1dd-->
   - [ ] 📌 keep on the board <!--s:3593c8b85f86f1dd-->
-- [ ] **Northrop Grumman** — 2027 Quality Engineering Intern - Sunnyvale CA · posted Jan 01 (24h ago) · United States-California-Sunnyvale · S27 confirmed · [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/XMLNAME-2027-Quality-Engineering-Intern---Sunnyvale-CA_R10264071?utm_source=zapply) <!--a:3771c78a8ae06182-->
+- [ ] **Northrop Grumman** — 2027 Quality Engineering Intern - Sunnyvale CA · posted Jan 01 (31h ago) · United States-California-Sunnyvale · S27 confirmed · [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/XMLNAME-2027-Quality-Engineering-Intern---Sunnyvale-CA_R10264071?utm_source=zapply) <!--a:3771c78a8ae06182-->
   - [ ] 📌 keep on the board <!--s:3771c78a8ae06182-->
-- [ ] **Northrop Grumman** — 2027 Systems Engineering Intern – Charlottesville VA · posted Dec 22 (11d ago) · Charlottesville, VA, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b2b4b04f7e7f735c23b325f?utm_campaign=1048&utm_source=git) <!--a:c967f56cce48878d-->
-  - [ ] 📌 keep on the board <!--s:c967f56cce48878d-->
 
 - [ ] **RTX** — Networking Research Engineer Intern · posted Dec 09 (24d ago) · Cambridge, MA · S27 confirmed · [apply](https://go.vansh.nyc/1Xh?s=y) <!--a:82ce4ddd214606c1-->
   - [ ] 📌 keep on the board <!--s:82ce4ddd214606c1-->
@@ -71,5 +69,5 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **Micron Technology** — Design Engineer Intern · posted Dec 09 (24d ago) · San Jose, CA · S27 confirmed · [apply](https://go.vansh.nyc/2e2?s=y) <!--a:9f7b903ffcc9ffcf-->
   - [ ] 📌 keep on the board <!--s:9f7b903ffcc9ffcf-->
 
-### · Wide net (47)
+### · Wide net (49)
 Unlisted companies that still match. Parked on [wide net](https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/3) so they cannot bury the bands above. Ticking 📌 there moves one here.

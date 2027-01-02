@@ -1,5 +1,5 @@
 # Wide net
-_47 open · rebuilt 2027-01-02 11:02 UTC · tick 📌 to move one onto the main board_
+_49 open · rebuilt 2027-01-02 18:08 UTC · tick 📌 to move one onto the main board_
 
 Main board: https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/4
 
@@ -70,6 +70,9 @@ Main board: https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/4
 - [ ] **Legence** — Mechanical Engineering Intern - Summer 2027 · posted Dec 29 (4d ago) · San Diego, CA, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b33db878a2fac6e2201b705?utm_campaign=1048&utm_source=git) <!--a:bacd0f765dfec1fe-->
   - [ ] 📌 keep on the board <!--s:bacd0f765dfec1fe-->
 
+- [ ] **Magma Space** — Mechanical Engineering (Internship or Part-time) · posted Jan 02 (18h ago) · Washington, DC, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b38f4e1d5e448a481ebd4ef?utm_campaign=1048&utm_source=git) <!--a:884478fdb839714c-->
+  - [ ] 📌 keep on the board <!--s:884478fdb839714c-->
+
 - [ ] **Marmon Foodservice Technologies** — Mechanical Engineering Intern · posted Dec 26 (7d ago) · Amherst, NH, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b1324638871bada0e27fef2?utm_campaign=1048&utm_source=git) <!--a:55fe35e8c46e12a0-->
   - [ ] 📌 keep on the board <!--s:55fe35e8c46e12a0-->
 
@@ -102,6 +105,9 @@ Main board: https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/4
 
 - [ ] **StructaLink Group** — Mechanical Engineerings Intern · posted Dec 24 (9d ago) · Andover, MA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b2d3d3b7dc005e5d7574bec?utm_campaign=1048&utm_source=git) <!--a:2e609cda52b5042c-->
   - [ ] 📌 keep on the board <!--s:2e609cda52b5042c-->
+
+- [ ] **TAIT** — Mechanical Engineer Intern · posted Jan 02 (18h ago) · Lititz, PA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b0062943a9a0230ab026c38?utm_campaign=1048&utm_source=git) <!--a:a89ad459bba90324-->
+  - [ ] 📌 keep on the board <!--s:a89ad459bba90324-->
 
 - [ ] **Trossen Robotics** — Mechanical Engineering Intern · posted Dec 27 (6d ago) · Downers Grove, IL, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b320d2ea1c613142a3b5ff0?utm_campaign=1048&utm_source=git) <!--a:00b94c6fdabcc0b5-->
   - [ ] 📌 keep on the board <!--s:00b94c6fdabcc0b5-->
