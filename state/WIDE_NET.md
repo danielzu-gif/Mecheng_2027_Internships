@@ -1,5 +1,5 @@
 # Wide net
-_49 open · rebuilt 2027-01-02 01:08 UTC · tick 📌 to move one onto the main board_
+_47 open · rebuilt 2027-01-02 05:43 UTC · tick 📌 to move one onto the main board_
 
 Main board: https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/4
 
@@ -24,9 +24,6 @@ Main board: https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/4
 - [ ] **10x Genomics** — Mechanical Engineering Intern · posted Dec 23 (10d ago) · Pleasanton, CA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b1a998062673928271b9569?utm_campaign=1048&utm_source=git) <!--a:bcd441febc38e8fa-->
   - [ ] 📌 keep on the board <!--s:bcd441febc38e8fa-->
 
-- [ ] **AAM - American Axle & Manufacturing** — Mechanical Engineering College Co-Op · posted Dec 22 (11d ago) · Auburn Hills, MI, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b2b14a4fa9450e2fd07e2e4?utm_campaign=1048&utm_source=git) <!--a:6df2eec249ea4b7a-->
-  - [ ] 📌 keep on the board <!--s:6df2eec249ea4b7a-->
-
 - [ ] **Acorn Product Development** — Mechanical Engineer Co-Op - Waltham, MA (Jan-June) · posted Dec 28 (5d ago) · Waltham, MA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b1c2816c556152b40920cac?utm_campaign=1048&utm_source=git) <!--a:1bb078e62aac1c9a-->
   - [ ] 📌 keep on the board <!--s:1bb078e62aac1c9a-->
 
@@ -38,9 +35,6 @@ Main board: https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/4
 
 - [ ] **Centrus Energy Corp.** — Engineering Intern (Mechanical & Electrical) - Summer 2027 · posted Dec 25 (8d ago) · Piketon, OH, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b08397dcc765a1208d9ba21?utm_campaign=1048&utm_source=git) <!--a:62efe8930d4700c7-->
   - [ ] 📌 keep on the board <!--s:62efe8930d4700c7-->
-
-- [ ] **Charter Steel** — Mechanical Engineer Intern (Summer 2027) · posted Dec 22 (11d ago) · Milwaukee, WI, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b2af6b40f76006e96e0e238?utm_campaign=1048&utm_source=git) <!--a:547dcf467a7f6278-->
-  - [ ] 📌 keep on the board <!--s:547dcf467a7f6278-->
 
 - [ ] **Constellium** — Intern / Mechanical Engineering · posted Dec 29 (4d ago) · Ravenswood, WV, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b0a943cb80cc2b409d87914?utm_campaign=1048&utm_source=git) <!--a:243f2a1e35a3c0e3-->
   - [ ] 📌 keep on the board <!--s:243f2a1e35a3c0e3-->
