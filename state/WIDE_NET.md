@@ -1,5 +1,5 @@
 # Wide net
-_47 open · rebuilt 2027-01-02 05:43 UTC · tick 📌 to move one onto the main board_
+_47 open · rebuilt 2027-01-02 11:02 UTC · tick 📌 to move one onto the main board_
 
 Main board: https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/4
 
@@ -13,7 +13,7 @@ Main board: https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/4
 - [ ] **BAE Systems** — Thermal Engineering Intern, Summer 2027 · posted Dec 24 (9d ago) · Boulder, CO, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b086798aa59d5ea1da51738?utm_campaign=1048&utm_source=git) <!--a:99b47b1ddbcf765b-->
   - [ ] 📌 keep on the board <!--s:99b47b1ddbcf765b-->
 
-- [ ] **Fluor** — Mechanical Engineering - Summer Internship - Aiken (SRPPF) · posted Dec 17 (15d ago) · Aiken, US-SC, United States · S27 confirmed · [apply](https://careers.fluor.com/careers/job/1099557788241?utm_source=zapply) <!--a:e618327b74f055ee-->
+- [ ] **Fluor** — Mechanical Engineering - Summer Internship - Aiken (SRPPF) · posted Dec 17 (16d ago) · Aiken, US-SC, United States · S27 confirmed · [apply](https://careers.fluor.com/careers/job/1099557788241?utm_source=zapply) <!--a:e618327b74f055ee-->
   - [ ] 📌 keep on the board <!--s:e618327b74f055ee-->
 
 - [ ] **Quantum Space** — Propulsion Engineering Intern · posted Dec 29 (4d ago) · Rockville, MD, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b341a7829124bfbce9bcc0f?utm_campaign=1048&utm_source=git) <!--a:ef9af87f1ac0d9af-->
