@@ -1,7 +1,7 @@
 # Summer 2027 board
-_rebuilt 2027-01-01 19:42 UTC · tick the top box when you apply · tick 📌 to keep something past the 10-day expiry_
+_rebuilt 2027-01-02 01:08 UTC · tick the top box when you apply · tick 📌 to keep something past the 10-day expiry_
 
-**30 open · 2 apply-now · 0 saved · 3 applied all-time**
+**26 open · 2 apply-now · 0 saved · 3 applied all-time**
 
 Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif/Mecheng_2027_Internships/blob/main/state/APPLIED.md)
 
@@ -13,7 +13,7 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **Firefly Aerospace** — Internship - Manufacturing (Tooling Design) - Summer 2027 · posted Dec 09 (23d ago) · Briggs, TX · S27 confirmed · [apply](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Manufacturing--Tooling-Design----Summer-2027_JR100497?utm_source=zapply) <!--a:725d9d26d8863bbb-->
   - [ ] 📌 keep on the board <!--s:725d9d26d8863bbb-->
 
-## 🔷 Strong (24)
+## 🔷 Strong (20)
 
 - [ ] **Tesla** — Internship, Mechanical Design Engineer, Structures, Drive Systems (Summer 2027) · posted Dec 24 (8d ago) · Palo Alto, CA, United States · S27 confirmed · [apply](https://www.tesla.com/careers/search/job/292510?utm_source=zapply) <!--a:77d59952c9153328-->
   - [ ] 📌 keep on the board <!--s:77d59952c9153328-->
@@ -25,32 +25,24 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
   - [ ] 📌 keep on the board <!--s:b66f598508df6b68-->
 - [ ] **Tesla** — Internship, Mechanical Design Engineer, Chassis Engineering (Summer 2027) · posted Dec 26 (6d ago) · PALO ALTO, CA, United States · S27 confirmed · [apply](https://www.tesla.com/careers/search/job/291633?utm_source=zapply) <!--a:e9c47513a8a7b382-->
   - [ ] 📌 keep on the board <!--s:e9c47513a8a7b382-->
-- [ ] **Tesla** — Internship, Mechanical Engineer, Cell Engineering (Summer 2027) · posted Dec 22 (10d ago) · Palo Alto, CA, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b2ae39182ee6486b0b542ae?utm_campaign=1048&utm_source=git) <!--a:0542dc0e16ec317e-->
-  - [ ] 📌 keep on the board <!--s:0542dc0e16ec317e-->
-- [ ] **Tesla** — Internship, Electric Motor Mechanical Modeling Engineer, Motor Design (Summer 2027) · posted Dec 22 (10d ago) · Palo Alto, CA, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b2b2710fa9450e2fd07e7e1?utm_campaign=1048&utm_source=git) <!--a:9bf374f0a53f2cdf-->
+- [ ] **Tesla** — Internship, Electric Motor Mechanical Modeling Engineer, Motor Design (Summer 2027) · posted Dec 22 (11d ago) · Palo Alto, CA, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b2b2710fa9450e2fd07e7e1?utm_campaign=1048&utm_source=git) <!--a:9bf374f0a53f2cdf-->
   - [ ] 📌 keep on the board <!--s:9bf374f0a53f2cdf-->
 - [ ] **Tesla** — Internship, Equipment or Process Engineer, Manufacturing (Summer 2027) · posted Dec 25 (7d ago) · Fremont, CA, United States · S27 confirmed · [apply](https://www.tesla.com/careers/search/job/292370?utm_source=zapply) <!--a:b9a9e82d9f6f3684-->
   - [ ] 📌 keep on the board <!--s:b9a9e82d9f6f3684-->
 - [ ] **Tesla** — Internship, Controls Engineer, Terafab (Summer 2027) · posted Dec 29 (3d ago) · Hawthorne, CA, United States · S27 confirmed · [apply](https://www.tesla.com/careers/search/job/293945?utm_source=zapply) <!--a:c16a792e1bd9dae7-->
   - [ ] 📌 keep on the board <!--s:c16a792e1bd9dae7-->
-- [ ] **Tesla** — Cell Engineer Intern - Cell Qualification, Fleet Analysis · posted Dec 22 (9d ago) · Palo Alto, CA · S27 confirmed · [apply](https://www.tesla.com/careers/search/job/293429?utm_source=Simplify&ref=Simplify) <!--a:234e104ff99b2838-->
-  - [ ] 📌 keep on the board <!--s:234e104ff99b2838-->
 
-- [ ] **General Atomics Aeronautical Systems** — Intern - Mechanical Test Engineer · posted Dec 22 (10d ago) · Huntsville, AL, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b2acb1efa9450e2fd07bea0?utm_campaign=1048&utm_source=git) <!--a:111e09edda3fd4da-->
-  - [ ] 📌 keep on the board <!--s:111e09edda3fd4da-->
-- [ ] **General Atomics Aeronautical Systems** — Intern - Mechanical Engineer · posted Dec 25 (7d ago) · Herndon, VA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b1cac00be37db81c2bc8f95?utm_campaign=1048&utm_source=git) <!--a:76a0a8b0cba3eb81-->
+- [ ] **General Atomics Aeronautical Systems** — Intern - Mechanical Engineer · posted Dec 25 (8d ago) · Herndon, VA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b1cac00be37db81c2bc8f95?utm_campaign=1048&utm_source=git) <!--a:76a0a8b0cba3eb81-->
   - [ ] 📌 keep on the board <!--s:76a0a8b0cba3eb81-->
-- [ ] **General Atomics Aeronautical Systems** — Intern - Mechanical Engineering · posted Dec 24 (8d ago) · San Diego, CA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6a99ab458a8b765bc55f4b2b?utm_campaign=1048&utm_source=git) <!--a:9eeca1900ab8d38a-->
+- [ ] **General Atomics Aeronautical Systems** — Intern - Mechanical Engineering · posted Dec 24 (9d ago) · San Diego, CA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6a99ab458a8b765bc55f4b2b?utm_campaign=1048&utm_source=git) <!--a:9eeca1900ab8d38a-->
   - [ ] 📌 keep on the board <!--s:9eeca1900ab8d38a-->
 
 - [ ] **Lockheed Martin** — Mechanical Engineer - Intern · posted Dec 22 (10d ago) · Cape Canaveral, FL · season unstated · [apply](https://lockheedmartin.eightfold.ai/careers/job/996478264480?utm_source=zapply) <!--a:ba6d4a154b86f980-->
   - [ ] 📌 keep on the board <!--s:ba6d4a154b86f980-->
-- [ ] **Lockheed Martin** — NDT Engineering Intern · posted Dec 22 (10d ago) · Stratford, CT, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b2ad5960f76006e96e0d1aa?utm_campaign=1048&utm_source=git) <!--a:1a4fbaabad8ebbf3-->
-  - [ ] 📌 keep on the board <!--s:1a4fbaabad8ebbf3-->
-- [ ] **Lockheed Martin** — Engineering Intern - RMS Core · posted Dec 25 (7d ago) · Mt Laurel Township, NJ · S27 confirmed · [apply](https://lockheedmartin.eightfold.ai/careers/job/996478131488?utm_source=Simplify&ref=Simplify) <!--a:ba26de288351c922-->
+- [ ] **Lockheed Martin** — Engineering Intern - RMS Core · posted Dec 25 (8d ago) · Mt Laurel Township, NJ · S27 confirmed · [apply](https://lockheedmartin.eightfold.ai/careers/job/996478131488?utm_source=Simplify&ref=Simplify) <!--a:ba26de288351c922-->
   - [ ] 📌 keep on the board <!--s:ba26de288351c922-->
 
-- [ ] **AFL** — AFL Engineering Co-Op- Summer 2027 · posted Dec 30 (2d ago) · Duncan, SC, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b2a58ea90afa188b0bcb9f9?utm_campaign=1048&utm_source=git) <!--a:6b9da404096aaa5f-->
+- [ ] **AFL** — AFL Engineering Co-Op- Summer 2027 · posted Dec 30 (3d ago) · Duncan, SC, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b2a58ea90afa188b0bcb9f9?utm_campaign=1048&utm_source=git) <!--a:6b9da404096aaa5f-->
   - [ ] 📌 keep on the board <!--s:6b9da404096aaa5f-->
 
 - [ ] **CLEAR** — Engineering Intern · posted Dec 27 (5d ago) · New York, NY, United States · S27 confirmed · [apply](https://job-boards.greenhouse.io/clear/jobs/8501848?utm_source=zapply) <!--a:d54d7dae4d0be0e6-->
@@ -59,32 +51,32 @@ Full applied log, by company: [state/APPLIED.md](https://github.com/danielzu-gif
 - [ ] **General Atomics** — Undergraduate Intern - Technical · posted Dec 29 (3d ago) · Tyngsborough, MA · S27 confirmed · [apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238048&utm_source=Simplify&ref=Simplify) <!--a:83d253712ea870e5-->
   - [ ] 📌 keep on the board <!--s:83d253712ea870e5-->
 
-- [ ] **Northrop Grumman** — 2027 Process & Product Engineer Intern - Redondo Beach CA · posted Jan 01 (7h ago) · United... · S27 confirmed · [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Process---Product-Engineer-Intern---Redondo-Beach-CA_R10264623?utm_source=zapply) <!--a:3593c8b85f86f1dd-->
+- [ ] **Northrop Grumman** — 2027 Process & Product Engineer Intern - Redondo Beach CA · posted Jan 01 (13h ago) · United... · S27 confirmed · [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Process---Product-Engineer-Intern---Redondo-Beach-CA_R10264623?utm_source=zapply) <!--a:3593c8b85f86f1dd-->
   - [ ] 📌 keep on the board <!--s:3593c8b85f86f1dd-->
-- [ ] **Northrop Grumman** — 2027 Quality Engineering Intern - Sunnyvale CA · posted Jan 01 (7h ago) · United States-California-Sunnyvale · S27 confirmed · [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/XMLNAME-2027-Quality-Engineering-Intern---Sunnyvale-CA_R10264071?utm_source=zapply) <!--a:3771c78a8ae06182-->
+- [ ] **Northrop Grumman** — 2027 Quality Engineering Intern - Sunnyvale CA · posted Jan 01 (13h ago) · United States-California-Sunnyvale · S27 confirmed · [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/XMLNAME-2027-Quality-Engineering-Intern---Sunnyvale-CA_R10264071?utm_source=zapply) <!--a:3771c78a8ae06182-->
   - [ ] 📌 keep on the board <!--s:3771c78a8ae06182-->
-- [ ] **Northrop Grumman** — 2027 Systems Engineering Intern – Charlottesville VA · posted Dec 22 (10d ago) · Charlottesville, VA, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b2b4b04f7e7f735c23b325f?utm_campaign=1048&utm_source=git) <!--a:c967f56cce48878d-->
+- [ ] **Northrop Grumman** — 2027 Systems Engineering Intern – Charlottesville VA · posted Dec 22 (11d ago) · Charlottesville, VA, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6b2b4b04f7e7f735c23b325f?utm_campaign=1048&utm_source=git) <!--a:c967f56cce48878d-->
   - [ ] 📌 keep on the board <!--s:c967f56cce48878d-->
 
-- [ ] **RTX** — Networking Research Engineer Intern · posted Dec 09 (23d ago) · Cambridge, MA · S27 confirmed · [apply](https://go.vansh.nyc/1Xh?s=y) <!--a:82ce4ddd214606c1-->
+- [ ] **RTX** — Networking Research Engineer Intern · posted Dec 09 (24d ago) · Cambridge, MA · S27 confirmed · [apply](https://go.vansh.nyc/1Xh?s=y) <!--a:82ce4ddd214606c1-->
   - [ ] 📌 keep on the board <!--s:82ce4ddd214606c1-->
 
-- [ ] **Varda Space Industries** — Aerodynamics & Analysis Engineering Internship - Summer 2027 · posted Dec 24 (8d ago) · El Segundo, CA, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6abe8f5c0e027c0f3b3998b6?utm_campaign=1048&utm_source=git) <!--a:dd84f9eca7edf90b-->
+- [ ] **Varda Space Industries** — Aerodynamics & Analysis Engineering Internship - Summer 2027 · posted Dec 24 (9d ago) · El Segundo, CA, United States · S27 confirmed · [apply](https://jobright.ai/jobs/info/6abe8f5c0e027c0f3b3998b6?utm_campaign=1048&utm_source=git) <!--a:dd84f9eca7edf90b-->
   - [ ] 📌 keep on the board <!--s:dd84f9eca7edf90b-->
 
 ## ▫️ Worth a look (4)
 
-- [ ] **STR** — 5G SA O-RAN Test Bed Co-Op (Engineering Co-Op) · posted Dec 29 (3d ago) · Woburn, MA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6ae8e8d2777c336eb6d677e7?utm_campaign=1048&utm_source=git) <!--a:7f1c050cc23b6588-->
+- [ ] **STR** — 5G SA O-RAN Test Bed Co-Op (Engineering Co-Op) · posted Dec 29 (4d ago) · Woburn, MA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6ae8e8d2777c336eb6d677e7?utm_campaign=1048&utm_source=git) <!--a:7f1c050cc23b6588-->
   - [ ] 📌 keep on the board <!--s:7f1c050cc23b6588-->
 
-- [ ] **Cummins** — Thermal and Fluid Sciences Engineering - Internship Positions · posted Dec 24 (8d ago) · Columbus, IN, United States · season unstated · [apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444398?utm_source=zapply) <!--a:491f4c565dc5aaaa-->
+- [ ] **Cummins** — Thermal and Fluid Sciences Engineering - Internship Positions · posted Dec 24 (9d ago) · Columbus, IN, United States · season unstated · [apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444398?utm_source=zapply) <!--a:491f4c565dc5aaaa-->
   - [ ] 📌 keep on the board <!--s:491f4c565dc5aaaa-->
 
-- [ ] **General Atomics Aeronautical Systems** — Intern - Systems Engineer · posted Dec 25 (7d ago) · Herndon, VA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b1ca57b49b4975ff6bdfa1e?utm_campaign=1048&utm_source=git) <!--a:5b5a696c821b18ea-->
+- [ ] **General Atomics Aeronautical Systems** — Intern - Systems Engineer · posted Dec 25 (8d ago) · Herndon, VA, United States · season unstated · [apply](https://jobright.ai/jobs/info/6b1ca57b49b4975ff6bdfa1e?utm_campaign=1048&utm_source=git) <!--a:5b5a696c821b18ea-->
   - [ ] 📌 keep on the board <!--s:5b5a696c821b18ea-->
 
-- [ ] **Micron Technology** — Design Engineer Intern · posted Dec 09 (23d ago) · San Jose, CA · S27 confirmed · [apply](https://go.vansh.nyc/2e2?s=y) <!--a:9f7b903ffcc9ffcf-->
+- [ ] **Micron Technology** — Design Engineer Intern · posted Dec 09 (24d ago) · San Jose, CA · S27 confirmed · [apply](https://go.vansh.nyc/2e2?s=y) <!--a:9f7b903ffcc9ffcf-->
   - [ ] 📌 keep on the board <!--s:9f7b903ffcc9ffcf-->
 
-### · Wide net (51)
+### · Wide net (49)
 Unlisted companies that still match. Parked on [wide net](https://github.com/danielzu-gif/Mecheng_2027_Internships/issues/3) so they cannot bury the bands above. Ticking 📌 there moves one here.
